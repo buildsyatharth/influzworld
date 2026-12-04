@@ -10,7 +10,7 @@
 import type {
   CreatorProfile,
   CreatorProfileCreateInput,
-  Project,
+  Campaign,
 } from "@/lib/schemas"
 import { data } from "@/data/creators"
 
@@ -24,7 +24,7 @@ export const creatorsRepo = {
   createCreator(input: CreatorProfileCreateInput, userId: string): CreatorProfile {
     return data.createCreator(input, userId)
   },
-  listProjects(): Project[] {
-    return data.listProjects()
+  listCampaigns(): Campaign[] {
+    return data.listCampaigns()
   },
 }

@@ -50,13 +50,13 @@ export async function GET(request: Request): Promise<NextResponse> {
   let items = creatorsRepo.listCreators()
 
   if (query.category) {
-    items = items.filter((c) => c.categories.includes(query.category!))
+    items = items.filter((c) => c.niches.includes(query.category!))
   }
   if (query.minRateUsd !== undefined) {
-    items = items.filter((c) => (c.rateUsd ?? 0) >= query.minRateUsd!)
+    items = items.filter((c) => c.priceBandInr.min >= query.minRateUsd!)
   }
   if (query.availableOnly) {
-    items = items.filter((c) => c.isAvailable)
+    items = items.filter((c) => c.availability === "available")
   }
 
   const total = items.length
@@ -101,3 +101,4 @@ export async function POST(request: Request): Promise<NextResponse> {
   }
   return NextResponse.json(envelope, { status: 201 })
 }
+

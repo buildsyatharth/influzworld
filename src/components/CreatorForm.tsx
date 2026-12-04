@@ -17,32 +17,41 @@ import { Card } from "@/components/ui/card"
  */
 type RawForm = {
   handle: string
-  displayName: string
   bio: string
-  categories: string
-  location: string
-  rateUsd: string
+  city: string
+  state: string
+  niches: string
+  skills: string
+  languages: string
+  minRate: string
+  maxRate: string
 }
 
 export function CreatorForm() {
   const [form, setForm] = useState<RawForm>({
     handle: "",
-    displayName: "",
     bio: "",
-    categories: "",
-    location: "",
-    rateUsd: "",
+    city: "",
+    state: "",
+    niches: "",
+    skills: "",
+    languages: "",
+    minRate: "",
+    maxRate: "",
   })
   const [message, setMessage] = useState<{ kind: "ok" | "error"; text: string } | null>(null)
   const [submitting, setSubmitting] = useState(false)
 
   const fields: { name: keyof RawForm; label: string; type: string }[] = [
     { name: "handle", label: "Handle", type: "text" },
-    { name: "displayName", label: "Display name", type: "text" },
     { name: "bio", label: "Bio", type: "text" },
-    { name: "categories", label: "Categories (comma separated)", type: "text" },
-    { name: "location", label: "Location", type: "text" },
-    { name: "rateUsd", label: "Rate (INR/hr)", type: "number" },
+    { name: "city", label: "City", type: "text" },
+    { name: "state", label: "State", type: "text" },
+    { name: "niches", label: "Niches (comma separated)", type: "text" },
+    { name: "skills", label: "Skills (comma separated)", type: "text" },
+    { name: "languages", label: "Languages (comma separated)", type: "text" },
+    { name: "minRate", label: "Min Rate (INR/mo)", type: "number" },
+    { name: "maxRate", label: "Max Rate (INR/mo)", type: "number" },
   ]
 
   const handleChange = (name: keyof RawForm, value: string) => {
@@ -54,12 +63,21 @@ export function CreatorForm() {
     e.preventDefault()
     setMessage(null)
     const parsed = CreatorProfileCreateSchema.safeParse({
+      // TODO(Yatharth): resolve userId from session
+      userId: "usr_temp",
       handle: form.handle,
-      displayName: form.displayName,
+      niches: form.niches.split(",").map((s) => s.trim()).filter(Boolean),
+      skills: form.skills.split(",").map((s) => s.trim()).filter(Boolean),
+      city: form.city,
+      state: form.state,
+      languages: form.languages.split(",").map((s) => s.trim()).filter(Boolean),
+      platforms: [],
+      priceBandInr: {
+        min: form.minRate ? Number(form.minRate) : 0,
+        max: form.maxRate ? Number(form.maxRate) : 0,
+      },
       bio: form.bio,
-      categories: form.categories.split(",").map((s) => s.trim()).filter(Boolean),
-      location: form.location,
-      rateUsd: form.rateUsd ? Number(form.rateUsd) : undefined,
+      portfolio: [],
     })
     if (!parsed.success) {
       setMessage({ kind: "error", text: "Please fix the form errors" })
@@ -69,7 +87,7 @@ export function CreatorForm() {
     try {
       await creatorService.createCreator(parsed.data)
       setMessage({ kind: "ok", text: "Creator profile created!" })
-      setForm({ handle: "", displayName: "", bio: "", categories: "", location: "", rateUsd: "" })
+      setForm({ handle: "", bio: "", city: "", state: "", niches: "", skills: "", languages: "", minRate: "", maxRate: "" })
     } catch (err) {
       setMessage({ kind: "error", text: err instanceof Error ? err.message : "Failed to create profile" })
     } finally {

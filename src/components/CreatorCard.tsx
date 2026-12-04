@@ -15,9 +15,9 @@ export function CreatorCard({ creator }: { creator: CreatorProfile }) {
           <div className="h-10 w-10 rounded-full bg-charcoal/50" />
           <div>
             <div className="font-semibold text-alabaster group-hover:text-cyan transition-colors">
-              {creator.displayName}
+              {creator.handle}
             </div>
-            <div className="text-xs text-cyan/70 font-mono">@{creator.handle}</div>
+            <div className="text-xs text-cyan/70 font-mono">{creator.city}, {creator.state}</div>
           </div>
         </div>
         {creator.bio && (
@@ -26,7 +26,7 @@ export function CreatorCard({ creator }: { creator: CreatorProfile }) {
           </p>
         )}
         <div className="flex flex-wrap gap-1.5 mb-3">
-          {creator.categories.map((cat) => (
+          {creator.niches.map((cat) => (
             <Badge key={cat} variant="ghost">
               {cat}
             </Badge>
@@ -34,7 +34,7 @@ export function CreatorCard({ creator }: { creator: CreatorProfile }) {
         </div>
         <div className="pt-3 border-t border-charcoal/30 flex items-center justify-between">
           <span className="text-sm text-alabaster">
-            {creator.rateUsd !== null ? formatINR(creator.rateUsd) : "Rate on request"}
+            ₹{creator.priceBandInr.min}-{creator.priceBandInr.max}/mo
           </span>
           <Button variant="cyan" size="sm">
             View

@@ -11,7 +11,7 @@ export function CreatorGrid({ initialQuery }: { initialQuery: CreatorListQuery }
   const { items, meta, loading, error, setQuery } = useCreators(initialQuery)
 
   const categories = useMemo(
-    () => [...new Set(items.flatMap((c) => c.categories))],
+    () => [...new Set(items.flatMap((c) => c.niches))],
     [items]
   )
 
