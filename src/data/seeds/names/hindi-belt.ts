@@ -27,6 +27,7 @@ export const data: RegionNameData = {
       "Meera", "Naira", "Neha", "Nisha", "Pari", "Pooja", "Prisha", "Ria",
       "Riya", "Sanya", "Shanaya", "Shreya", "Sia", "Sneha", "Tanisha", "Trisha",
       "Vedika", "Zoya", "Aarohi", "Aashi", "Aditi", "Alisha", "Anaya",
+      "Ishita", "Kriti", "Poonam", "Rekha", "Sonal", "Swati",
     ],
   },
   surnames: [
