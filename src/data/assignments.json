@@ -1,0 +1,25 @@
+[
+  {
+    "id": "asg_501",
+    "campaignId": "cmp_101",
+    "creatorId": "crt_01",
+    "editorId": "edt_01",
+    "slaDeadline": "2026-12-06T15:00:00Z",
+    "videoVersion": "v2",
+    "videoPreviewUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "escrowSplit": {
+      "creatorShareInr": 6000,
+      "editorShareInr": 2000,
+      "platformFeeInr": 2000
+    },
+    "comments": [
+      {
+        "id": "cmt_01",
+        "timestamp": "00:14",
+        "authorRole": "brand",
+        "note": "Tighten the cut by 0.5s right before the warm-to-cool light switch.",
+        "resolved": false
+      }
+    ]
+  }
+]

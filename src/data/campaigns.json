@@ -1,0 +1,33 @@
+[
+  {
+    "id": "cmp_101",
+    "brandId": "brd_01",
+    "brandName": "Lumina Desk Co.",
+    "title": "Midnight RGB Monitor Light Bar Launch",
+    "niche": "Tech & Desk Setups",
+    "budgetInr": 10000,
+    "status": "in_review",
+    "deliverables": ["1x 45s Instagram Reel (9:16)", "Raw B-roll vertical clips"],
+    "briefSummary": "Show late-night desk setup transformation before and after mounting the zero-glare monitor light bar.",
+    "hooks": [
+      "Stop ruining your eyes coding at 2 AM—fix your desk lighting in 10 seconds.",
+      "The ₹1,499 upgrade that made my hostel desk look like a studio."
+    ],
+    "createdAt": "2026-12-01T10:30:00Z"
+  },
+  {
+    "id": "cmp_102",
+    "brandId": "brd_02",
+    "brandName": "Bare Botanics India",
+    "title": "Winter Niacinamide Barrier Serum",
+    "niche": "Skincare",
+    "budgetInr": 15000,
+    "status": "open",
+    "deliverables": ["1x 30s Texture & Routine Reel", "3x Story frames"],
+    "briefSummary": "Demonstrate lightweight absorption on dry winter skin without greasy residue.",
+    "hooks": [
+      "Three winter skincare mistakes wrecking your skin barrier right now."
+    ],
+    "createdAt": "2026-12-02T14:00:00Z"
+  }
+]

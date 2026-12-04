@@ -1,0 +1,78 @@
+{
+  "brands": [
+    {
+      "id": "brd_01",
+      "name": "Lumina Desk Co.",
+      "industry": "Tech & Desk Accessories",
+      "budgetRangeInr": "₹15,000 – ₹45,000",
+      "gstRegistered": true,
+      "city": "Bengaluru"
+    },
+    {
+      "id": "brd_02",
+      "name": "Bare Botanics India",
+      "industry": "Skincare & Wellness",
+      "budgetRangeInr": "₹20,000 – ₹60,000",
+      "gstRegistered": true,
+      "city": "Mumbai"
+    }
+  ],
+  "creators": [
+    {
+      "id": "crt_01",
+      "name": "Rohan Verma",
+      "handle": "@rohan.setups",
+      "niche": "Tech & Desk Setups",
+      "language": "Hinglish",
+      "followers": 48500,
+      "engagementRate": 6.4,
+      "ratePerReelInr": 6000,
+      "city": "Indore",
+      "verified": true
+    },
+    {
+      "id": "crt_02",
+      "name": "Ananya Nair",
+      "handle": "@ananyaskindiary",
+      "niche": "Skincare",
+      "language": "English",
+      "followers": 76200,
+      "engagementRate": 5.1,
+      "ratePerReelInr": 9000,
+      "city": "Pune",
+      "verified": true
+    },
+    {
+      "id": "crt_03",
+      "name": "Kabir Joshi",
+      "handle": "@kabircodes",
+      "niche": "Student Tech & AI",
+      "language": "Hindi",
+      "followers": 24800,
+      "engagementRate": 7.8,
+      "ratePerReelInr": 4200,
+      "city": "Bhopal",
+      "verified": true
+    }
+  ],
+  "editors": [
+    {
+      "id": "edt_01",
+      "name": "Siddharth Rao",
+      "specialty": "High-Retention Tech & B-Roll Reels",
+      "turnaroundHours": 24,
+      "tools": ["Premiere Pro", "After Effects"],
+      "ratePerEditInr": 2000,
+      "completedProjects": 34
+    },
+    {
+      "id": "edt_02",
+      "name": "Priya Deshmukh",
+      "specialty": "Aesthetic D2C Product & Skincare Cuts",
+      "turnaroundHours": 48,
+      "tools": ["DaVinci Resolve", "CapCut Pro"],
+      "ratePerEditInr": 3000,
+      "completedProjects": 21
+    }
+  ]
+}
