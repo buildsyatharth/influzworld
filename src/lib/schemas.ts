@@ -47,7 +47,10 @@ export const CreatorProfileSchema = z.object({
   displayName: z.string().min(1).max(64),
   bio: z.string().max(500).optional().nullable(),
   avatarUrl: z.string().url().optional().nullable(),
+  // Rule #7 (INDIAN REALISM): monetary values are INR. rateUsd stores the
+  // numeric amount; currency defaults to "INR". Display via src/lib/format.ts.
   rateUsd: z.coerce.number().int().nonnegative().optional().nullable(),
+  currency: z.enum(["INR", "USD"]).default("INR"),
   categories: z.array(z.string()).default([]),
   location: z.string().optional().nullable(),
   isAvailable: z.boolean().default(true),
@@ -63,6 +66,7 @@ export const CreatorProfileCreateSchema = z.object({
   categories: z.array(z.string()).default([]),
   location: z.string().optional(),
   rateUsd: z.coerce.number().int().nonnegative().optional(),
+  currency: z.enum(["INR", "USD"]).optional(),
 })
 export type CreatorProfileCreateInput = z.infer<
   typeof CreatorProfileCreateSchema
@@ -90,6 +94,8 @@ export const ProjectSchema = z.object({
   title: z.string().min(1).max(120),
   brief: z.string().max(2000),
   budgetUsd: z.coerce.number().int().positive(),
+  // Rule #7 (INDIAN REALISM): budgets are INR.
+  currency: z.enum(["INR", "USD"]).default("INR"),
   status: ProjectStatusSchema.default("open"),
   createdAt: z.string().datetime(),
   updatedAt: z.string().datetime(),
@@ -100,6 +106,7 @@ export const ProjectCreateSchema = z.object({
   title: z.string().min(1).max(120),
   brief: z.string().max(2000),
   budgetUsd: z.coerce.number().int().positive(),
+  currency: z.enum(["INR", "USD"]).optional(),
   creatorId: z.uuid().optional().nullable(),
 })
 export type ProjectCreateInput = z.infer<typeof ProjectCreateSchema>

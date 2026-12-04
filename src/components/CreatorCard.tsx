@@ -4,6 +4,7 @@ import Link from "next/link"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
+import { formatINR } from "@/lib/format"
 import { type CreatorProfile } from "@/lib/schemas"
 
 export function CreatorCard({ creator }: { creator: CreatorProfile }) {
@@ -33,7 +34,7 @@ export function CreatorCard({ creator }: { creator: CreatorProfile }) {
         </div>
         <div className="pt-3 border-t border-charcoal/30 flex items-center justify-between">
           <span className="text-sm text-alabaster">
-            {creator.rateUsd !== null ? `$${creator.rateUsd}/hr` : "Rate on request"}
+            {creator.rateUsd !== null ? formatINR(creator.rateUsd) : "Rate on request"}
           </span>
           <Button variant="cyan" size="sm">
             View

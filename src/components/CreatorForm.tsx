@@ -42,7 +42,7 @@ export function CreatorForm() {
     { name: "bio", label: "Bio", type: "text" },
     { name: "categories", label: "Categories (comma separated)", type: "text" },
     { name: "location", label: "Location", type: "text" },
-    { name: "rateUsd", label: "Rate (USD/hr)", type: "number" },
+    { name: "rateUsd", label: "Rate (INR/hr)", type: "number" },
   ]
 
   const handleChange = (name: keyof RawForm, value: string) => {
