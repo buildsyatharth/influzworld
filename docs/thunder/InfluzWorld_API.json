@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "profile": {
+    "name": "InfluzWorld API",
+    "description": "Thunder Client collection for the InfluzWorld MVP API. Base: http://localhost:3000. Envelope: { ok, data, meta } | { ok:false, error }.",
+    "headers": [],
+    "settings": {}
+  },
+  "folders": [],
+  "requests": [
+    { "id": "r1", "name": "GET /api/campaigns", "url": "http://localhost:3000/api/campaigns?status=open&limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r2", "name": "GET /api/campaigns/:id", "url": "http://localhost:3000/api/campaigns/cmp_00000001", "method": "GET", "headers": [], "body": {} },
+    { "id": "r3", "name": "POST /api/campaigns", "url": "http://localhost:3000/api/campaigns", "method": "POST", "headers": [{ "key": "Content-Type", "value": "application/json" }], "body": { "raw": "{\"brandId\":\"brd_00000001\",\"title\":\"Diwali Launch\",\"niche\":\"fashion\",\"platforms\":[\"instagram\"],\"objective\":\"Drive awareness\",\"deliverables\":[{\"type\":\"reel\",\"count\":3}],\"budgetInr\":100000,\"deadline\":\"2026-11-01T18:00:00Z\",\"brief\":{\"objective\":\"Drive awareness\",\"deliverables\":[\"3 reels\"],\"hooks\":[\"Festive\"],\"tone\":\"festive\"},\"followerRange\":{\"min\":10000,\"max\":500000}}" } },
+    { "id": "r4", "name": "GET /api/creators", "url": "http://localhost:3000/api/creators?niche=reels&city=Mumbai&minFollowers=10000&maxPrice=75000&q=edits&limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r5", "name": "GET /api/editors", "url": "http://localhost:3000/api/editors?city=Delhi&maxPrice=3000&limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r6", "name": "GET /api/brands", "url": "http://localhost:3000/api/brands?industry=beverage&limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r7", "name": "GET /api/assignments", "url": "http://localhost:3000/api/assignments?status=in_edit&limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r8", "name": "PATCH /api/assignments/:id (invited->accepted)", "url": "http://localhost:3000/api/assignments/asg_00000001", "method": "PATCH", "headers": [{ "key": "Content-Type", "value": "application/json" }], "body": { "raw": "{\"status\":\"accepted\"}" } },
+    { "id": "r9", "name": "PATCH /api/assignments/:id (invited->approved = 409)", "url": "http://localhost:3000/api/assignments/asg_00000001", "method": "PATCH", "headers": [{ "key": "Content-Type", "value": "application/json" }], "body": { "raw": "{\"status\":\"approved\"}" } },
+    { "id": "r10", "name": "GET /api/reviews", "url": "http://localhost:3000/api/reviews?assignmentId=asg_00000001", "method": "GET", "headers": [], "body": {} },
+    { "id": "r11", "name": "GET /api/media", "url": "http://localhost:3000/api/media?assignmentId=asg_00000001&kind=edit", "method": "GET", "headers": [], "body": {} },
+    { "id": "r12", "name": "GET /api/payouts", "url": "http://localhost:3000/api/payouts?status=pending", "method": "GET", "headers": [], "body": {} },
+    { "id": "r13", "name": "POST /api/payouts (splitPayout)", "url": "http://localhost:3000/api/payouts", "method": "POST", "headers": [{ "key": "Content-Type", "value": "application/json" }], "body": { "raw": "{\"assignmentId\":\"asg_00000001\"}" } },
+    { "id": "r14", "name": "GET /api/notifications", "url": "http://localhost:3000/api/notifications?userId=usr_00000001&read=false", "method": "GET", "headers": [], "body": {} },
+    { "id": "r15", "name": "PATCH /api/notifications/:id mark read", "url": "http://localhost:3000/api/notifications/ntf_00000001", "method": "PATCH", "headers": [{ "key": "Content-Type", "value": "application/json" }], "body": { "raw": "{\"read\":true}" } },
+    { "id": "r16", "name": "GET /api/analytics/logins", "url": "http://localhost:3000/api/analytics/logins?method=password&limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r17", "name": "GET /api/analytics/metrics", "url": "http://localhost:3000/api/analytics/metrics?limit=10", "method": "GET", "headers": [], "body": {} },
+    { "id": "r18", "name": "GET /api/showcase", "url": "http://localhost:3000/api/showcase", "method": "GET", "headers": [], "body": {} }
+  ]
+}
