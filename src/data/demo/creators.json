@@ -1,0 +1,2247 @@
+[
+  {
+    "id": "crt_00000001",
+    "userId": "usr_00000002",
+    "handle": "jordan_creates",
+    "niches": [
+      "graphic design"
+    ],
+    "skills": [
+      "community management",
+      "content strategy",
+      "branding"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "languages": [
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "x",
+        "handle": "@creator_1",
+        "followers": 273038,
+        "avgViews": 148499,
+        "engagementRate": 0.0239
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_1_shorts",
+        "followers": 230260,
+        "avgViews": 123618,
+        "engagementRate": 0.0239
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_1_instagram",
+        "followers": 283907,
+        "avgViews": 53635,
+        "engagementRate": 0.0239
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.8,
+    "ratingCount": 214,
+    "completedProjects": 156,
+    "availability": "busy",
+    "bio": "graphic design creator based in Pune. Viscus texo carpo cras synagoga suadeo dedico numquam abutor.",
+    "portfolio": [
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-0/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-0-0/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-1/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-0-1/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-2/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-0-2/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-3/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-0-3/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-4/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-0-4/800/600"
+      },
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-5/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-0-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-09-04T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000002",
+    "userId": "usr_00000005",
+    "handle": "ojaswini_talwar_reels",
+    "niches": [
+      "travel"
+    ],
+    "skills": [
+      "storytelling",
+      "copywriting",
+      "branding"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_2_shorts",
+        "followers": 280535,
+        "avgViews": 101681,
+        "engagementRate": 0.0154
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_2_instagram",
+        "followers": 278535,
+        "avgViews": 116583,
+        "engagementRate": 0.0154
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_2_youtube",
+        "followers": 235025,
+        "avgViews": 56579,
+        "engagementRate": 0.0154
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 3.8,
+    "ratingCount": 131,
+    "completedProjects": 1,
+    "availability": "busy",
+    "bio": "travel creator based in Delhi. Celebrer alius cursim auxilium adversus cupiditas delectatio adfero.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-10/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-1-0/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-11/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-1-1/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-12/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-1-2/800/600"
+      },
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-13/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-1-3/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-14/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-1-4/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-15/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-1-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-08-05T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000003",
+    "userId": "usr_00000006",
+    "handle": "niro_pandey_reels",
+    "niches": [
+      "UI/UX"
+    ],
+    "skills": [
+      "storytelling",
+      "photography",
+      "branding",
+      "video editing"
+    ],
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "languages": [
+      "Bengali",
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_3_shorts",
+        "followers": 675261,
+        "avgViews": 116925,
+        "engagementRate": 0.0508
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_3_instagram",
+        "followers": 627610,
+        "avgViews": 304384,
+        "engagementRate": 0.0508
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.6,
+    "ratingCount": 105,
+    "completedProjects": 42,
+    "availability": "available",
+    "bio": "UI/UX creator based in Kolkata. Verus vigilo crudelis pauci.",
+    "portfolio": [
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-20/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-2-0/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-21/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-2-1/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-22/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-2-2/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-08-31T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000004",
+    "userId": "usr_00000007",
+    "handle": "vishnu_achari_edits",
+    "niches": [
+      "UI/UX"
+    ],
+    "skills": [
+      "photography",
+      "video editing",
+      "storytelling",
+      "motion graphics"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_4_shorts",
+        "followers": 127251,
+        "avgViews": 30704,
+        "engagementRate": 0.0334
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_4_youtube",
+        "followers": 125410,
+        "avgViews": 56223,
+        "engagementRate": 0.0334
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_4_instagram",
+        "followers": 139216,
+        "avgViews": 48262,
+        "engagementRate": 0.0334
+      }
+    ],
+    "priceBandInr": {
+      "min": 25000,
+      "max": 75000
+    },
+    "ratingAvg": 5,
+    "ratingCount": 173,
+    "completedProjects": 49,
+    "availability": "available",
+    "bio": "UI/UX creator based in Pune. Dens adopto turba consequuntur timor coruscus validus corrupti terreo demens.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-30/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-3-0/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-31/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-3-1/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-32/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-3-2/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-33/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-3-3/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-34/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-3-4/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-35/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-3-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-09-03T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000005",
+    "userId": "usr_00000008",
+    "handle": "mohan_varma_shoots",
+    "niches": [
+      "fashion"
+    ],
+    "skills": [
+      "video editing",
+      "motion graphics",
+      "content strategy",
+      "branding"
+    ],
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_5_instagram",
+        "followers": 725583,
+        "avgViews": 266994,
+        "engagementRate": 0.0245
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_5_youtube",
+        "followers": 625053,
+        "avgViews": 152749,
+        "engagementRate": 0.0245
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.7,
+    "ratingCount": 264,
+    "completedProjects": 77,
+    "availability": "busy",
+    "bio": "fashion creator based in Bhopal. Tyrannus eaque cursus cupio somniculosus vehemens.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-40/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-4-0/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-41/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-4-1/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-42/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-4-2/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-43/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-4-3/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-44/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-4-4/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000006",
+    "userId": "usr_00000009",
+    "handle": "gandharva_kaul_reels",
+    "niches": [
+      "graphic design"
+    ],
+    "skills": [
+      "community management",
+      "storytelling",
+      "copywriting",
+      "content strategy"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "languages": [
+      "English",
+      "Hindi",
+      "Rajasthani"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_6_shorts",
+        "followers": 4334,
+        "avgViews": 1305,
+        "engagementRate": 0.0814
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_6_instagram",
+        "followers": 3226,
+        "avgViews": 565,
+        "engagementRate": 0.0814
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_6_youtube",
+        "followers": 3344,
+        "avgViews": 652,
+        "engagementRate": 0.0814
+      }
+    ],
+    "priceBandInr": {
+      "min": 2000,
+      "max": 8000
+    },
+    "ratingAvg": 4.3,
+    "ratingCount": 10,
+    "completedProjects": 193,
+    "availability": "available",
+    "bio": "graphic design creator based in Jaipur. Balbus inventore solium patior.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-50/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-5-0/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-51/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-5-1/800/600"
+      },
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-52/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-5-2/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-53/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-5-3/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-54/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-5-4/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-55/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-5-5/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000007",
+    "userId": "usr_00000010",
+    "handle": "bala_chopra_edits",
+    "niches": [
+      "food"
+    ],
+    "skills": [
+      "branding",
+      "storytelling",
+      "content strategy",
+      "video editing"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "languages": [
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_7_instagram",
+        "followers": 588008,
+        "avgViews": 150235,
+        "engagementRate": 0.0739
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_7_x",
+        "followers": 586402,
+        "avgViews": 287670,
+        "engagementRate": 0.0739
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_7_shorts",
+        "followers": 592865,
+        "avgViews": 160379,
+        "engagementRate": 0.0739
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4,
+    "ratingCount": 264,
+    "completedProjects": 39,
+    "availability": "busy",
+    "bio": "food creator based in Bengaluru. Callide spero quos dolorem voluptatibus carus uter.",
+    "portfolio": [
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-60/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-6-0/800/600"
+      },
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-61/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-6-1/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-62/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-6-2/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-63/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-6-3/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-64/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-6-4/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-65/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-6-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000008",
+    "userId": "usr_00000011",
+    "handle": "acharyanandana_abbott_pothuvaal",
+    "niches": [
+      "reels"
+    ],
+    "skills": [
+      "community management",
+      "motion graphics",
+      "storytelling"
+    ],
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_8_youtube",
+        "followers": 688707,
+        "avgViews": 166576,
+        "engagementRate": 0.0694
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 3.9,
+    "ratingCount": 56,
+    "completedProjects": 102,
+    "availability": "available",
+    "bio": "reels creator based in Kolkata. Amitto tersus titulus cumque vestigium aeneus auxilium vobis.",
+    "portfolio": [
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-70/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-7-0/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-71/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-7-1/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-72/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-7-2/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-73/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-7-3/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-08-26T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000009",
+    "userId": "usr_00000012",
+    "handle": "girija_prajapat_creates",
+    "niches": [
+      "graphic design"
+    ],
+    "skills": [
+      "community management",
+      "video editing",
+      "copywriting"
+    ],
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_9_instagram",
+        "followers": 237376,
+        "avgViews": 94930,
+        "engagementRate": 0.0454
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_9_x",
+        "followers": 291349,
+        "avgViews": 53773,
+        "engagementRate": 0.0454
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.7,
+    "ratingCount": 40,
+    "completedProjects": 60,
+    "availability": "busy",
+    "bio": "graphic design creator based in Bhopal. Aeger thalassinus velit nihil suus curiositas stultus creta.",
+    "portfolio": [
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-80/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-8-0/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-81/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-8-1/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-82/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-8-2/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-83/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-8-3/800/600"
+      },
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-84/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-8-4/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000010",
+    "userId": "usr_00000013",
+    "handle": "minakshi_bhattacharya_reels",
+    "niches": [
+      "graphic design"
+    ],
+    "skills": [
+      "content strategy",
+      "motion graphics",
+      "community management"
+    ],
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_10_youtube",
+        "followers": 386432,
+        "avgViews": 109807,
+        "engagementRate": 0.0838
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_10_instagram",
+        "followers": 456635,
+        "avgViews": 135887,
+        "engagementRate": 0.0838
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_10_shorts",
+        "followers": 481608,
+        "avgViews": 200957,
+        "engagementRate": 0.0838
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.2,
+    "ratingCount": 77,
+    "completedProjects": 91,
+    "availability": "available",
+    "bio": "graphic design creator based in Coimbatore. Denuncio aequus certe debilito.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-90/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-9-0/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-91/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-9-1/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-92/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-9-2/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-09-03T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000011",
+    "userId": "usr_00000014",
+    "handle": "subhashini_pothuvaal_creates",
+    "niches": [
+      "reels"
+    ],
+    "skills": [
+      "content strategy",
+      "storytelling",
+      "photography",
+      "video editing",
+      "community management"
+    ],
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "languages": [
+      "Telugu",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_11_shorts",
+        "followers": 412297,
+        "avgViews": 64227,
+        "engagementRate": 0.0843
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_11_youtube",
+        "followers": 524920,
+        "avgViews": 211935,
+        "engagementRate": 0.0843
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.5,
+    "ratingCount": 49,
+    "completedProjects": 137,
+    "availability": "busy",
+    "bio": "reels creator based in Hyderabad. Delicate aestus venustas iste.",
+    "portfolio": [
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-100/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-10-0/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-101/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-10-1/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-102/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-10-2/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-103/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-10-3/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-104/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-10-4/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000012",
+    "userId": "usr_00000015",
+    "handle": "bhudev_suthar_creates",
+    "niches": [
+      "fitness"
+    ],
+    "skills": [
+      "motion graphics",
+      "content strategy",
+      "branding",
+      "community management"
+    ],
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "languages": [
+      "Hindi",
+      "English",
+      "Marathi"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_12_youtube",
+        "followers": 650735,
+        "avgViews": 118728,
+        "engagementRate": 0.0848
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_12_instagram",
+        "followers": 660880,
+        "avgViews": 318025,
+        "engagementRate": 0.0848
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.4,
+    "ratingCount": 234,
+    "completedProjects": 55,
+    "availability": "busy",
+    "bio": "fitness creator based in Nagpur. Defetiscor canis aggredior illo.",
+    "portfolio": [
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-110/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-11-0/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-111/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-11-1/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-112/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-11-2/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-113/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-11-3/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-114/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-11-4/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-115/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-11-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-10-08T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000013",
+    "userId": "usr_00000016",
+    "handle": "bhoopat_varma_reels",
+    "niches": [
+      "fitness"
+    ],
+    "skills": [
+      "community management",
+      "motion graphics",
+      "content strategy",
+      "branding"
+    ],
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_13_shorts",
+        "followers": 165391,
+        "avgViews": 39395,
+        "engagementRate": 0.0638
+      }
+    ],
+    "priceBandInr": {
+      "min": 25000,
+      "max": 75000
+    },
+    "ratingAvg": 4.9,
+    "ratingCount": 40,
+    "completedProjects": 158,
+    "availability": "busy",
+    "bio": "fitness creator based in Indore. Cum coepi villa libero vallum cilicium alius convoco annus.",
+    "portfolio": [
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-120/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-12-0/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-121/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-12-1/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-122/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-12-2/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000014",
+    "userId": "usr_00000017",
+    "handle": "kanti_bharadwaj_shoots",
+    "niches": [
+      "UI/UX"
+    ],
+    "skills": [
+      "video editing",
+      "photography",
+      "community management",
+      "branding",
+      "content strategy"
+    ],
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_14_shorts",
+        "followers": 789555,
+        "avgViews": 408091,
+        "engagementRate": 0.0707
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_14_x",
+        "followers": 867478,
+        "avgViews": 427049,
+        "engagementRate": 0.0707
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_14_youtube",
+        "followers": 704976,
+        "avgViews": 288951,
+        "engagementRate": 0.0707
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.1,
+    "ratingCount": 200,
+    "completedProjects": 123,
+    "availability": "available",
+    "bio": "UI/UX creator based in Coimbatore. Eum pauper unus cado cattus tergiversatio adstringo adulescens.",
+    "portfolio": [
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-130/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-13-0/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-131/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-13-1/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-132/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-13-2/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-133/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-13-3/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-31T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000015",
+    "userId": "usr_00000018",
+    "handle": "ajit_naik_edits",
+    "niches": [
+      "fashion"
+    ],
+    "skills": [
+      "branding",
+      "content strategy",
+      "copywriting",
+      "storytelling",
+      "photography",
+      "video editing"
+    ],
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "languages": [
+      "Hindi",
+      "Gujarati",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_15_instagram",
+        "followers": 721369,
+        "avgViews": 150325,
+        "engagementRate": 0.0325
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_15_x",
+        "followers": 631691,
+        "avgViews": 220873,
+        "engagementRate": 0.0325
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4,
+    "ratingCount": 130,
+    "completedProjects": 176,
+    "availability": "busy",
+    "bio": "fashion creator based in Ahmedabad. Apparatus natus quo.",
+    "portfolio": [
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-140/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-14-0/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-141/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-14-1/800/600"
+      },
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-142/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-14-2/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-143/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-14-3/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000016",
+    "userId": "usr_00000019",
+    "handle": "charumati_chattopadhyay_edits",
+    "niches": [
+      "travel"
+    ],
+    "skills": [
+      "copywriting",
+      "video editing",
+      "community management"
+    ],
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_16_youtube",
+        "followers": 31629,
+        "avgViews": 12420,
+        "engagementRate": 0.0233
+      }
+    ],
+    "priceBandInr": {
+      "min": 8000,
+      "max": 25000
+    },
+    "ratingAvg": 4.2,
+    "ratingCount": 99,
+    "completedProjects": 1,
+    "availability": "available",
+    "bio": "travel creator based in Indore. Vigor tempore debeo cicuta.",
+    "portfolio": [
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-150/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-15-0/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-151/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-15-1/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-152/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-15-2/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-153/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-15-3/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000017",
+    "userId": "usr_00000020",
+    "handle": "upendra_desai_varma_reels",
+    "niches": [
+      "travel"
+    ],
+    "skills": [
+      "content strategy",
+      "photography",
+      "copywriting",
+      "storytelling"
+    ],
+    "city": "Pune",
+    "state": "Maharashtra",
+    "languages": [
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_17_instagram",
+        "followers": 362660,
+        "avgViews": 72946,
+        "engagementRate": 0.0672
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_17_shorts",
+        "followers": 322661,
+        "avgViews": 121363,
+        "engagementRate": 0.0672
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_17_youtube",
+        "followers": 399354,
+        "avgViews": 158872,
+        "engagementRate": 0.0672
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.8,
+    "ratingCount": 112,
+    "completedProjects": 88,
+    "availability": "busy",
+    "bio": "travel creator based in Pune. Volup ducimus collum harum tracto vicissitudo absum aeneus artificiose.",
+    "portfolio": [
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-160/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-16-0/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-161/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-16-1/800/600"
+      },
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-162/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-16-2/800/600"
+      },
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-163/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-16-3/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-164/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-16-4/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-165/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-16-5/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000018",
+    "userId": "usr_00000021",
+    "handle": "mukul_banerjee_ganaka_shoots",
+    "niches": [
+      "UI/UX"
+    ],
+    "skills": [
+      "storytelling",
+      "community management",
+      "motion graphics"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_18_shorts",
+        "followers": 833705,
+        "avgViews": 444872,
+        "engagementRate": 0.0291
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_18_youtube",
+        "followers": 640235,
+        "avgViews": 215328,
+        "engagementRate": 0.0291
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.9,
+    "ratingCount": 75,
+    "completedProjects": 176,
+    "availability": "busy",
+    "bio": "UI/UX creator based in Delhi. Turpis adeo advoco.",
+    "portfolio": [
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-170/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-17-0/800/600"
+      },
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-171/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-17-1/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-172/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-17-2/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-173/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-17-3/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-174/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-17-4/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-175/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-17-5/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-08-10T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000019",
+    "userId": "usr_00000022",
+    "handle": "bhaves_asan_reels",
+    "niches": [
+      "fitness"
+    ],
+    "skills": [
+      "community management",
+      "storytelling",
+      "content strategy"
+    ],
+    "city": "Kochi",
+    "state": "Kerala",
+    "languages": [
+      "English",
+      "Malayalam"
+    ],
+    "platforms": [
+      {
+        "platform": "x",
+        "handle": "@creator_19_x",
+        "followers": 459213,
+        "avgViews": 93754,
+        "engagementRate": 0.0671
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 3.9,
+    "ratingCount": 115,
+    "completedProjects": 161,
+    "availability": "available",
+    "bio": "fitness creator based in Kochi. Suggero cruciamentum tibi temeritas ullam desipio tollo ab agnosco sublime.",
+    "portfolio": [
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-180/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-18-0/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-181/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-18-1/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-182/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-18-2/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000020",
+    "userId": "usr_00000023",
+    "handle": "brijesh_nehru_creates",
+    "niches": [
+      "UI/UX"
+    ],
+    "skills": [
+      "community management",
+      "photography",
+      "copywriting"
+    ],
+    "city": "Delhi",
+    "state": "Delhi",
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_20_instagram",
+        "followers": 315253,
+        "avgViews": 117524,
+        "engagementRate": 0.044
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_20_shorts",
+        "followers": 312205,
+        "avgViews": 125114,
+        "engagementRate": 0.044
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 3.9,
+    "ratingCount": 11,
+    "completedProjects": 139,
+    "availability": "available",
+    "bio": "UI/UX creator based in Delhi. Perferendis ultra tantillus cornu charisma ubi stella.",
+    "portfolio": [
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-190/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-19-0/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-191/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-19-1/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-192/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-19-2/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-19T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000021",
+    "userId": "usr_00000024",
+    "handle": "avadhesh_suthar_reels",
+    "niches": [
+      "food"
+    ],
+    "skills": [
+      "video editing",
+      "content strategy",
+      "storytelling",
+      "copywriting",
+      "photography",
+      "community management"
+    ],
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_21_youtube",
+        "followers": 10251,
+        "avgViews": 2259,
+        "engagementRate": 0.034
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_21_x",
+        "followers": 9772,
+        "avgViews": 1682,
+        "engagementRate": 0.034
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_21_instagram",
+        "followers": 9354,
+        "avgViews": 2758,
+        "engagementRate": 0.034
+      }
+    ],
+    "priceBandInr": {
+      "min": 8000,
+      "max": 25000
+    },
+    "ratingAvg": 4,
+    "ratingCount": 245,
+    "completedProjects": 56,
+    "availability": "available",
+    "bio": "food creator based in Bhopal. Caput ars sto spoliatio arto vado auxilium vis.",
+    "portfolio": [
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-200/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-20-0/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-201/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-20-1/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-202/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-20-2/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-203/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-20-3/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000022",
+    "userId": "usr_00000025",
+    "handle": "lakshminath_achari_reels",
+    "niches": [
+      "reels"
+    ],
+    "skills": [
+      "community management",
+      "branding",
+      "motion graphics",
+      "content strategy",
+      "copywriting"
+    ],
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "languages": [
+      "English",
+      "Tamil"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_22_youtube",
+        "followers": 448773,
+        "avgViews": 100127,
+        "engagementRate": 0.0351
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_22_shorts",
+        "followers": 407389,
+        "avgViews": 157741,
+        "engagementRate": 0.0351
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_22_x",
+        "followers": 351810,
+        "avgViews": 109275,
+        "engagementRate": 0.0351
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.1,
+    "ratingCount": 286,
+    "completedProjects": 141,
+    "availability": "available",
+    "bio": "reels creator based in Chennai. Desino tam copia territo cunabula aduro suasoria.",
+    "portfolio": [
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-210/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-21-0/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-211/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-21-1/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-212/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-21-2/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-19T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000023",
+    "userId": "usr_00000026",
+    "handle": "drona_mukhopadhyay_shoots",
+    "niches": [
+      "education"
+    ],
+    "skills": [
+      "video editing",
+      "photography",
+      "motion graphics"
+    ],
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_23_youtube",
+        "followers": 28028,
+        "avgViews": 4738,
+        "engagementRate": 0.0452
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_23_x",
+        "followers": 38766,
+        "avgViews": 21128,
+        "engagementRate": 0.0452
+      }
+    ],
+    "priceBandInr": {
+      "min": 8000,
+      "max": 25000
+    },
+    "ratingAvg": 4,
+    "ratingCount": 150,
+    "completedProjects": 164,
+    "availability": "busy",
+    "bio": "education creator based in Hyderabad. Demum canto desparatus.",
+    "portfolio": [
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-220/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-22-0/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-221/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-22-1/800/600"
+      },
+      {
+        "title": "Tech Review Series",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-222/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-22-2/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-223/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-22-3/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-224/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-22-4/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-08-26T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000024",
+    "userId": "usr_00000027",
+    "handle": "arun_menon_shoots",
+    "niches": [
+      "graphic design"
+    ],
+    "skills": [
+      "video editing",
+      "motion graphics",
+      "content strategy",
+      "copywriting"
+    ],
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_24_shorts",
+        "followers": 80588,
+        "avgViews": 27039,
+        "engagementRate": 0.0451
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_24_youtube",
+        "followers": 66060,
+        "avgViews": 24502,
+        "engagementRate": 0.0451
+      }
+    ],
+    "priceBandInr": {
+      "min": 25000,
+      "max": 75000
+    },
+    "ratingAvg": 4.4,
+    "ratingCount": 247,
+    "completedProjects": 69,
+    "availability": "busy",
+    "bio": "graphic design creator based in Lucknow. Stips odit coniuratio caries abstergo apparatus ustulo dolorum.",
+    "portfolio": [
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-230/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-23-0/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-231/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-23-1/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-232/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-23-2/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-233/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-23-3/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-234/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-23-4/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-235/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-23-5/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-03T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000025",
+    "userId": "usr_00000028",
+    "handle": "pran_sharma_reels",
+    "niches": [
+      "fashion"
+    ],
+    "skills": [
+      "community management",
+      "photography",
+      "content strategy",
+      "copywriting"
+    ],
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "languages": [
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "x",
+        "handle": "@creator_25_x",
+        "followers": 509722,
+        "avgViews": 249948,
+        "engagementRate": 0.0408
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.7,
+    "ratingCount": 269,
+    "completedProjects": 191,
+    "availability": "busy",
+    "bio": "fashion creator based in Indore. Bis arto veniam cubo id clibanus.",
+    "portfolio": [
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-240/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-24-0/800/600"
+      },
+      {
+        "title": "Minimal UI Kit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-241/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-24-1/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-242/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-24-2/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-243/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-24-3/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-244/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-24-4/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000026",
+    "userId": "usr_00000029",
+    "handle": "sudeva_shah_creates",
+    "niches": [
+      "graphic design"
+    ],
+    "skills": [
+      "storytelling",
+      "photography",
+      "community management",
+      "branding",
+      "motion graphics"
+    ],
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "languages": [
+      "Bengali",
+      "English",
+      "Hindi"
+    ],
+    "platforms": [
+      {
+        "platform": "instagram",
+        "handle": "@creator_26_instagram",
+        "followers": 324546,
+        "avgViews": 164308,
+        "engagementRate": 0.0383
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_26_x",
+        "followers": 310625,
+        "avgViews": 72241,
+        "engagementRate": 0.0383
+      },
+      {
+        "platform": "shorts",
+        "handle": "@creator_26_shorts",
+        "followers": 341886,
+        "avgViews": 141526,
+        "engagementRate": 0.0383
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 5,
+    "ratingCount": 244,
+    "completedProjects": 181,
+    "availability": "available",
+    "bio": "graphic design creator based in Kolkata. Nihil appositus tripudio subvenio magni.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-250/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-25-0/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-251/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-25-1/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-252/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-25-2/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-253/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-25-3/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-09-26T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000027",
+    "userId": "usr_00000030",
+    "handle": "anagh_dutta_shoots",
+    "niches": [
+      "gaming"
+    ],
+    "skills": [
+      "community management",
+      "motion graphics",
+      "copywriting",
+      "storytelling",
+      "photography",
+      "video editing"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "languages": [
+      "Hindi",
+      "English",
+      "Kannada"
+    ],
+    "platforms": [
+      {
+        "platform": "youtube",
+        "handle": "@creator_27_youtube",
+        "followers": 11707,
+        "avgViews": 5712,
+        "engagementRate": 0.0334
+      }
+    ],
+    "priceBandInr": {
+      "min": 8000,
+      "max": 25000
+    },
+    "ratingAvg": 4.9,
+    "ratingCount": 258,
+    "completedProjects": 70,
+    "availability": "busy",
+    "bio": "gaming creator based in Bengaluru. Speculum corporis arma caelestis itaque civis apud tibi vergo possimus.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-260/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-26-0/800/600"
+      },
+      {
+        "title": "Travel Diaries",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-261/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-26-1/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-262/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-26-2/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-263/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-26-3/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-264/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-26-4/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-265/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-26-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000028",
+    "userId": "usr_00000031",
+    "handle": "baala_rana_reels",
+    "niches": [
+      "tech"
+    ],
+    "skills": [
+      "photography",
+      "content strategy",
+      "motion graphics",
+      "copywriting",
+      "storytelling"
+    ],
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "languages": [
+      "Kannada",
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "x",
+        "handle": "@creator_28_x",
+        "followers": 634383,
+        "avgViews": 182009,
+        "engagementRate": 0.0812
+      },
+      {
+        "platform": "instagram",
+        "handle": "@creator_28_instagram",
+        "followers": 798941,
+        "avgViews": 345423,
+        "engagementRate": 0.0812
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.6,
+    "ratingCount": 29,
+    "completedProjects": 26,
+    "availability": "available",
+    "bio": "tech creator based in Bengaluru. Ulciscor cura utor suppellex textor credo chirographum temporibus concido.",
+    "portfolio": [
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-270/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-27-0/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-271/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-27-1/800/600"
+      },
+      {
+        "title": "Education Workshop",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-272/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-27-2/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-273/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-27-3/800/600"
+      },
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-274/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-27-4/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-275/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-27-5/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000029",
+    "userId": "usr_00000032",
+    "handle": "chaten_menon_creates",
+    "niches": [
+      "reels"
+    ],
+    "skills": [
+      "motion graphics",
+      "photography",
+      "copywriting"
+    ],
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_29_shorts",
+        "followers": 372496,
+        "avgViews": 204517,
+        "engagementRate": 0.0484
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_29_youtube",
+        "followers": 391053,
+        "avgViews": 91889,
+        "engagementRate": 0.0484
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.5,
+    "ratingCount": 237,
+    "completedProjects": 124,
+    "availability": "busy",
+    "bio": "reels creator based in Jaipur. Thymum sodalitas umbra.",
+    "portfolio": [
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-280/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-28-0/800/600"
+      },
+      {
+        "title": "Festive Campaign",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-281/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-28-1/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-282/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-28-2/800/600"
+      },
+      {
+        "title": "Brand Identity Refresh",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-283/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-28-3/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-284/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-28-4/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-285/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-28-5/800/600"
+      }
+    ],
+    "verified": false,
+    "joinedAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "crt_00000030",
+    "userId": "usr_00000033",
+    "handle": "vrund_pilla_pilla_reels",
+    "niches": [
+      "reels"
+    ],
+    "skills": [
+      "community management",
+      "motion graphics",
+      "photography",
+      "video editing",
+      "branding",
+      "copywriting"
+    ],
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "languages": [
+      "English",
+      "Tamil"
+    ],
+    "platforms": [
+      {
+        "platform": "shorts",
+        "handle": "@creator_30_shorts",
+        "followers": 484825,
+        "avgViews": 248653,
+        "engagementRate": 0.0861
+      },
+      {
+        "platform": "youtube",
+        "handle": "@creator_30_youtube",
+        "followers": 509574,
+        "avgViews": 130072,
+        "engagementRate": 0.0861
+      },
+      {
+        "platform": "x",
+        "handle": "@creator_30_x",
+        "followers": 418111,
+        "avgViews": 168440,
+        "engagementRate": 0.0861
+      }
+    ],
+    "priceBandInr": {
+      "min": 75000,
+      "max": 200000
+    },
+    "ratingAvg": 4.3,
+    "ratingCount": 160,
+    "completedProjects": 76,
+    "availability": "busy",
+    "bio": "reels creator based in Coimbatore. Accedo consectetur vito spoliatio coma conturbo vergo avarus caput.",
+    "portfolio": [
+      {
+        "title": "Finance Explainer",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-290/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-29-0/800/600"
+      },
+      {
+        "title": "Street Food Vlog",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-291/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-29-1/800/600"
+      },
+      {
+        "title": "Product Launch Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-292/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-29-2/800/600"
+      },
+      {
+        "title": "Gaming Highlights",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-293/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-29-3/800/600"
+      },
+      {
+        "title": "Motion Graphics Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-294/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-29-4/800/600"
+      },
+      {
+        "title": "Fitness Transformation",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-295/400/300",
+        "link": "https://picsum.photos/seed/demo-portfolio-29-5/800/600"
+      }
+    ],
+    "verified": true,
+    "joinedAt": "2026-09-02T00:00:00.000Z"
+  }
+]
