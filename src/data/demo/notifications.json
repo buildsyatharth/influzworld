@@ -1,0 +1,2873 @@
+[
+  {
+    "id": "ntf_00000001",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Johar, Rana and Bandopadhyay Co.",
+    "read": true,
+    "createdAt": "2026-12-26T12:27:00.000Z"
+  },
+  {
+    "id": "ntf_00000002",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": true,
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000003",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Banerjee Pvt Ltd Works",
+    "read": false,
+    "createdAt": "2026-12-26T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000004",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Banerjee Pvt Ltd Works",
+    "read": true,
+    "createdAt": "2026-11-11T15:03:00.000Z"
+  },
+  {
+    "id": "ntf_00000005",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": true,
+    "createdAt": "2026-12-03T05:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000006",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": false,
+    "createdAt": "2027-01-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000007",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": true,
+    "createdAt": "2027-01-05T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000008",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": true,
+    "createdAt": "2026-12-27T15:14:00.000Z"
+  },
+  {
+    "id": "ntf_00000009",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": false,
+    "createdAt": "2027-01-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000010",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Banerjee Pvt Ltd Works",
+    "read": true,
+    "createdAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000011",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": true,
+    "createdAt": "2026-11-14T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000012",
+    "userId": "usr_00000006",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": false,
+    "createdAt": "2026-12-08T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000013",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": true,
+    "createdAt": "2026-12-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000014",
+    "userId": "usr_00000006",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Khatri, Kakkar and Gupta Works",
+    "read": true,
+    "createdAt": "2026-09-23T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000015",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": false,
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000016",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": true,
+    "createdAt": "2026-12-22T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000017",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": true,
+    "createdAt": "2026-11-20T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000018",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": false,
+    "createdAt": "2026-12-24T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000019",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": true,
+    "createdAt": "2027-01-05T10:29:00.000Z"
+  },
+  {
+    "id": "ntf_00000020",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": true,
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000021",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": false,
+    "createdAt": "2026-12-29T14:11:00.000Z"
+  },
+  {
+    "id": "ntf_00000022",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from DesiWeave Threads",
+    "read": true,
+    "createdAt": "2026-12-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000023",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Banerjee Pvt Ltd Works",
+    "read": true,
+    "createdAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000024",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Banerjee Pvt Ltd Works",
+    "read": false,
+    "createdAt": "2026-12-16T13:59:00.000Z"
+  },
+  {
+    "id": "ntf_00000025",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Bhadresha - Reddy Works",
+    "read": true,
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000026",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Bhadresha - Reddy Works",
+    "read": true,
+    "createdAt": "2026-12-12T11:15:00.000Z"
+  },
+  {
+    "id": "ntf_00000027",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Bhadresha - Reddy Works",
+    "read": false,
+    "createdAt": "2026-11-01T06:25:00.000Z"
+  },
+  {
+    "id": "ntf_00000028",
+    "userId": "usr_00000018",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Bhadresha - Reddy Works",
+    "read": true,
+    "createdAt": "2026-12-31T07:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000029",
+    "userId": "usr_00000023",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Bhadresha - Reddy Works",
+    "read": true,
+    "createdAt": "2027-01-21T06:34:00.000Z"
+  },
+  {
+    "id": "ntf_00000030",
+    "userId": "usr_00000002",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Bhadresha - Reddy Works",
+    "read": false,
+    "createdAt": "2027-01-23T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000031",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri - Pandey India",
+    "read": true,
+    "createdAt": "2026-12-03T16:15:00.000Z"
+  },
+  {
+    "id": "ntf_00000032",
+    "userId": "usr_00000019",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri - Pandey India",
+    "read": true,
+    "createdAt": "2026-11-20T05:21:00.000Z"
+  },
+  {
+    "id": "ntf_00000033",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri - Pandey India",
+    "read": false,
+    "createdAt": "2026-11-27T11:36:00.000Z"
+  },
+  {
+    "id": "ntf_00000034",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri - Pandey India",
+    "read": true,
+    "createdAt": "2026-12-02T14:15:00.000Z"
+  },
+  {
+    "id": "ntf_00000035",
+    "userId": "usr_00000018",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri - Pandey India",
+    "read": true,
+    "createdAt": "2026-10-24T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000036",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri - Pandey India",
+    "read": false,
+    "createdAt": "2026-12-19T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000037",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Johar, Rana and Bandopadhyay Co.",
+    "read": true,
+    "createdAt": "2026-12-27T09:15:00.000Z"
+  },
+  {
+    "id": "ntf_00000038",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Johar, Rana and Bandopadhyay Co.",
+    "read": true,
+    "createdAt": "2026-12-05T11:02:00.000Z"
+  },
+  {
+    "id": "ntf_00000039",
+    "userId": "usr_00000022",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Johar, Rana and Bandopadhyay Co.",
+    "read": false,
+    "createdAt": "2026-12-19T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000040",
+    "userId": "usr_00000033",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": true,
+    "createdAt": "2026-11-17T10:40:00.000Z"
+  },
+  {
+    "id": "ntf_00000041",
+    "userId": "usr_00000009",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": true,
+    "createdAt": "2026-11-21T05:32:00.000Z"
+  },
+  {
+    "id": "ntf_00000042",
+    "userId": "usr_00000033",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": false,
+    "createdAt": "2026-11-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000043",
+    "userId": "usr_00000013",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": true,
+    "createdAt": "2026-11-05T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000044",
+    "userId": "usr_00000031",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": true,
+    "createdAt": "2026-10-21T11:05:00.000Z"
+  },
+  {
+    "id": "ntf_00000045",
+    "userId": "usr_00000031",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": false,
+    "createdAt": "2026-10-31T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000046",
+    "userId": "usr_00000031",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": true,
+    "createdAt": "2026-10-28T16:38:00.000Z"
+  },
+  {
+    "id": "ntf_00000047",
+    "userId": "usr_00000031",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Jain Ltd Co.",
+    "read": true,
+    "createdAt": "2026-11-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000048",
+    "userId": "usr_00000029",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sethi, Nair and Varman India",
+    "read": false,
+    "createdAt": "2026-10-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000049",
+    "userId": "usr_00000029",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sethi, Nair and Varman India",
+    "read": true,
+    "createdAt": "2026-11-24T05:59:00.000Z"
+  },
+  {
+    "id": "ntf_00000050",
+    "userId": "usr_00000029",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sethi, Nair and Varman India",
+    "read": true,
+    "createdAt": "2026-10-14T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000051",
+    "userId": "usr_00000031",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sethi, Nair and Varman India",
+    "read": false,
+    "createdAt": "2026-10-30T13:08:00.000Z"
+  },
+  {
+    "id": "ntf_00000052",
+    "userId": "usr_00000007",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Varman, Joshi-Kocchar and Jha Co.",
+    "read": true,
+    "createdAt": "2026-11-19T17:19:00.000Z"
+  },
+  {
+    "id": "ntf_00000053",
+    "userId": "usr_00000007",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Varman, Joshi-Kocchar and Jha Co.",
+    "read": true,
+    "createdAt": "2026-11-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000054",
+    "userId": "usr_00000015",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Varman, Joshi-Kocchar and Jha Co.",
+    "read": false,
+    "createdAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000055",
+    "userId": "usr_00000015",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Varman, Joshi-Kocchar and Jha Co.",
+    "read": true,
+    "createdAt": "2026-11-21T11:32:00.000Z"
+  },
+  {
+    "id": "ntf_00000056",
+    "userId": "usr_00000013",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": true,
+    "createdAt": "2026-12-03T06:23:00.000Z"
+  },
+  {
+    "id": "ntf_00000057",
+    "userId": "usr_00000013",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": false,
+    "createdAt": "2026-12-11T06:52:00.000Z"
+  },
+  {
+    "id": "ntf_00000058",
+    "userId": "usr_00000026",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": true,
+    "createdAt": "2026-11-24T12:59:00.000Z"
+  },
+  {
+    "id": "ntf_00000059",
+    "userId": "usr_00000013",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Ahuja, Sethi and Talwar India",
+    "read": true,
+    "createdAt": "2026-11-18T08:36:00.000Z"
+  },
+  {
+    "id": "ntf_00000060",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": false,
+    "createdAt": "2026-12-22T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000061",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": true,
+    "createdAt": "2026-12-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000062",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": true,
+    "createdAt": "2026-12-24T17:52:00.000Z"
+  },
+  {
+    "id": "ntf_00000063",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": false,
+    "createdAt": "2026-12-05T15:49:00.000Z"
+  },
+  {
+    "id": "ntf_00000064",
+    "userId": "usr_00000026",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": true,
+    "createdAt": "2026-12-07T17:40:00.000Z"
+  },
+  {
+    "id": "ntf_00000065",
+    "userId": "usr_00000011",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": true,
+    "createdAt": "2026-11-20T17:13:00.000Z"
+  },
+  {
+    "id": "ntf_00000066",
+    "userId": "usr_00000033",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": false,
+    "createdAt": "2026-12-29T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000067",
+    "userId": "usr_00000013",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Embranthiri, Adiga and Kocchar Co.",
+    "read": true,
+    "createdAt": "2026-11-29T05:59:00.000Z"
+  },
+  {
+    "id": "ntf_00000068",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": true,
+    "createdAt": "2026-11-21T10:28:00.000Z"
+  },
+  {
+    "id": "ntf_00000069",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": false,
+    "createdAt": "2026-12-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000070",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": true,
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000071",
+    "userId": "usr_00000028",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": true,
+    "createdAt": "2026-12-14T13:24:00.000Z"
+  },
+  {
+    "id": "ntf_00000072",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": false,
+    "createdAt": "2026-12-28T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000073",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Sharma Corp Co.",
+    "read": true,
+    "createdAt": "2026-12-09T09:11:00.000Z"
+  },
+  {
+    "id": "ntf_00000074",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": true,
+    "createdAt": "2026-11-30T10:12:00.000Z"
+  },
+  {
+    "id": "ntf_00000075",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": false,
+    "createdAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000076",
+    "userId": "usr_00000032",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": true,
+    "createdAt": "2026-11-25T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000077",
+    "userId": "usr_00000027",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": true,
+    "createdAt": "2026-12-15T17:23:00.000Z"
+  },
+  {
+    "id": "ntf_00000078",
+    "userId": "usr_00000027",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": false,
+    "createdAt": "2026-11-26T17:52:00.000Z"
+  },
+  {
+    "id": "ntf_00000079",
+    "userId": "usr_00000027",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": true,
+    "createdAt": "2026-12-25T08:33:00.000Z"
+  },
+  {
+    "id": "ntf_00000080",
+    "userId": "usr_00000007",
+    "type": "campaign_invited",
+    "title": "New campaign invitation",
+    "body": "New campaign invitation from Nair - Shukla Works",
+    "read": true,
+    "createdAt": "2026-11-25T11:47:00.000Z"
+  },
+  {
+    "id": "ntf_00000081",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000082",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-14T16:48:00.000Z"
+  },
+  {
+    "id": "ntf_00000083",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-07T11:12:00.000Z"
+  },
+  {
+    "id": "ntf_00000084",
+    "userId": "usr_00000002",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-09T07:38:00.000Z"
+  },
+  {
+    "id": "ntf_00000085",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2027-01-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000086",
+    "userId": "usr_00000002",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-15T17:14:00.000Z"
+  },
+  {
+    "id": "ntf_00000087",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2027-01-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000088",
+    "userId": "usr_00000002",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-08T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000089",
+    "userId": "usr_00000002",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2027-01-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000090",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000091",
+    "userId": "usr_00000002",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-02T14:22:00.000Z"
+  },
+  {
+    "id": "ntf_00000092",
+    "userId": "usr_00000002",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2027-01-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000093",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000094",
+    "userId": "usr_00000002",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-10T06:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000095",
+    "userId": "usr_00000002",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2027-01-14T05:28:00.000Z"
+  },
+  {
+    "id": "ntf_00000096",
+    "userId": "usr_00000002",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": false,
+    "createdAt": "2027-01-15T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000097",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-03T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000098",
+    "userId": "usr_00000002",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000099",
+    "userId": "usr_00000002",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": false,
+    "createdAt": "2026-12-10T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000100",
+    "userId": "usr_00000002",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-12-12T09:36:00.000Z"
+  },
+  {
+    "id": "ntf_00000101",
+    "userId": "usr_00000002",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-12-16T07:50:00.000Z"
+  },
+  {
+    "id": "ntf_00000102",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-17T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000103",
+    "userId": "usr_00000032",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-20T17:35:00.000Z"
+  },
+  {
+    "id": "ntf_00000104",
+    "userId": "usr_00000006",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000105",
+    "userId": "usr_00000006",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000106",
+    "userId": "usr_00000006",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2026-12-13T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000107",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-31T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000108",
+    "userId": "usr_00000032",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000109",
+    "userId": "usr_00000032",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000110",
+    "userId": "usr_00000032",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2027-01-09T10:50:00.000Z"
+  },
+  {
+    "id": "ntf_00000111",
+    "userId": "usr_00000006",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-09-25T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000112",
+    "userId": "usr_00000006",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-09-29T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000113",
+    "userId": "usr_00000006",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2026-10-02T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000114",
+    "userId": "usr_00000006",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": false,
+    "createdAt": "2026-10-04T17:58:00.000Z"
+  },
+  {
+    "id": "ntf_00000115",
+    "userId": "usr_00000006",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-10-08T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000116",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-03T06:58:00.000Z"
+  },
+  {
+    "id": "ntf_00000117",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-23T13:19:00.000Z"
+  },
+  {
+    "id": "ntf_00000118",
+    "userId": "usr_00000022",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000119",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-24T05:51:00.000Z"
+  },
+  {
+    "id": "ntf_00000120",
+    "userId": "usr_00000022",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-11-27T16:11:00.000Z"
+  },
+  {
+    "id": "ntf_00000121",
+    "userId": "usr_00000022",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000122",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-28T07:48:00.000Z"
+  },
+  {
+    "id": "ntf_00000123",
+    "userId": "usr_00000022",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-30T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000124",
+    "userId": "usr_00000022",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000125",
+    "userId": "usr_00000022",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2027-01-04T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000126",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2027-01-07T13:54:00.000Z"
+  },
+  {
+    "id": "ntf_00000127",
+    "userId": "usr_00000022",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-09T05:45:00.000Z"
+  },
+  {
+    "id": "ntf_00000128",
+    "userId": "usr_00000022",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2027-01-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000129",
+    "userId": "usr_00000022",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": false,
+    "createdAt": "2027-01-11T08:27:00.000Z"
+  },
+  {
+    "id": "ntf_00000130",
+    "userId": "usr_00000022",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2027-01-12T11:56:00.000Z"
+  },
+  {
+    "id": "ntf_00000131",
+    "userId": "usr_00000002",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2027-01-25T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000132",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000133",
+    "userId": "usr_00000019",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-21T10:51:00.000Z"
+  },
+  {
+    "id": "ntf_00000134",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-29T17:06:00.000Z"
+  },
+  {
+    "id": "ntf_00000135",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000136",
+    "userId": "usr_00000018",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-10-25T05:53:00.000Z"
+  },
+  {
+    "id": "ntf_00000137",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-22T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000138",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-30T14:45:00.000Z"
+  },
+  {
+    "id": "ntf_00000139",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000140",
+    "userId": "usr_00000022",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-22T13:41:00.000Z"
+  },
+  {
+    "id": "ntf_00000141",
+    "userId": "usr_00000033",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-22T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000142",
+    "userId": "usr_00000033",
+    "type": "assignment_in_edit",
+    "title": "Assignment in_edit",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-24T08:26:00.000Z"
+  },
+  {
+    "id": "ntf_00000143",
+    "userId": "usr_00000033",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2026-11-25T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000144",
+    "userId": "usr_00000033",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": false,
+    "createdAt": "2026-11-28T06:12:00.000Z"
+  },
+  {
+    "id": "ntf_00000145",
+    "userId": "usr_00000033",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-11-29T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000146",
+    "userId": "usr_00000009",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-25T09:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000147",
+    "userId": "usr_00000009",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": false,
+    "createdAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000148",
+    "userId": "usr_00000009",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000149",
+    "userId": "usr_00000009",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-12-06T11:02:00.000Z"
+  },
+  {
+    "id": "ntf_00000150",
+    "userId": "usr_00000033",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-14T09:24:00.000Z"
+  },
+  {
+    "id": "ntf_00000151",
+    "userId": "usr_00000033",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2026-11-18T18:21:00.000Z"
+  },
+  {
+    "id": "ntf_00000152",
+    "userId": "usr_00000033",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-11-23T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000153",
+    "userId": "usr_00000033",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": false,
+    "createdAt": "2026-11-26T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000154",
+    "userId": "usr_00000013",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-05T16:28:00.000Z"
+  },
+  {
+    "id": "ntf_00000155",
+    "userId": "usr_00000013",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": true,
+    "createdAt": "2026-11-10T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000156",
+    "userId": "usr_00000013",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": false,
+    "createdAt": "2026-11-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000157",
+    "userId": "usr_00000013",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-11-16T09:21:00.000Z"
+  },
+  {
+    "id": "ntf_00000158",
+    "userId": "usr_00000031",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-10-24T16:33:00.000Z"
+  },
+  {
+    "id": "ntf_00000159",
+    "userId": "usr_00000031",
+    "type": "assignment_in_review",
+    "title": "Assignment in_review",
+    "body": "Your assignment status changed to in_review",
+    "read": false,
+    "createdAt": "2026-10-31T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000160",
+    "userId": "usr_00000031",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-11-01T09:28:00.000Z"
+  },
+  {
+    "id": "ntf_00000161",
+    "userId": "usr_00000031",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-11-03T07:14:00.000Z"
+  },
+  {
+    "id": "ntf_00000162",
+    "userId": "usr_00000031",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-01T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000163",
+    "userId": "usr_00000031",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-11-07T06:12:00.000Z"
+  },
+  {
+    "id": "ntf_00000164",
+    "userId": "usr_00000031",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-11-08T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000165",
+    "userId": "usr_00000031",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-02T05:54:00.000Z"
+  },
+  {
+    "id": "ntf_00000166",
+    "userId": "usr_00000031",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-11-11T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000167",
+    "userId": "usr_00000031",
+    "type": "assignment_paid",
+    "title": "Assignment paid",
+    "body": "Your assignment status changed to paid",
+    "read": true,
+    "createdAt": "2026-11-11T16:15:00.000Z"
+  },
+  {
+    "id": "ntf_00000168",
+    "userId": "usr_00000031",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-10T08:46:00.000Z"
+  },
+  {
+    "id": "ntf_00000169",
+    "userId": "usr_00000031",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": true,
+    "createdAt": "2026-11-18T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000170",
+    "userId": "usr_00000029",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-10-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000171",
+    "userId": "usr_00000029",
+    "type": "assignment_approved",
+    "title": "Assignment approved",
+    "body": "Your assignment status changed to approved",
+    "read": false,
+    "createdAt": "2026-10-11T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000172",
+    "userId": "usr_00000029",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-28T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000173",
+    "userId": "usr_00000029",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-10-16T06:47:00.000Z"
+  },
+  {
+    "id": "ntf_00000174",
+    "userId": "usr_00000031",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000175",
+    "userId": "usr_00000007",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-24T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000176",
+    "userId": "usr_00000007",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-14T06:19:00.000Z"
+  },
+  {
+    "id": "ntf_00000177",
+    "userId": "usr_00000015",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000178",
+    "userId": "usr_00000015",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-25T15:19:00.000Z"
+  },
+  {
+    "id": "ntf_00000179",
+    "userId": "usr_00000013",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-05T10:27:00.000Z"
+  },
+  {
+    "id": "ntf_00000180",
+    "userId": "usr_00000013",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-15T17:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000181",
+    "userId": "usr_00000026",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-27T14:48:00.000Z"
+  },
+  {
+    "id": "ntf_00000182",
+    "userId": "usr_00000013",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-22T08:40:00.000Z"
+  },
+  {
+    "id": "ntf_00000183",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-25T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000184",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-08T16:06:00.000Z"
+  },
+  {
+    "id": "ntf_00000185",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000186",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000187",
+    "userId": "usr_00000026",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000188",
+    "userId": "usr_00000011",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-22T04:33:00.000Z"
+  },
+  {
+    "id": "ntf_00000189",
+    "userId": "usr_00000033",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000190",
+    "userId": "usr_00000013",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-01T06:38:00.000Z"
+  },
+  {
+    "id": "ntf_00000191",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-23T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000192",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-14T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000193",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-12T05:16:00.000Z"
+  },
+  {
+    "id": "ntf_00000194",
+    "userId": "usr_00000028",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-18T15:27:00.000Z"
+  },
+  {
+    "id": "ntf_00000195",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-30T16:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000196",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-11T13:41:00.000Z"
+  },
+  {
+    "id": "ntf_00000197",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-04T13:13:00.000Z"
+  },
+  {
+    "id": "ntf_00000198",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-12-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000199",
+    "userId": "usr_00000032",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-26T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000200",
+    "userId": "usr_00000027",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-19T17:46:00.000Z"
+  },
+  {
+    "id": "ntf_00000201",
+    "userId": "usr_00000027",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": false,
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000202",
+    "userId": "usr_00000027",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-12-28T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000203",
+    "userId": "usr_00000007",
+    "type": "assignment_accepted",
+    "title": "Assignment accepted",
+    "body": "Your assignment status changed to accepted",
+    "read": true,
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000204",
+    "userId": "usr_00000010",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Banerjee Pvt Ltd Works Diwali Festive Launch is now live",
+    "read": false,
+    "createdAt": "2026-10-25T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000205",
+    "userId": "usr_00000018",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Bhadresha - Reddy Works New Year Resolution Reels is now live",
+    "read": true,
+    "createdAt": "2026-10-28T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000206",
+    "userId": "usr_00000018",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Bhadresha - Reddy Works Monsoon Ready Campaign is now live",
+    "read": true,
+    "createdAt": "2026-11-24T09:05:00.000Z"
+  },
+  {
+    "id": "ntf_00000207",
+    "userId": "usr_00000005",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Embranthiri - Pandey India Monsoon Ready Campaign is now live",
+    "read": false,
+    "createdAt": "2026-11-19T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000208",
+    "userId": "usr_00000005",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Embranthiri - Pandey India Holi Colors Launch is now live",
+    "read": true,
+    "createdAt": "2026-10-22T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000209",
+    "userId": "usr_00000009",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Product Unboxing: Johar, Rana and Bandopadhyay Co. ready-to-eat meals is now live",
+    "read": true,
+    "createdAt": "2026-12-02T15:43:00.000Z"
+  },
+  {
+    "id": "ntf_00000210",
+    "userId": "usr_00000009",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Johar, Rana and Bandopadhyay Co. Holi Colors Launch is now live",
+    "read": false,
+    "createdAt": "2026-10-20T09:39:00.000Z"
+  },
+  {
+    "id": "ntf_00000211",
+    "userId": "usr_00000013",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Bhattathiri Ltd Labs IPL Season App Install Push is now live",
+    "read": true,
+    "createdAt": "2026-11-07T08:50:00.000Z"
+  },
+  {
+    "id": "ntf_00000212",
+    "userId": "usr_00000013",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Bhattathiri Ltd Labs New Year Resolution Reels is now live",
+    "read": true,
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000213",
+    "userId": "usr_00000014",
+    "type": "campaign_live",
+    "title": "Campaign is now live",
+    "body": "Campaign Product Unboxing: Varman, Joshi-Kocchar and Jha Co. exam prep courses is now live",
+    "read": false,
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000214",
+    "userId": "usr_00000014",
+    "type": "deadline_approaching",
+    "title": "Deadline approaching",
+    "body": "Campaign Varman, Joshi-Kocchar and Jha Co. Monsoon Ready Campaign deadline is approaching",
+    "read": true,
+    "createdAt": "2026-12-06T05:55:00.000Z"
+  },
+  {
+    "id": "ntf_00000215",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2026-12-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000216",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": false,
+    "createdAt": "2026-12-06T08:47:00.000Z"
+  },
+  {
+    "id": "ntf_00000217",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2026-12-04T12:31:00.000Z"
+  },
+  {
+    "id": "ntf_00000218",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-13T14:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000219",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": false,
+    "createdAt": "2027-01-16T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000220",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-12T14:51:00.000Z"
+  },
+  {
+    "id": "ntf_00000221",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-09T06:11:00.000Z"
+  },
+  {
+    "id": "ntf_00000222",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": false,
+    "createdAt": "2027-01-05T14:34:00.000Z"
+  },
+  {
+    "id": "ntf_00000223",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000224",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000225",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": false,
+    "createdAt": "2027-01-05T07:52:00.000Z"
+  },
+  {
+    "id": "ntf_00000226",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000227",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000228",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": false,
+    "createdAt": "2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000229",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000230",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-14T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000231",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": false,
+    "createdAt": "2027-01-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000232",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-07T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000233",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Ahuja, Sethi and Talwar India regarding your application",
+    "read": true,
+    "createdAt": "2027-01-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000234",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Banerjee Pvt Ltd Works regarding your application",
+    "read": false,
+    "createdAt": "2026-12-07T12:53:00.000Z"
+  },
+  {
+    "id": "ntf_00000235",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Banerjee Pvt Ltd Works regarding your application",
+    "read": true,
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000236",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Banerjee Pvt Ltd Works regarding your application",
+    "read": true,
+    "createdAt": "2026-12-16T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000237",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Banerjee Pvt Ltd Works regarding your application",
+    "read": false,
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000238",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Banerjee Pvt Ltd Works regarding your application",
+    "read": true,
+    "createdAt": "2026-12-10T04:43:00.000Z"
+  },
+  {
+    "id": "ntf_00000239",
+    "userId": "usr_00000002",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Banerjee Pvt Ltd Works regarding your application",
+    "read": true,
+    "createdAt": "2026-12-13T17:02:00.000Z"
+  },
+  {
+    "id": "ntf_00000240",
+    "userId": "usr_00000032",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Nair - Shukla Works regarding your application",
+    "read": false,
+    "createdAt": "2026-11-20T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000241",
+    "userId": "usr_00000032",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Nair - Shukla Works regarding your application",
+    "read": true,
+    "createdAt": "2026-11-18T13:02:00.000Z"
+  },
+  {
+    "id": "ntf_00000242",
+    "userId": "usr_00000032",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Nair - Shukla Works regarding your application",
+    "read": true,
+    "createdAt": "2026-11-17T10:58:00.000Z"
+  },
+  {
+    "id": "ntf_00000243",
+    "userId": "usr_00000006",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Sharma Corp Co. regarding your application",
+    "read": false,
+    "createdAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000244",
+    "userId": "usr_00000006",
+    "type": "review_comment",
+    "title": "New review comment",
+    "body": "New message from Sharma Corp Co. regarding your application",
+    "read": true,
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000245",
+    "userId": "usr_00000002",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹44,347 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-12-17T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000246",
+    "userId": "usr_00000006",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹28,312 has been released to your UPI",
+    "read": false,
+    "createdAt": "2026-10-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000247",
+    "userId": "usr_00000022",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹18,175 has been released to your UPI",
+    "read": true,
+    "createdAt": "2027-01-14T11:11:00.000Z"
+  },
+  {
+    "id": "ntf_00000248",
+    "userId": "usr_00000033",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,77,386 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-11-29T07:15:00.000Z"
+  },
+  {
+    "id": "ntf_00000249",
+    "userId": "usr_00000009",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,77,386 has been released to your UPI",
+    "read": false,
+    "createdAt": "2026-12-08T10:47:00.000Z"
+  },
+  {
+    "id": "ntf_00000250",
+    "userId": "usr_00000033",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,77,386 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-11-27T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000251",
+    "userId": "usr_00000013",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,77,386 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-11-17T13:31:00.000Z"
+  },
+  {
+    "id": "ntf_00000252",
+    "userId": "usr_00000031",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹35,934 has been released to your UPI",
+    "read": false,
+    "createdAt": "2026-11-04T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000253",
+    "userId": "usr_00000031",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹35,934 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-11-08T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000254",
+    "userId": "usr_00000031",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹35,934 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-11-12T12:58:00.000Z"
+  },
+  {
+    "id": "ntf_00000255",
+    "userId": "usr_00000031",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹35,934 has been released to your UPI",
+    "read": false,
+    "createdAt": "2026-11-21T16:25:00.000Z"
+  },
+  {
+    "id": "ntf_00000256",
+    "userId": "usr_00000029",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,87,920 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-10-14T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000257",
+    "userId": "usr_00000029",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,87,920 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000258",
+    "userId": "usr_00000029",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,87,920 has been released to your UPI",
+    "read": false,
+    "createdAt": "2026-10-31T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000259",
+    "userId": "usr_00000031",
+    "type": "payout_released",
+    "title": "Payout released",
+    "body": "Your payout of ₹1,87,920 has been released to your UPI",
+    "read": true,
+    "createdAt": "2026-11-09T16:49:00.000Z"
+  },
+  {
+    "id": "ntf_00000260",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000261",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2027-01-15T17:17:00.000Z"
+  },
+  {
+    "id": "ntf_00000262",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-08T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000263",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-02T17:14:00.000Z"
+  },
+  {
+    "id": "ntf_00000264",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2027-01-10T08:32:00.000Z"
+  },
+  {
+    "id": "ntf_00000265",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000266",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-21T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000267",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-12T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000268",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000269",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-09-29T08:51:00.000Z"
+  },
+  {
+    "id": "ntf_00000270",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-27T12:19:00.000Z"
+  },
+  {
+    "id": "ntf_00000271",
+    "userId": "usr_00000037",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-28T06:13:00.000Z"
+  },
+  {
+    "id": "ntf_00000272",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-30T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000273",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2027-01-09T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000274",
+    "userId": "usr_00000042",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-24T07:49:00.000Z"
+  },
+  {
+    "id": "ntf_00000275",
+    "userId": "usr_00000040",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-28T11:02:00.000Z"
+  },
+  {
+    "id": "ntf_00000276",
+    "userId": "usr_00000039",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-11-15T04:58:00.000Z"
+  },
+  {
+    "id": "ntf_00000277",
+    "userId": "usr_00000043",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-08T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000278",
+    "userId": "usr_00000039",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-10-26T17:32:00.000Z"
+  },
+  {
+    "id": "ntf_00000279",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-11-02T08:53:00.000Z"
+  },
+  {
+    "id": "ntf_00000280",
+    "userId": "usr_00000042",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-04T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000281",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-13T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000282",
+    "userId": "usr_00000037",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-10-06T10:56:00.000Z"
+  },
+  {
+    "id": "ntf_00000283",
+    "userId": "usr_00000036",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-01T13:31:00.000Z"
+  },
+  {
+    "id": "ntf_00000284",
+    "userId": "usr_00000039",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-10-20T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000285",
+    "userId": "usr_00000042",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-11-02T17:22:00.000Z"
+  },
+  {
+    "id": "ntf_00000286",
+    "userId": "usr_00000038",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-27T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000287",
+    "userId": "usr_00000042",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-17T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000288",
+    "userId": "usr_00000031",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-06T16:10:00.000Z"
+  },
+  {
+    "id": "ntf_00000289",
+    "userId": "usr_00000039",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-27T16:59:00.000Z"
+  },
+  {
+    "id": "ntf_00000290",
+    "userId": "usr_00000035",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-08T11:53:00.000Z"
+  },
+  {
+    "id": "ntf_00000291",
+    "userId": "usr_00000032",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000292",
+    "userId": "usr_00000032",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-28T17:43:00.000Z"
+  },
+  {
+    "id": "ntf_00000293",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-25T16:32:00.000Z"
+  },
+  {
+    "id": "ntf_00000294",
+    "userId": "usr_00000037",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-29T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000295",
+    "userId": "usr_00000037",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-13T07:03:00.000Z"
+  },
+  {
+    "id": "ntf_00000296",
+    "userId": "usr_00000034",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-31T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000297",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000298",
+    "userId": "usr_00000043",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000299",
+    "userId": "usr_00000032",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-26T12:48:00.000Z"
+  },
+  {
+    "id": "ntf_00000300",
+    "userId": "usr_00000044",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000301",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-04T08:43:00.000Z"
+  },
+  {
+    "id": "ntf_00000302",
+    "userId": "usr_00000036",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-27T10:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000303",
+    "userId": "usr_00000036",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-17T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000304",
+    "userId": "usr_00000044",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000305",
+    "userId": "usr_00000045",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-23T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000306",
+    "userId": "usr_00000034",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2027-01-01T07:23:00.000Z"
+  },
+  {
+    "id": "ntf_00000307",
+    "userId": "usr_00000038",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-14T14:41:00.000Z"
+  },
+  {
+    "id": "ntf_00000308",
+    "userId": "usr_00000041",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-08T15:42:00.000Z"
+  },
+  {
+    "id": "ntf_00000309",
+    "userId": "usr_00000040",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-06T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000310",
+    "userId": "usr_00000031",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-11-28T14:31:00.000Z"
+  },
+  {
+    "id": "ntf_00000311",
+    "userId": "usr_00000043",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-22T15:41:00.000Z"
+  },
+  {
+    "id": "ntf_00000312",
+    "userId": "usr_00000039",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": false,
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000313",
+    "userId": "usr_00000041",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-31T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000314",
+    "userId": "usr_00000001",
+    "type": "assignment_in_edit",
+    "title": "Editing started",
+    "body": "Your assignment status changed to in_edit",
+    "read": true,
+    "createdAt": "2026-12-03T05:23:00.000Z"
+  },
+  {
+    "id": "ntf_00000315",
+    "userId": "usr_00000004",
+    "type": "platform_fee",
+    "title": "Platform fee deducted",
+    "body": "Platform fee of ₹₹11,976 deducted from payout",
+    "read": false,
+    "createdAt": "2027-01-17T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000316",
+    "userId": "usr_00000004",
+    "type": "platform_fee",
+    "title": "Platform fee deducted",
+    "body": "Platform fee of ₹₹14,784 deducted from payout",
+    "read": true,
+    "createdAt": "2026-12-18T08:00:00.000Z"
+  },
+  {
+    "id": "ntf_00000317",
+    "userId": "usr_00000004",
+    "type": "platform_fee",
+    "title": "Platform fee deducted",
+    "body": "Platform fee of ₹₹3,804 deducted from payout",
+    "read": true,
+    "createdAt": "2027-01-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000318",
+    "userId": "usr_00000004",
+    "type": "platform_fee",
+    "title": "Platform fee deducted",
+    "body": "Platform fee of ₹₹9,438 deducted from payout",
+    "read": false,
+    "createdAt": "2026-10-10T04:30:00.000Z"
+  },
+  {
+    "id": "ntf_00000319",
+    "userId": "usr_00000004",
+    "type": "platform_fee",
+    "title": "Platform fee deducted",
+    "body": "Platform fee of ₹₹6,060 deducted from payout",
+    "read": true,
+    "createdAt": "2027-01-05T04:30:00.000Z"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "prompt_1",
+    "prompt": "Build my freelancer profile in Hinglish: a catchy one-line bio, the niches I edit, and a WhatsApp booking line that desi clients actually reply to.",
+    "category": "profile-setup",
+    "tone": "friendly",
+    "exampleOutput": "Delhi-based reel editor | 48-hour turnaround | WhatsApp me to book your next reel"
+  },
+  {
+    "id": "prompt_2",
+    "prompt": "Write a 30-second monsoon chai campaign reel script with a desi hook in the first 3 seconds and a CTA that sounds like a friend's recommendation.",
+    "category": "content-plan",
+    "tone": "youthful",
+    "exampleOutput": "Hook: 'Barish ho ya dhoop, chai banta hai...' Steaming cup, rain on window, lo-fi beat. CTA: 'Order now on Chai Tapri Co.'"
+  },
+  {
+    "id": "prompt_3",
+    "prompt": "Draft a campaign brief for my Ayurvedic skincare launch: objective, deliverables, budget range, and the creator niches I should invite.",
+    "category": "campaign-brief",
+    "tone": "professional",
+    "exampleOutput": "Objective: launch Ayurva Wellness neem face wash. Deliverables: 4 reels, 3 stories. Budget: ₹2-4 lakh. Niches: desi beauty, wellness."
+  },
+  {
+    "id": "prompt_4",
+    "prompt": "Suggest my per-reel rate as a nano creator from Jaipur, and how to negotiate it up when a brand wants five reels in seven days.",
+    "category": "pricing",
+    "tone": "confident",
+    "exampleOutput": "Start at ₹5,000/reel. Ask for ₹7,500 if they want 5 reels in 7 days; point to your 8% engagement rate."
+  },
+  {
+    "id": "prompt_5",
+    "prompt": "Pick my three strongest reels for my portfolio and write one-line Hinglish captions that make brands want to book me.",
+    "category": "portfolio",
+    "tone": "hype",
+    "exampleOutput": "1) 'Swiggy ad cut in 4 hours.' 2) 'Wedding reel, 1.2M views.' 3) 'My desi fitness transformation.'"
+  },
+  {
+    "id": "prompt_6",
+    "prompt": "Find me creators in Delhi-NCR with 10k-100k followers for a festive ethnic wear campaign, and write the outreach DM in Hinglish.",
+    "category": "creator-search",
+    "tone": "crisp",
+    "exampleOutput": "Suggested: @noida_fashion_diary, @delhi_drapes. DM: 'Namaste, DesiWeave Threads festive campaign - collab karein?'"
+  },
+  {
+    "id": "prompt_7",
+    "prompt": "Review this creator-brand contract clause and flag anything unfair in plain Hinglish before I sign.",
+    "category": "contract",
+    "tone": "calm",
+    "exampleOutput": "Watch out: 'exclusivity for 12 months' without pay is too much. Ask for 30 days or a top-up fee."
+  },
+  {
+    "id": "prompt_8",
+    "prompt": "Turn this brand brief into a content plan: 3 reels, 2 stories, posting dates around Diwali, and hooks that stop the scroll.",
+    "category": "brand-deal",
+    "tone": "energetic",
+    "exampleOutput": "Reel 1: unboxing (Oct 18, Dhanteras). Reel 2: puja setup (Oct 20, Diwali). Story: offer code DIPALI20."
+  },
+  {
+    "id": "prompt_9",
+    "prompt": "Create a payout summary for my creators: 60/20/20 split, UPI details masked, and a friendly payment release message.",
+    "category": "payout",
+    "tone": "trustworthy",
+    "exampleOutput": "Creator ₹60,000 | Editor ₹20,000 | Platform ₹20,000 of ₹1 lakh budget. UPI: xxxx****1234. 'Payout released to your UPI!'"
+  },
+  {
+    "id": "prompt_10",
+    "prompt": "Explain GST and TDS basics for Indian freelancers in simple Hinglish, with invoicing do's and don'ts.",
+    "category": "taxes",
+    "tone": "calm",
+    "exampleOutput": "GST: charge it if you cross ₹20 lakh turnover. TDS: 10% deducted by brands. Invoice every client, save receipts."
+  },
+  {
+    "id": "prompt_11",
+    "prompt": "Plan my next 30 days: trending formats, hashtags in Hinglish, and the best times to post for an Indian audience.",
+    "category": "growth",
+    "tone": "hype",
+    "exampleOutput": "Post at 8:30-10:30 PM IST. Hashtags: #DesiReels #MadeInIndia #SmallCreator. Remix trending audio with a desi twist."
+  }
+]

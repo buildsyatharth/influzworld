@@ -591,6 +591,15 @@ export type PayoutRecordUpdateInput = z.infer<typeof PayoutRecordUpdateSchema>
 // Notification
 // ---------------------------------------------------------------------------
 
+export const MetricsDailySchema = z.object({
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "date must be YYYY-MM-DD"),
+  activeUsers: z.number().int().nonnegative(),
+  signups: z.number().int().nonnegative(),
+  campaignsCreated: z.number().int().nonnegative(),
+  gmvInr: z.number().int().nonnegative(),
+})
+export type MetricsDaily = z.infer<typeof MetricsDailySchema>
+
 export const NotificationSchema = z.object({
   id: prefixedId("ntf_"),
   userId: z.string().min(1),
@@ -680,3 +689,10 @@ export const GenZPromptSchema = z.object({
   exampleOutput: z.string().min(1).max(1000),
 })
 export type GenZPrompt = z.infer<typeof GenZPromptSchema>
+
+export const ShowcaseSchema = z.object({
+  partnerBrands: z.array(PartnerBrandSchema),
+  featuredProjects: z.array(FeaturedProjectSchema),
+  spotlightCreators: z.array(SpotlightCreatorSchema),
+})
+export type Showcase = z.infer<typeof ShowcaseSchema>

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "pay_00000001",
+    "assignmentId": "asg_00000009",
+    "creatorInr": 35923,
+    "editorInr": 11974,
+    "platformInr": 11976,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000002",
+    "assignmentId": "asg_00000010",
+    "creatorInr": 44347,
+    "editorInr": 14782,
+    "platformInr": 14784,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000003",
+    "assignmentId": "asg_00000013",
+    "creatorInr": 11409,
+    "editorInr": 3803,
+    "platformInr": 3804,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000004",
+    "assignmentId": "asg_00000014",
+    "creatorInr": 28312,
+    "editorInr": 9437,
+    "platformInr": 9438,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000005",
+    "assignmentId": "asg_00000018",
+    "creatorInr": 18175,
+    "editorInr": 6058,
+    "platformInr": 6060,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000006",
+    "assignmentId": "asg_00000019",
+    "creatorInr": 18175,
+    "editorInr": 6058,
+    "platformInr": 6060,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000007",
+    "assignmentId": "asg_00000040",
+    "creatorInr": 177386,
+    "editorInr": 59128,
+    "platformInr": 59130,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000008",
+    "assignmentId": "asg_00000041",
+    "creatorInr": 177386,
+    "editorInr": 59128,
+    "platformInr": 59130,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000009",
+    "assignmentId": "asg_00000042",
+    "creatorInr": 177386,
+    "editorInr": 59128,
+    "platformInr": 59130,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000010",
+    "assignmentId": "asg_00000043",
+    "creatorInr": 177386,
+    "editorInr": 59128,
+    "platformInr": 59130,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000011",
+    "assignmentId": "asg_00000044",
+    "creatorInr": 35934,
+    "editorInr": 11978,
+    "platformInr": 11979,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000012",
+    "assignmentId": "asg_00000045",
+    "creatorInr": 35934,
+    "editorInr": 11978,
+    "platformInr": 11979,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000013",
+    "assignmentId": "asg_00000046",
+    "creatorInr": 35934,
+    "editorInr": 11978,
+    "platformInr": 11979,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000014",
+    "assignmentId": "asg_00000047",
+    "creatorInr": 35934,
+    "editorInr": 11978,
+    "platformInr": 11979,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000015",
+    "assignmentId": "asg_00000048",
+    "creatorInr": 187920,
+    "editorInr": 62640,
+    "platformInr": 62641,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000016",
+    "assignmentId": "asg_00000049",
+    "creatorInr": 187920,
+    "editorInr": 62640,
+    "platformInr": 62641,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000017",
+    "assignmentId": "asg_00000050",
+    "creatorInr": 187920,
+    "editorInr": 62640,
+    "platformInr": 62641,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000018",
+    "assignmentId": "asg_00000051",
+    "creatorInr": 187920,
+    "editorInr": 62640,
+    "platformInr": 62641,
+    "status": "released"
+  },
+  {
+    "id": "pay_00000019",
+    "assignmentId": "asg_00000069",
+    "creatorInr": 108886,
+    "editorInr": 36295,
+    "platformInr": 36297,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000020",
+    "assignmentId": "asg_00000070",
+    "creatorInr": 108886,
+    "editorInr": 36295,
+    "platformInr": 36297,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000021",
+    "assignmentId": "asg_00000071",
+    "creatorInr": 108886,
+    "editorInr": 36295,
+    "platformInr": 36297,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000022",
+    "assignmentId": "asg_00000072",
+    "creatorInr": 11409,
+    "editorInr": 3803,
+    "platformInr": 3804,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000023",
+    "assignmentId": "asg_00000073",
+    "creatorInr": 11409,
+    "editorInr": 3803,
+    "platformInr": 3804,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000024",
+    "assignmentId": "asg_00000074",
+    "creatorInr": 178467,
+    "editorInr": 59489,
+    "platformInr": 59489,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000025",
+    "assignmentId": "asg_00000075",
+    "creatorInr": 178467,
+    "editorInr": 59489,
+    "platformInr": 59489,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000026",
+    "assignmentId": "asg_00000076",
+    "creatorInr": 178467,
+    "editorInr": 59489,
+    "platformInr": 59489,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000027",
+    "assignmentId": "asg_00000077",
+    "creatorInr": 121513,
+    "editorInr": 40504,
+    "platformInr": 40505,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000028",
+    "assignmentId": "asg_00000078",
+    "creatorInr": 121513,
+    "editorInr": 40504,
+    "platformInr": 40505,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000029",
+    "assignmentId": "asg_00000079",
+    "creatorInr": 121513,
+    "editorInr": 40504,
+    "platformInr": 40505,
+    "status": "pending"
+  },
+  {
+    "id": "pay_00000030",
+    "assignmentId": "asg_00000080",
+    "creatorInr": 121513,
+    "editorInr": 40504,
+    "platformInr": 40505,
+    "status": "pending"
+  }
+]

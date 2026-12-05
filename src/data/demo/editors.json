@@ -4,33 +4,31 @@
     "userId": "usr_00000001",
     "tools": [
       "CapCut",
-      "Premiere Pro",
       "After Effects",
-      "DaVinci Resolve"
+      "DaVinci Resolve",
+      "Premiere Pro"
     ],
     "specialties": [
-      "motion graphics",
-      "reels",
-      "long-form"
+      "reels"
     ],
-    "turnaroundHours": 14,
-    "pricePerReelInr": 4021,
+    "turnaroundHours": 31,
+    "pricePerReelInr": 4928,
     "ratingAvg": 4.9,
     "completedJobs": 89,
-    "city": "Nagpur",
+    "city": "Mumbai",
     "portfolio": [
       {
-        "title": "Color Grading Showreel",
+        "title": "Wedding Film Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-100/400/300",
         "link": "https://picsum.photos/seed/demo-editor-0-0/800/600"
       },
       {
-        "title": "Short-form Content Reel",
+        "title": "Motion Graphics Reel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-101/400/300",
         "link": "https://picsum.photos/seed/demo-editor-0-1/800/600"
       },
       {
-        "title": "Wedding Film Edit",
+        "title": "Social Media Ad Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-102/400/300",
         "link": "https://picsum.photos/seed/demo-editor-0-2/800/600"
       }
@@ -40,27 +38,27 @@
     "id": "edt_00000002",
     "userId": "usr_00000031",
     "tools": [
-      "Premiere Pro",
       "After Effects",
-      "CapCut"
+      "DaVinci Resolve",
+      "Premiere Pro"
     ],
     "specialties": [
-      "color grading",
+      "motion graphics",
       "long-form"
     ],
-    "turnaroundHours": 48,
-    "pricePerReelInr": 5019,
-    "ratingAvg": 4.6,
-    "completedJobs": 110,
-    "city": "Pune",
+    "turnaroundHours": 43,
+    "pricePerReelInr": 3354,
+    "ratingAvg": 4.3,
+    "completedJobs": 125,
+    "city": "Chandigarh",
     "portfolio": [
       {
-        "title": "Wedding Film Edit",
+        "title": "Music Video Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-110/400/300",
         "link": "https://picsum.photos/seed/demo-editor-1-0/800/600"
       },
       {
-        "title": "Corporate Promo Edit",
+        "title": "Color Grading Showreel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-111/400/300",
         "link": "https://picsum.photos/seed/demo-editor-1-1/800/600"
       },
@@ -75,22 +73,24 @@
     "id": "edt_00000003",
     "userId": "usr_00000032",
     "tools": [
-      "CapCut",
+      "DaVinci Resolve",
       "After Effects",
-      "Premiere Pro"
+      "Premiere Pro",
+      "CapCut"
     ],
     "specialties": [
-      "motion graphics",
-      "color grading"
+      "color grading",
+      "reels",
+      "motion graphics"
     ],
-    "turnaroundHours": 88,
-    "pricePerReelInr": 5970,
-    "ratingAvg": 4.4,
-    "completedJobs": 12,
-    "city": "Lucknow",
+    "turnaroundHours": 22,
+    "pricePerReelInr": 3143,
+    "ratingAvg": 4.8,
+    "completedJobs": 22,
+    "city": "Coimbatore",
     "portfolio": [
       {
-        "title": "Long-form Documentary Cut",
+        "title": "Color Grading Showreel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-120/400/300",
         "link": "https://picsum.photos/seed/demo-editor-2-0/800/600"
       },
@@ -100,7 +100,7 @@
         "link": "https://picsum.photos/seed/demo-editor-2-1/800/600"
       },
       {
-        "title": "Brand Story Edit",
+        "title": "Music Video Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-122/400/300",
         "link": "https://picsum.photos/seed/demo-editor-2-2/800/600"
       }
@@ -110,26 +110,26 @@
     "id": "edt_00000004",
     "userId": "usr_00000034",
     "tools": [
-      "After Effects",
-      "CapCut",
-      "DaVinci Resolve"
+      "DaVinci Resolve",
+      "After Effects"
     ],
     "specialties": [
-      "color grading"
+      "long-form",
+      "motion graphics"
     ],
-    "turnaroundHours": 86,
-    "pricePerReelInr": 1931,
-    "ratingAvg": 4.1,
-    "completedJobs": 52,
-    "city": "Delhi",
+    "turnaroundHours": 16,
+    "pricePerReelInr": 1104,
+    "ratingAvg": 4,
+    "completedJobs": 49,
+    "city": "Indore",
     "portfolio": [
       {
-        "title": "Color Grading Showreel",
+        "title": "Reel Editing Masterclass",
         "thumbnailUrl": "https://picsum.photos/seed/demo-130/400/300",
         "link": "https://picsum.photos/seed/demo-editor-3-0/800/600"
       },
       {
-        "title": "Motion Graphics Reel",
+        "title": "Social Media Ad Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-131/400/300",
         "link": "https://picsum.photos/seed/demo-editor-3-1/800/600"
       },
@@ -145,27 +145,27 @@
     "userId": "usr_00000035",
     "tools": [
       "Premiere Pro",
-      "CapCut",
-      "DaVinci Resolve"
+      "DaVinci Resolve",
+      "After Effects",
+      "CapCut"
     ],
     "specialties": [
       "long-form",
-      "reels",
-      "motion graphics"
+      "color grading"
     ],
-    "turnaroundHours": 95,
-    "pricePerReelInr": 5432,
-    "ratingAvg": 4.1,
-    "completedJobs": 139,
-    "city": "Delhi",
+    "turnaroundHours": 64,
+    "pricePerReelInr": 2985,
+    "ratingAvg": 4.3,
+    "completedJobs": 34,
+    "city": "Surat",
     "portfolio": [
       {
-        "title": "Motion Graphics Reel",
+        "title": "Reel Editing Masterclass",
         "thumbnailUrl": "https://picsum.photos/seed/demo-140/400/300",
         "link": "https://picsum.photos/seed/demo-editor-4-0/800/600"
       },
       {
-        "title": "Short-form Content Reel",
+        "title": "Event Highlight Reel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-141/400/300",
         "link": "https://picsum.photos/seed/demo-editor-4-1/800/600"
       },
@@ -180,33 +180,31 @@
     "id": "edt_00000006",
     "userId": "usr_00000036",
     "tools": [
+      "CapCut",
       "Premiere Pro",
-      "DaVinci Resolve",
-      "CapCut"
+      "DaVinci Resolve"
     ],
     "specialties": [
-      "long-form",
-      "motion graphics",
-      "color grading"
+      "reels"
     ],
-    "turnaroundHours": 29,
-    "pricePerReelInr": 3645,
-    "ratingAvg": 4.6,
-    "completedJobs": 47,
-    "city": "Ahmedabad",
+    "turnaroundHours": 32,
+    "pricePerReelInr": 834,
+    "ratingAvg": 4.3,
+    "completedJobs": 40,
+    "city": "Nashik",
     "portfolio": [
       {
-        "title": "Brand Story Edit",
+        "title": "Corporate Promo Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-150/400/300",
         "link": "https://picsum.photos/seed/demo-editor-5-0/800/600"
       },
       {
-        "title": "Motion Graphics Reel",
+        "title": "Music Video Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-151/400/300",
         "link": "https://picsum.photos/seed/demo-editor-5-1/800/600"
       },
       {
-        "title": "Music Video Edit",
+        "title": "Brand Story Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-152/400/300",
         "link": "https://picsum.photos/seed/demo-editor-5-2/800/600"
       }
@@ -216,31 +214,32 @@
     "id": "edt_00000007",
     "userId": "usr_00000037",
     "tools": [
-      "Premiere Pro",
-      "After Effects",
-      "DaVinci Resolve"
+      "DaVinci Resolve",
+      "CapCut"
     ],
     "specialties": [
+      "motion graphics",
+      "reels",
       "long-form"
     ],
-    "turnaroundHours": 81,
-    "pricePerReelInr": 2712,
-    "ratingAvg": 4.6,
-    "completedJobs": 93,
-    "city": "Jaipur",
+    "turnaroundHours": 46,
+    "pricePerReelInr": 3684,
+    "ratingAvg": 4.7,
+    "completedJobs": 126,
+    "city": "Bhubaneswar",
     "portfolio": [
       {
-        "title": "Reel Editing Masterclass",
+        "title": "Event Highlight Reel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-160/400/300",
         "link": "https://picsum.photos/seed/demo-editor-6-0/800/600"
       },
       {
-        "title": "Motion Graphics Reel",
+        "title": "YouTube Video Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-161/400/300",
         "link": "https://picsum.photos/seed/demo-editor-6-1/800/600"
       },
       {
-        "title": "Corporate Promo Edit",
+        "title": "Wedding Film Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-162/400/300",
         "link": "https://picsum.photos/seed/demo-editor-6-2/800/600"
       }
@@ -251,17 +250,18 @@
     "userId": "usr_00000038",
     "tools": [
       "Premiere Pro",
-      "CapCut"
+      "DaVinci Resolve"
     ],
     "specialties": [
-      "color grading",
-      "motion graphics"
+      "motion graphics",
+      "long-form",
+      "reels"
     ],
-    "turnaroundHours": 19,
-    "pricePerReelInr": 2710,
-    "ratingAvg": 4.3,
-    "completedJobs": 81,
-    "city": "Nagpur",
+    "turnaroundHours": 47,
+    "pricePerReelInr": 5818,
+    "ratingAvg": 3.9,
+    "completedJobs": 32,
+    "city": "Visakhapatnam",
     "portfolio": [
       {
         "title": "Color Grading Showreel",
@@ -274,7 +274,7 @@
         "link": "https://picsum.photos/seed/demo-editor-7-1/800/600"
       },
       {
-        "title": "Motion Graphics Reel",
+        "title": "Short-form Content Reel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-172/400/300",
         "link": "https://picsum.photos/seed/demo-editor-7-2/800/600"
       }
@@ -284,33 +284,31 @@
     "id": "edt_00000009",
     "userId": "usr_00000039",
     "tools": [
+      "After Effects",
       "Premiere Pro",
-      "CapCut",
-      "DaVinci Resolve",
-      "After Effects"
+      "CapCut"
     ],
     "specialties": [
-      "color grading",
-      "motion graphics"
+      "long-form"
     ],
-    "turnaroundHours": 73,
-    "pricePerReelInr": 2929,
-    "ratingAvg": 4.7,
-    "completedJobs": 25,
-    "city": "Pune",
+    "turnaroundHours": 94,
+    "pricePerReelInr": 3749,
+    "ratingAvg": 4.8,
+    "completedJobs": 125,
+    "city": "Jabalpur",
     "portfolio": [
       {
-        "title": "Color Grading Showreel",
+        "title": "Music Video Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-180/400/300",
         "link": "https://picsum.photos/seed/demo-editor-8-0/800/600"
       },
       {
-        "title": "Music Video Edit",
+        "title": "Corporate Promo Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-181/400/300",
         "link": "https://picsum.photos/seed/demo-editor-8-1/800/600"
       },
       {
-        "title": "Reel Editing Masterclass",
+        "title": "Event Highlight Reel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-182/400/300",
         "link": "https://picsum.photos/seed/demo-editor-8-2/800/600"
       }
@@ -321,18 +319,20 @@
     "userId": "usr_00000040",
     "tools": [
       "After Effects",
-      "Premiere Pro"
+      "CapCut",
+      "Premiere Pro",
+      "DaVinci Resolve"
     ],
     "specialties": [
-      "long-form",
+      "reels",
       "motion graphics",
       "color grading"
     ],
     "turnaroundHours": 55,
-    "pricePerReelInr": 4018,
-    "ratingAvg": 4.4,
-    "completedJobs": 119,
-    "city": "Bhopal",
+    "pricePerReelInr": 2390,
+    "ratingAvg": 5,
+    "completedJobs": 89,
+    "city": "Gwalior",
     "portfolio": [
       {
         "title": "Social Media Ad Edit",
@@ -340,12 +340,12 @@
         "link": "https://picsum.photos/seed/demo-editor-9-0/800/600"
       },
       {
-        "title": "Short-form Content Reel",
+        "title": "Reel Editing Masterclass",
         "thumbnailUrl": "https://picsum.photos/seed/demo-191/400/300",
         "link": "https://picsum.photos/seed/demo-editor-9-1/800/600"
       },
       {
-        "title": "Music Video Edit",
+        "title": "Color Grading Showreel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-192/400/300",
         "link": "https://picsum.photos/seed/demo-editor-9-2/800/600"
       }
@@ -355,33 +355,32 @@
     "id": "edt_00000011",
     "userId": "usr_00000041",
     "tools": [
-      "Premiere Pro",
       "After Effects",
-      "DaVinci Resolve"
+      "CapCut",
+      "Premiere Pro"
     ],
     "specialties": [
-      "reels",
-      "color grading",
-      "long-form"
+      "motion graphics",
+      "color grading"
     ],
-    "turnaroundHours": 33,
-    "pricePerReelInr": 2241,
-    "ratingAvg": 4.4,
-    "completedJobs": 52,
-    "city": "Kochi",
+    "turnaroundHours": 80,
+    "pricePerReelInr": 3599,
+    "ratingAvg": 4.9,
+    "completedJobs": 54,
+    "city": "Thiruvananthapuram",
     "portfolio": [
       {
-        "title": "Social Media Ad Edit",
+        "title": "Brand Story Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-200/400/300",
         "link": "https://picsum.photos/seed/demo-editor-10-0/800/600"
       },
       {
-        "title": "Event Highlight Reel",
+        "title": "Social Media Ad Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-201/400/300",
         "link": "https://picsum.photos/seed/demo-editor-10-1/800/600"
       },
       {
-        "title": "Music Video Edit",
+        "title": "Color Grading Showreel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-202/400/300",
         "link": "https://picsum.photos/seed/demo-editor-10-2/800/600"
       }
@@ -390,6 +389,110 @@
   {
     "id": "edt_00000012",
     "userId": "usr_00000042",
+    "tools": [
+      "DaVinci Resolve",
+      "CapCut",
+      "Premiere Pro"
+    ],
+    "specialties": [
+      "long-form",
+      "reels",
+      "color grading"
+    ],
+    "turnaroundHours": 24,
+    "pricePerReelInr": 2187,
+    "ratingAvg": 4.8,
+    "completedJobs": 68,
+    "city": "Visakhapatnam",
+    "portfolio": [
+      {
+        "title": "Short-form Content Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-210/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-11-0/800/600"
+      },
+      {
+        "title": "Corporate Promo Edit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-211/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-11-1/800/600"
+      },
+      {
+        "title": "Color Grading Showreel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-212/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-11-2/800/600"
+      }
+    ]
+  },
+  {
+    "id": "edt_00000013",
+    "userId": "usr_00000043",
+    "tools": [
+      "DaVinci Resolve",
+      "CapCut"
+    ],
+    "specialties": [
+      "reels",
+      "color grading"
+    ],
+    "turnaroundHours": 55,
+    "pricePerReelInr": 4804,
+    "ratingAvg": 4,
+    "completedJobs": 5,
+    "city": "Udaipur",
+    "portfolio": [
+      {
+        "title": "Corporate Promo Edit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-220/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-12-0/800/600"
+      },
+      {
+        "title": "Wedding Film Edit",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-221/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-12-1/800/600"
+      },
+      {
+        "title": "Long-form Documentary Cut",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-222/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-12-2/800/600"
+      }
+    ]
+  },
+  {
+    "id": "edt_00000014",
+    "userId": "usr_00000044",
+    "tools": [
+      "After Effects",
+      "Premiere Pro",
+      "CapCut"
+    ],
+    "specialties": [
+      "reels"
+    ],
+    "turnaroundHours": 38,
+    "pricePerReelInr": 3238,
+    "ratingAvg": 4.2,
+    "completedJobs": 31,
+    "city": "Jabalpur",
+    "portfolio": [
+      {
+        "title": "Long-form Documentary Cut",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-230/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-13-0/800/600"
+      },
+      {
+        "title": "Short-form Content Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-231/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-13-1/800/600"
+      },
+      {
+        "title": "Motion Graphics Reel",
+        "thumbnailUrl": "https://picsum.photos/seed/demo-232/400/300",
+        "link": "https://picsum.photos/seed/demo-editor-13-2/800/600"
+      }
+    ]
+  },
+  {
+    "id": "edt_00000015",
+    "userId": "usr_00000045",
     "tools": [
       "CapCut",
       "Premiere Pro"
@@ -402,121 +505,20 @@
     "pricePerReelInr": 3466,
     "ratingAvg": 4.5,
     "completedJobs": 23,
-    "city": "Pune",
+    "city": "Gwalior",
     "portfolio": [
       {
         "title": "Brand Story Edit",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-210/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-11-0/800/600"
-      },
-      {
-        "title": "Motion Graphics Reel",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-211/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-11-1/800/600"
-      },
-      {
-        "title": "Corporate Promo Edit",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-212/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-11-2/800/600"
-      }
-    ]
-  },
-  {
-    "id": "edt_00000013",
-    "userId": "usr_00000043",
-    "tools": [
-      "CapCut",
-      "After Effects"
-    ],
-    "specialties": [
-      "long-form"
-    ],
-    "turnaroundHours": 24,
-    "pricePerReelInr": 4157,
-    "ratingAvg": 4.9,
-    "completedJobs": 32,
-    "city": "Bengaluru",
-    "portfolio": [
-      {
-        "title": "Brand Story Edit",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-220/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-12-0/800/600"
-      },
-      {
-        "title": "Music Video Edit",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-221/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-12-1/800/600"
-      },
-      {
-        "title": "Short-form Content Reel",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-222/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-12-2/800/600"
-      }
-    ]
-  },
-  {
-    "id": "edt_00000014",
-    "userId": "usr_00000044",
-    "tools": [
-      "After Effects",
-      "CapCut"
-    ],
-    "specialties": [
-      "reels"
-    ],
-    "turnaroundHours": 34,
-    "pricePerReelInr": 4072,
-    "ratingAvg": 4.9,
-    "completedJobs": 21,
-    "city": "Coimbatore",
-    "portfolio": [
-      {
-        "title": "Corporate Promo Edit",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-230/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-13-0/800/600"
-      },
-      {
-        "title": "Long-form Documentary Cut",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-231/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-13-1/800/600"
-      },
-      {
-        "title": "Wedding Film Edit",
-        "thumbnailUrl": "https://picsum.photos/seed/demo-232/400/300",
-        "link": "https://picsum.photos/seed/demo-editor-13-2/800/600"
-      }
-    ]
-  },
-  {
-    "id": "edt_00000015",
-    "userId": "usr_00000045",
-    "tools": [
-      "Premiere Pro",
-      "After Effects",
-      "DaVinci Resolve"
-    ],
-    "specialties": [
-      "long-form",
-      "reels"
-    ],
-    "turnaroundHours": 80,
-    "pricePerReelInr": 2733,
-    "ratingAvg": 4.2,
-    "completedJobs": 18,
-    "city": "Bhopal",
-    "portfolio": [
-      {
-        "title": "Music Video Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-240/400/300",
         "link": "https://picsum.photos/seed/demo-editor-14-0/800/600"
       },
       {
-        "title": "Long-form Documentary Cut",
+        "title": "Motion Graphics Reel",
         "thumbnailUrl": "https://picsum.photos/seed/demo-241/400/300",
         "link": "https://picsum.photos/seed/demo-editor-14-1/800/600"
       },
       {
-        "title": "YouTube Video Edit",
+        "title": "Corporate Promo Edit",
         "thumbnailUrl": "https://picsum.photos/seed/demo-242/400/300",
         "link": "https://picsum.photos/seed/demo-editor-14-2/800/600"
       }

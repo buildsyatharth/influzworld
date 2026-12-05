@@ -21,6 +21,30 @@ ID prefixes are enforced at runtime by Zod regex in `prefixedId()`.
 
 ---
 
+## Row counts (generated output, src/data/demo/)
+
+All counts are deterministic for the fixed seed (20261204).
+
+| File | Rows | Notes |
+|------|------|-------|
+| users.json | 45 | 3 fixed logins (alex/jordan/sam) + 1 admin + 41 across creator/editor/brand/freelancer |
+| creators.json | 30 | Indian creators; city tier mix ~40/45/15 (tier1/tier2/tier3) |
+| editors.json | 15 | |
+| brands.json | 15 | Fictional D2C/startup brands (BRAND_BLOCKLIST respected) |
+| campaigns.json | 30 | draft 3 / open 10 / in_progress 9 / completed 6 / cancelled 2 |
+| assignments.json | 80 | every status ≥ 12 (invited 12, accepted 13, in_edit 13, in_review 12, approved 15, paid 15) |
+| media_assets.json | 205 | raw/edit/final/thumbnail per assignment stage; cdn.example.com URLs only |
+| reviews.json | 252 | Hinglish copy; videoSecond within asset duration |
+| payouts.json | 30 | one per approved/paid assignment; 60/20/20 split via splitPayout() |
+| notifications.json | 319 | Derived from real events; payout notifications mention UPI |
+| login_events.json | ~1,500 | 90 days (2026-03-02..2026-05-30); weekday-heavy, 20:00-23:00 IST peaks, festival/IPL spikes |
+| metrics-daily.json | 90 | activeUsers derived exactly from login_events; simulated signups/campaignsCreated/gmvInr |
+| showcase.json | 12 / 8 / 9 | partnerBrands / featuredProjects / spotlightCreators (seed-pool entries only) |
+| genz-prompts.json | 11 | Gen-Z onboarding prompts, Indian English + light Hinglish |
+| brief-fallback.json | 1 | Single CampaignBrief used when the AI route fails |
+
+---
+
 ## 1. User
 
 | Field | Type | Required | Example | Referenced By |
@@ -410,3 +434,60 @@ type User = z.infer<typeof UserSchema>              // full record
 type UserCreateInput = z.infer<typeof UserCreateSchema>  // creation payload
 type UserUpdateInput = z.infer<typeof UserUpdateSchema>  // partial update payload
 ```
+
+---
+
+## 13. MetricsDaily (metrics-daily.json)
+
+Simulated daily analytics for the 90-day login window, consumed by Yug's analytics widgets.
+
+| Field | Type | Required | Example | Notes |
+|-------|------|----------|---------|-------|
+| date | string (YYYY-MM-DD) | Yes | `2026-03-15` | One row per day in the login window |
+| activeUsers | number (int, >=0) | Yes | `24` | Distinct users with ≥1 login that day — derived exactly from login_events.json |
+| signups | number (int, >=0) | Yes | `3` | Simulated, follows the same growth trend as logins |
+| campaignsCreated | number (int, >=0) | Yes | `1` | Simulated campaign starts that day |
+| gmvInr | number (int, >=0) | Yes | `95000` | Simulated GMV in INR, integer |
+
+`activeUsers` is verified against login_events.json by `npm run validate:data`.
+
+---
+
+## 14. BriefFallback (brief-fallback.json)
+
+A single `CampaignBrief` used when the AI brief-generation route (Yatharth's pipeline) fails. Validated via `CampaignBriefSchema`:
+
+| Field | Type | Example |
+|-------|------|---------|
+| objective | string | `Launch awareness for a festive product line with regional creators across Instagram and YouTube Shorts` |
+| deliverables | string[] | `["3 reels", "2 stories"]` |
+| hooks | string[] | `["Festive ready in three clicks", "Desi quality, festive vibes"]` |
+| tone | string | `festive` |
+
+---
+
+## How to regenerate
+
+All demo data is deterministic and produced from a single fixed seed (`DEMO_SEED = 20261204`):
+
+```sh
+# Generate every file in src/data/demo/ (Zod-validated before write)
+npm run generate:data   # tsx scripts/generate-demo-data.ts
+
+# Validate everything and fail the build on any issue
+npm run validate:data   # tsx scripts/validate-demo-data.ts
+```
+
+- `scripts/generate-demo-data.ts` seeds `@faker-js/faker` (en_IN) with the fixed seed, pins a fixed bcrypt salt, generates every row in a fixed order, validates through the Zod schemas in `src/lib/schemas.ts`, and writes 16 JSON files to `src/data/demo/` with stable 2-space indentation. Running it twice produces byte-identical files (verified via SHA-256).
+- `scripts/validate-demo-data.ts` parses every file through Zod, verifies foreign keys, payout splits (`creatorInr + editorInr + platformInr === campaign.budgetInr`), assignment status quotas (every status ≥ 6), monotonic `statusHistory`, review `videoSecond ≤ asset` duration, fixed accounts (alex/jordan/sam/admin with bcrypt-verified `password123` hashes), duplicate IDs, and Indian-realism rules that fail the build: name-region match ≥ 90%, city tier mix within 5 points of 40/45/15, price non-decreasing with follower tier, `engagementRate` decreasing with followers, no blocklisted brands, emails only on example.com/.org, no phone/Aadhaar/PAN/GSTIN-like patterns anywhere, no duplicate names/handles or over-repeated review comments, IST-consistent timestamps, integer INR amounts. Exits non-zero on any failure.
+
+Clean clone flow:
+
+```sh
+git clone <repo> influzworld
+cd influzworld && npm install
+npm run generate:data
+npm run validate:data   # must print RESULT: PASS, exit 0
+```
+
+The generated `src/data/demo/` files are the shared fixture for Aaradhy (backend/repo layer), Yug (landing page + analytics widgets), and Yatharth (integration pipeline).

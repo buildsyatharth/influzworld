@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2026-03-02",
+    "activeUsers": 9,
+    "signups": 1,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-03",
+    "activeUsers": 17,
+    "signups": 1,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-04",
+    "activeUsers": 10,
+    "signups": 1,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-05",
+    "activeUsers": 11,
+    "signups": 1,
+    "campaignsCreated": 1,
+    "gmvInr": 57815
+  },
+  {
+    "date": "2026-03-06",
+    "activeUsers": 10,
+    "signups": 1,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-07",
+    "activeUsers": 3,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 53355
+  },
+  {
+    "date": "2026-03-08",
+    "activeUsers": 5,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-09",
+    "activeUsers": 9,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 54021
+  },
+  {
+    "date": "2026-03-10",
+    "activeUsers": 9,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 59227
+  },
+  {
+    "date": "2026-03-11",
+    "activeUsers": 10,
+    "signups": 1,
+    "campaignsCreated": 1,
+    "gmvInr": 46645
+  },
+  {
+    "date": "2026-03-12",
+    "activeUsers": 11,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-13",
+    "activeUsers": 9,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-14",
+    "activeUsers": 4,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-15",
+    "activeUsers": 5,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-16",
+    "activeUsers": 10,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-17",
+    "activeUsers": 10,
+    "signups": 1,
+    "campaignsCreated": 1,
+    "gmvInr": 59681
+  },
+  {
+    "date": "2026-03-18",
+    "activeUsers": 11,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-19",
+    "activeUsers": 9,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 59858
+  },
+  {
+    "date": "2026-03-20",
+    "activeUsers": 17,
+    "signups": 2,
+    "campaignsCreated": 0,
+    "gmvInr": 0
+  },
+  {
+    "date": "2026-03-21",
+    "activeUsers": 5,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 61586
+  },
+  {
+    "date": "2026-03-22",
+    "activeUsers": 16,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 53010
+  },
+  {
+    "date": "2026-03-23",
+    "activeUsers": 11,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 57077
+  },
+  {
+    "date": "2026-03-24",
+    "activeUsers": 16,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 57427
+  },
+  {
+    "date": "2026-03-25",
+    "activeUsers": 10,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 59641
+  },
+  {
+    "date": "2026-03-26",
+    "activeUsers": 15,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 59115
+  },
+  {
+    "date": "2026-03-27",
+    "activeUsers": 10,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 52405
+  },
+  {
+    "date": "2026-03-28",
+    "activeUsers": 14,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 53031
+  },
+  {
+    "date": "2026-03-29",
+    "activeUsers": 16,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 66472
+  },
+  {
+    "date": "2026-03-30",
+    "activeUsers": 18,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 63510
+  },
+  {
+    "date": "2026-03-31",
+    "activeUsers": 17,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 53982
+  },
+  {
+    "date": "2026-04-01",
+    "activeUsers": 10,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 61068
+  },
+  {
+    "date": "2026-04-02",
+    "activeUsers": 14,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 68659
+  },
+  {
+    "date": "2026-04-03",
+    "activeUsers": 11,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 64607
+  },
+  {
+    "date": "2026-04-04",
+    "activeUsers": 17,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 73069
+  },
+  {
+    "date": "2026-04-05",
+    "activeUsers": 18,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 65551
+  },
+  {
+    "date": "2026-04-06",
+    "activeUsers": 10,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 62819
+  },
+  {
+    "date": "2026-04-07",
+    "activeUsers": 18,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 60982
+  },
+  {
+    "date": "2026-04-08",
+    "activeUsers": 12,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 68535
+  },
+  {
+    "date": "2026-04-09",
+    "activeUsers": 17,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 62344
+  },
+  {
+    "date": "2026-04-10",
+    "activeUsers": 10,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 68723
+  },
+  {
+    "date": "2026-04-11",
+    "activeUsers": 16,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 66039
+  },
+  {
+    "date": "2026-04-12",
+    "activeUsers": 20,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 73289
+  },
+  {
+    "date": "2026-04-13",
+    "activeUsers": 12,
+    "signups": 2,
+    "campaignsCreated": 1,
+    "gmvInr": 78975
+  },
+  {
+    "date": "2026-04-14",
+    "activeUsers": 16,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 61338
+  },
+  {
+    "date": "2026-04-15",
+    "activeUsers": 12,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 65155
+  },
+  {
+    "date": "2026-04-16",
+    "activeUsers": 18,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 66077
+  },
+  {
+    "date": "2026-04-17",
+    "activeUsers": 11,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 70064
+  },
+  {
+    "date": "2026-04-18",
+    "activeUsers": 15,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 69665
+  },
+  {
+    "date": "2026-04-19",
+    "activeUsers": 17,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 67780
+  },
+  {
+    "date": "2026-04-20",
+    "activeUsers": 12,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 65647
+  },
+  {
+    "date": "2026-04-21",
+    "activeUsers": 20,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 78545
+  },
+  {
+    "date": "2026-04-22",
+    "activeUsers": 10,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 79922
+  },
+  {
+    "date": "2026-04-23",
+    "activeUsers": 18,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 75829
+  },
+  {
+    "date": "2026-04-24",
+    "activeUsers": 12,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 75619
+  },
+  {
+    "date": "2026-04-25",
+    "activeUsers": 15,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 83766
+  },
+  {
+    "date": "2026-04-26",
+    "activeUsers": 17,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 71801
+  },
+  {
+    "date": "2026-04-27",
+    "activeUsers": 13,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 75221
+  },
+  {
+    "date": "2026-04-28",
+    "activeUsers": 17,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 75650
+  },
+  {
+    "date": "2026-04-29",
+    "activeUsers": 11,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 148499
+  },
+  {
+    "date": "2026-04-30",
+    "activeUsers": 16,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 144589
+  },
+  {
+    "date": "2026-05-01",
+    "activeUsers": 13,
+    "signups": 3,
+    "campaignsCreated": 1,
+    "gmvInr": 70410
+  },
+  {
+    "date": "2026-05-02",
+    "activeUsers": 18,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 155148
+  },
+  {
+    "date": "2026-05-03",
+    "activeUsers": 20,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 84750
+  },
+  {
+    "date": "2026-05-04",
+    "activeUsers": 12,
+    "signups": 3,
+    "campaignsCreated": 2,
+    "gmvInr": 173920
+  },
+  {
+    "date": "2026-05-05",
+    "activeUsers": 18,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 167315
+  },
+  {
+    "date": "2026-05-06",
+    "activeUsers": 14,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 166316
+  },
+  {
+    "date": "2026-05-07",
+    "activeUsers": 21,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 83526
+  },
+  {
+    "date": "2026-05-08",
+    "activeUsers": 12,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 173524
+  },
+  {
+    "date": "2026-05-09",
+    "activeUsers": 18,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 92165
+  },
+  {
+    "date": "2026-05-10",
+    "activeUsers": 18,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 75687
+  },
+  {
+    "date": "2026-05-11",
+    "activeUsers": 11,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 179679
+  },
+  {
+    "date": "2026-05-12",
+    "activeUsers": 18,
+    "signups": 4,
+    "campaignsCreated": 1,
+    "gmvInr": 94484
+  },
+  {
+    "date": "2026-05-13",
+    "activeUsers": 12,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 155616
+  },
+  {
+    "date": "2026-05-14",
+    "activeUsers": 22,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 174559
+  },
+  {
+    "date": "2026-05-15",
+    "activeUsers": 13,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 169940
+  },
+  {
+    "date": "2026-05-16",
+    "activeUsers": 21,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 179419
+  },
+  {
+    "date": "2026-05-17",
+    "activeUsers": 17,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 172896
+  },
+  {
+    "date": "2026-05-18",
+    "activeUsers": 13,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 163308
+  },
+  {
+    "date": "2026-05-19",
+    "activeUsers": 19,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 184782
+  },
+  {
+    "date": "2026-05-20",
+    "activeUsers": 15,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 180538
+  },
+  {
+    "date": "2026-05-21",
+    "activeUsers": 19,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 164893
+  },
+  {
+    "date": "2026-05-22",
+    "activeUsers": 13,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 193904
+  },
+  {
+    "date": "2026-05-23",
+    "activeUsers": 21,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 174728
+  },
+  {
+    "date": "2026-05-24",
+    "activeUsers": 16,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 166869
+  },
+  {
+    "date": "2026-05-25",
+    "activeUsers": 14,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 196561
+  },
+  {
+    "date": "2026-05-26",
+    "activeUsers": 21,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 193144
+  },
+  {
+    "date": "2026-05-27",
+    "activeUsers": 13,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 183068
+  },
+  {
+    "date": "2026-05-28",
+    "activeUsers": 21,
+    "signups": 4,
+    "campaignsCreated": 2,
+    "gmvInr": 174289
+  },
+  {
+    "date": "2026-05-29",
+    "activeUsers": 13,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 175083
+  },
+  {
+    "date": "2026-05-30",
+    "activeUsers": 21,
+    "signups": 5,
+    "campaignsCreated": 2,
+    "gmvInr": 201963
+  }
+]

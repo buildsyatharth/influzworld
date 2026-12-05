@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "asg_00000001",
+    "campaignId": "cmp_00000010",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 26388,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-26T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-26T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000002",
+    "campaignId": "cmp_00000001",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 58871,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-01T11:34:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-01T11:34:00.000Z"
+  },
+  {
+    "id": "asg_00000003",
+    "campaignId": "cmp_00000004",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 46484,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-25T06:07:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-26T11:37:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-25T06:07:00.000Z"
+  },
+  {
+    "id": "asg_00000004",
+    "campaignId": "cmp_00000004",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 74089,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-11T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-14T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-11T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000005",
+    "campaignId": "cmp_00000015",
+    "creatorId": "crt_00000001",
+    "editorId": "edt_00000001",
+    "status": "in_edit",
+    "agreedPriceInr": 26787,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-02T05:42:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-06T11:12:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-08T11:12:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-02T05:42:00.000Z"
+  },
+  {
+    "id": "asg_00000006",
+    "campaignId": "cmp_00000015",
+    "creatorId": "crt_00000001",
+    "editorId": "edt_00000001",
+    "status": "in_edit",
+    "agreedPriceInr": 52292,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-08T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2027-01-11T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-15T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-08T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000007",
+    "campaignId": "cmp_00000015",
+    "creatorId": "crt_00000001",
+    "editorId": "edt_00000001",
+    "status": "in_review",
+    "agreedPriceInr": 53841,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-04T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2027-01-06T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-07T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-08T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-04T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000008",
+    "campaignId": "cmp_00000015",
+    "creatorId": "crt_00000001",
+    "editorId": "edt_00000001",
+    "status": "in_review",
+    "agreedPriceInr": 49236,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-26T15:14:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-29T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-02T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-06T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-26T15:14:00.000Z"
+  },
+  {
+    "id": "asg_00000009",
+    "campaignId": "cmp_00000015",
+    "creatorId": "crt_00000001",
+    "editorId": "edt_00000001",
+    "status": "approved",
+    "agreedPriceInr": 55295,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-03T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2027-01-05T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-09T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-13T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2027-01-14T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000010",
+    "campaignId": "cmp_00000003",
+    "creatorId": "crt_00000001",
+    "editorId": "edt_00000001",
+    "status": "paid",
+    "agreedPriceInr": 30058,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-30T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-02T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-06T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-09T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-11T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-15T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000011",
+    "campaignId": "cmp_00000021",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000001",
+    "status": "in_edit",
+    "agreedPriceInr": 157608,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-13T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-16T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-20T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-13T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000012",
+    "campaignId": "cmp_00000020",
+    "creatorId": "crt_00000003",
+    "editorId": "edt_00000001",
+    "status": "in_review",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-07T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-10T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-11T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-12T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-07T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000013",
+    "campaignId": "cmp_00000020",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000001",
+    "status": "approved",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-29T05:20:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-30T10:50:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-01T10:50:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-05T10:50:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2027-01-08T10:50:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-29T05:20:00.000Z"
+  },
+  {
+    "id": "asg_00000014",
+    "campaignId": "cmp_00000027",
+    "creatorId": "crt_00000003",
+    "editorId": "edt_00000001",
+    "status": "paid",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-09-22T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-09-24T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-09-28T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-10-01T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-10-04T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-10-07T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-09-22T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000015",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 25843,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-29T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-02T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-29T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000016",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000019",
+    "editorId": "edt_00000001",
+    "status": "in_edit",
+    "agreedPriceInr": 30289,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-21T07:49:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-22T13:19:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-26T13:19:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-21T07:49:00.000Z"
+  },
+  {
+    "id": "asg_00000017",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000019",
+    "editorId": "edt_00000007",
+    "status": "in_review",
+    "agreedPriceInr": 25828,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-19T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-23T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-27T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-29T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-19T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000018",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000019",
+    "editorId": "edt_00000015",
+    "status": "approved",
+    "agreedPriceInr": 25007,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-23T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-27T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-29T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-02T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2027-01-03T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-23T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000019",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000019",
+    "editorId": "edt_00000015",
+    "status": "paid",
+    "agreedPriceInr": 29126,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-04T10:29:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2027-01-06T15:59:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-08T15:59:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-09T15:59:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2027-01-10T15:59:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2027-01-11T15:59:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-04T10:29:00.000Z"
+  },
+  {
+    "id": "asg_00000020",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 29304,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-10T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000021",
+    "campaignId": "cmp_00000002",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 29908,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-29T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-29T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000022",
+    "campaignId": "cmp_00000001",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 46641,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-01T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000023",
+    "campaignId": "cmp_00000003",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 29084,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-12T13:48:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-12T13:48:00.000Z"
+  },
+  {
+    "id": "asg_00000024",
+    "campaignId": "cmp_00000004",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 38033,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-16T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-16T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000025",
+    "campaignId": "cmp_00000005",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 74438,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-02T13:41:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-02T13:41:00.000Z"
+  },
+  {
+    "id": "asg_00000026",
+    "campaignId": "cmp_00000005",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 44176,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-11T18:22:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-11T18:22:00.000Z"
+  },
+  {
+    "id": "asg_00000027",
+    "campaignId": "cmp_00000005",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 38690,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-31T17:25:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-31T17:25:00.000Z"
+  },
+  {
+    "id": "asg_00000028",
+    "campaignId": "cmp_00000006",
+    "creatorId": "crt_00000015",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-30T10:59:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-30T10:59:00.000Z"
+  },
+  {
+    "id": "asg_00000029",
+    "campaignId": "cmp_00000006",
+    "creatorId": "crt_00000020",
+    "editorId": null,
+    "status": "invited",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-20T17:22:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-20T17:22:00.000Z"
+  },
+  {
+    "id": "asg_00000030",
+    "campaignId": "cmp_00000006",
+    "creatorId": "crt_00000001",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2027-01-22T09:03:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2027-01-24T14:33:00.000Z"
+      }
+    ],
+    "createdAt": "2027-01-22T09:03:00.000Z"
+  },
+  {
+    "id": "asg_00000031",
+    "campaignId": "cmp_00000007",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-02T16:15:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-06T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-02T16:15:00.000Z"
+  },
+  {
+    "id": "asg_00000032",
+    "campaignId": "cmp_00000007",
+    "creatorId": "crt_00000016",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-19T05:21:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-20T10:51:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-19T05:21:00.000Z"
+  },
+  {
+    "id": "asg_00000033",
+    "campaignId": "cmp_00000007",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-26T11:36:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-28T17:06:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-26T11:36:00.000Z"
+  },
+  {
+    "id": "asg_00000034",
+    "campaignId": "cmp_00000008",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 52942,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-01T17:35:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-03T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-01T17:35:00.000Z"
+  },
+  {
+    "id": "asg_00000035",
+    "campaignId": "cmp_00000008",
+    "creatorId": "crt_00000015",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 102972,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-23T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-10-24T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-23T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000036",
+    "campaignId": "cmp_00000008",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 67519,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-18T07:00:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-21T12:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-18T07:00:00.000Z"
+  },
+  {
+    "id": "asg_00000037",
+    "campaignId": "cmp_00000009",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 27769,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-26T09:15:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-29T14:45:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-26T09:15:00.000Z"
+  },
+  {
+    "id": "asg_00000038",
+    "campaignId": "cmp_00000009",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 39426,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-04T11:02:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-05T16:32:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-04T11:02:00.000Z"
+  },
+  {
+    "id": "asg_00000039",
+    "campaignId": "cmp_00000009",
+    "creatorId": "crt_00000019",
+    "editorId": null,
+    "status": "accepted",
+    "agreedPriceInr": 36328,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-18T08:11:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-21T13:41:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-18T08:11:00.000Z"
+  },
+  {
+    "id": "asg_00000040",
+    "campaignId": "cmp_00000023",
+    "creatorId": "crt_00000030",
+    "editorId": "edt_00000012",
+    "status": "paid",
+    "agreedPriceInr": 137621,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-17T04:37:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-21T10:07:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-23T10:07:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-24T10:07:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-27T10:07:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-28T10:07:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-17T04:37:00.000Z"
+  },
+  {
+    "id": "asg_00000041",
+    "campaignId": "cmp_00000023",
+    "creatorId": "crt_00000006",
+    "editorId": "edt_00000010",
+    "status": "paid",
+    "agreedPriceInr": 154926,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-20T05:32:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-24T11:02:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-27T11:02:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-30T11:02:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-02T11:02:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-05T11:02:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-20T05:32:00.000Z"
+  },
+  {
+    "id": "asg_00000042",
+    "campaignId": "cmp_00000023",
+    "creatorId": "crt_00000030",
+    "editorId": "edt_00000009",
+    "status": "paid",
+    "agreedPriceInr": 158414,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-11T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-13T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-14T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-18T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-22T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-25T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-11T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000043",
+    "campaignId": "cmp_00000023",
+    "creatorId": "crt_00000010",
+    "editorId": "edt_00000013",
+    "status": "paid",
+    "agreedPriceInr": 57491,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-04T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-05T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-07T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-09T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-11T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-15T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-04T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000044",
+    "campaignId": "cmp_00000024",
+    "creatorId": "crt_00000028",
+    "editorId": "edt_00000009",
+    "status": "paid",
+    "agreedPriceInr": 26991,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-21T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-10-24T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-10-26T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-10-30T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-10-31T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-02T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-21T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000045",
+    "campaignId": "cmp_00000024",
+    "creatorId": "crt_00000028",
+    "editorId": "edt_00000015",
+    "status": "paid",
+    "agreedPriceInr": 55038,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-30T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-10-31T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-01T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-03T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-06T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-07T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-30T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000046",
+    "campaignId": "cmp_00000024",
+    "creatorId": "crt_00000028",
+    "editorId": "edt_00000012",
+    "status": "paid",
+    "agreedPriceInr": 31176,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-28T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-01T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-03T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-06T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-10T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-11T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-28T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000047",
+    "campaignId": "cmp_00000024",
+    "creatorId": "crt_00000028",
+    "editorId": "edt_00000015",
+    "status": "paid",
+    "agreedPriceInr": 34997,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-05T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-09T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-12T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-14T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-17T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-19T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-05T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000048",
+    "campaignId": "cmp_00000025",
+    "creatorId": "crt_00000026",
+    "editorId": "edt_00000007",
+    "status": "paid",
+    "agreedPriceInr": 99928,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-01T15:40:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-10-03T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-10-06T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-10-07T04:30:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-10-10T04:30:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-10-12T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-01T15:40:00.000Z"
+  },
+  {
+    "id": "asg_00000049",
+    "campaignId": "cmp_00000025",
+    "creatorId": "crt_00000026",
+    "editorId": "edt_00000006",
+    "status": "paid",
+    "agreedPriceInr": 130503,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-23T17:29:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-27T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-01T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-03T04:30:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-07T04:30:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-12-10T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-23T17:29:00.000Z"
+  },
+  {
+    "id": "asg_00000050",
+    "campaignId": "cmp_00000025",
+    "creatorId": "crt_00000026",
+    "editorId": "edt_00000009",
+    "status": "paid",
+    "agreedPriceInr": 147620,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-13T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-10-15T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-10-19T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-10-23T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-10-27T10:00:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-10-28T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-13T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000051",
+    "campaignId": "cmp_00000025",
+    "creatorId": "crt_00000028",
+    "editorId": "edt_00000012",
+    "status": "paid",
+    "agreedPriceInr": 46557,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-10-29T17:02:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-01T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-02T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-04T04:30:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-11-05T04:30:00.000Z"
+      },
+      {
+        "status": "paid",
+        "at": "2026-11-08T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-10-29T17:02:00.000Z"
+  },
+  {
+    "id": "asg_00000052",
+    "campaignId": "cmp_00000014",
+    "creatorId": "crt_00000004",
+    "editorId": "edt_00000008",
+    "status": "in_review",
+    "agreedPriceInr": 18695,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-18T17:19:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-23T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-26T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-30T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-18T17:19:00.000Z"
+  },
+  {
+    "id": "asg_00000053",
+    "campaignId": "cmp_00000014",
+    "creatorId": "crt_00000004",
+    "editorId": "edt_00000012",
+    "status": "in_review",
+    "agreedPriceInr": 10188,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-09T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-13T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-16T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-19T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-09T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000054",
+    "campaignId": "cmp_00000014",
+    "creatorId": "crt_00000012",
+    "editorId": "edt_00000002",
+    "status": "in_review",
+    "agreedPriceInr": 80832,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-30T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-03T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-06T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-10T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000055",
+    "campaignId": "cmp_00000014",
+    "creatorId": "crt_00000012",
+    "editorId": "edt_00000009",
+    "status": "in_review",
+    "agreedPriceInr": 97237,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-20T11:32:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-24T17:02:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-26T17:02:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-30T17:02:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-20T11:32:00.000Z"
+  },
+  {
+    "id": "asg_00000056",
+    "campaignId": "cmp_00000016",
+    "creatorId": "crt_00000010",
+    "editorId": "edt_00000005",
+    "status": "in_review",
+    "agreedPriceInr": 31261,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-02T06:23:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-04T11:53:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-07T11:53:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-10T11:53:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-02T06:23:00.000Z"
+  },
+  {
+    "id": "asg_00000057",
+    "campaignId": "cmp_00000016",
+    "creatorId": "crt_00000010",
+    "editorId": "edt_00000003",
+    "status": "in_review",
+    "agreedPriceInr": 30526,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-10T15:48:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-15T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-17T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-20T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-10T15:48:00.000Z"
+  },
+  {
+    "id": "asg_00000058",
+    "campaignId": "cmp_00000016",
+    "creatorId": "crt_00000023",
+    "editorId": "edt_00000003",
+    "status": "in_review",
+    "agreedPriceInr": 31026,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-23T12:59:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-26T18:29:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-27T18:29:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-01T18:29:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-23T12:59:00.000Z"
+  },
+  {
+    "id": "asg_00000059",
+    "campaignId": "cmp_00000016",
+    "creatorId": "crt_00000010",
+    "editorId": "edt_00000015",
+    "status": "in_review",
+    "agreedPriceInr": 26266,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-17T11:02:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-21T16:32:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-24T16:32:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-28T16:32:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-17T11:02:00.000Z"
+  },
+  {
+    "id": "asg_00000060",
+    "campaignId": "cmp_00000017",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000007",
+    "status": "in_edit",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-21T15:42:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-24T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-28T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-21T15:42:00.000Z"
+  },
+  {
+    "id": "asg_00000061",
+    "campaignId": "cmp_00000017",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000007",
+    "status": "in_edit",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-06T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-08T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-12T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-06T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000062",
+    "campaignId": "cmp_00000017",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000004",
+    "status": "in_edit",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-23T17:52:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-26T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-30T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-23T17:52:00.000Z"
+  },
+  {
+    "id": "asg_00000063",
+    "campaignId": "cmp_00000017",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000001",
+    "status": "in_edit",
+    "agreedPriceInr": 25000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-05T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-09T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-12T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-05T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000064",
+    "campaignId": "cmp_00000018",
+    "creatorId": "crt_00000023",
+    "editorId": "edt_00000013",
+    "status": "in_edit",
+    "agreedPriceInr": 29631,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-06T17:40:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-08T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-09T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-06T17:40:00.000Z"
+  },
+  {
+    "id": "asg_00000065",
+    "campaignId": "cmp_00000018",
+    "creatorId": "crt_00000008",
+    "editorId": "edt_00000003",
+    "status": "in_edit",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-20T07:18:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-21T12:48:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-25T12:48:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-20T07:18:00.000Z"
+  },
+  {
+    "id": "asg_00000066",
+    "campaignId": "cmp_00000018",
+    "creatorId": "crt_00000030",
+    "editorId": "edt_00000014",
+    "status": "in_edit",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-28T13:44:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2027-01-01T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2027-01-02T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-28T13:44:00.000Z"
+  },
+  {
+    "id": "asg_00000067",
+    "campaignId": "cmp_00000018",
+    "creatorId": "crt_00000010",
+    "editorId": "edt_00000015",
+    "status": "in_edit",
+    "agreedPriceInr": 68891,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-28T05:59:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-30T11:29:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-03T11:29:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-28T05:59:00.000Z"
+  },
+  {
+    "id": "asg_00000068",
+    "campaignId": "cmp_00000019",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000006",
+    "status": "in_edit",
+    "agreedPriceInr": 38872,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-21T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-22T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-26T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-21T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000069",
+    "campaignId": "cmp_00000019",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000006",
+    "status": "approved",
+    "agreedPriceInr": 27305,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-11T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-13T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-16T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-20T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-22T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000070",
+    "campaignId": "cmp_00000019",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000014",
+    "status": "approved",
+    "agreedPriceInr": 36976,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-10T12:21:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-11T17:51:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-12T17:51:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-13T17:51:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-16T17:51:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-10T12:21:00.000Z"
+  },
+  {
+    "id": "asg_00000071",
+    "campaignId": "cmp_00000019",
+    "creatorId": "crt_00000025",
+    "editorId": "edt_00000015",
+    "status": "approved",
+    "agreedPriceInr": 73827,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-13T17:50:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-18T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-22T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-26T04:30:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-28T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-13T17:50:00.000Z"
+  },
+  {
+    "id": "asg_00000072",
+    "campaignId": "cmp_00000020",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000004",
+    "status": "approved",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-27T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-30T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-31T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2027-01-01T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2027-01-04T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000073",
+    "campaignId": "cmp_00000020",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000008",
+    "status": "approved",
+    "agreedPriceInr": 75000,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-08T09:11:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-10T14:41:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-13T14:41:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-15T14:41:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-17T14:41:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-08T09:11:00.000Z"
+  },
+  {
+    "id": "asg_00000074",
+    "campaignId": "cmp_00000021",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000011",
+    "status": "approved",
+    "agreedPriceInr": 170903,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-29T10:12:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-03T15:42:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-07T15:42:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-10T15:42:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-12T15:42:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-29T10:12:00.000Z"
+  },
+  {
+    "id": "asg_00000075",
+    "campaignId": "cmp_00000021",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000010",
+    "status": "approved",
+    "agreedPriceInr": 88371,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-30T04:30:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-03T10:00:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-05T10:00:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-09T10:00:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-13T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "asg_00000076",
+    "campaignId": "cmp_00000021",
+    "creatorId": "crt_00000029",
+    "editorId": "edt_00000002",
+    "status": "approved",
+    "agreedPriceInr": 150044,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-24T10:43:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-25T16:13:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-11-27T16:13:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-11-29T16:13:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-01T16:13:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-24T10:43:00.000Z"
+  },
+  {
+    "id": "asg_00000077",
+    "campaignId": "cmp_00000022",
+    "creatorId": "crt_00000024",
+    "editorId": "edt_00000013",
+    "status": "approved",
+    "agreedPriceInr": 56534,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-14T17:23:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-19T04:30:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-22T04:30:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-23T04:30:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-24T04:30:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-14T17:23:00.000Z"
+  },
+  {
+    "id": "asg_00000078",
+    "campaignId": "cmp_00000022",
+    "creatorId": "crt_00000024",
+    "editorId": "edt_00000009",
+    "status": "approved",
+    "agreedPriceInr": 54627,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-26T08:49:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-29T14:19:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-02T14:19:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-06T14:19:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-09T14:19:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-26T08:49:00.000Z"
+  },
+  {
+    "id": "asg_00000079",
+    "campaignId": "cmp_00000022",
+    "creatorId": "crt_00000024",
+    "editorId": "edt_00000011",
+    "status": "approved",
+    "agreedPriceInr": 41287,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-12-24T12:35:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-12-27T18:05:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-30T18:05:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-31T18:05:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2027-01-01T18:05:00.000Z"
+      }
+    ],
+    "createdAt": "2026-12-24T12:35:00.000Z"
+  },
+  {
+    "id": "asg_00000080",
+    "campaignId": "cmp_00000022",
+    "creatorId": "crt_00000004",
+    "editorId": "edt_00000001",
+    "status": "approved",
+    "agreedPriceInr": 11673,
+    "statusHistory": [
+      {
+        "status": "invited",
+        "at": "2026-11-25T05:53:00.000Z"
+      },
+      {
+        "status": "accepted",
+        "at": "2026-11-29T11:23:00.000Z"
+      },
+      {
+        "status": "in_edit",
+        "at": "2026-12-02T11:23:00.000Z"
+      },
+      {
+        "status": "in_review",
+        "at": "2026-12-04T11:23:00.000Z"
+      },
+      {
+        "status": "approved",
+        "at": "2026-12-06T11:23:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-25T05:53:00.000Z"
+  }
+]

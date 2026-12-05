@@ -1,0 +1,477 @@
+{
+  "partnerBrands": [
+    {
+      "id": "partner_1",
+      "name": "Zenith Mobile",
+      "logoUrl": "https://cdn.example.com/logos/zenith_mobile.png",
+      "website": "https://www.zenith_mobile.example.com",
+      "tier": "platinum"
+    },
+    {
+      "id": "partner_2",
+      "name": "RupeeWise Fintech",
+      "logoUrl": "https://cdn.example.com/logos/rupeewise_fintech.png",
+      "website": "https://www.rupeewise_fintech.example.com",
+      "tier": "platinum"
+    },
+    {
+      "id": "partner_3",
+      "name": "PurePlant Protein",
+      "logoUrl": "https://cdn.example.com/logos/pureplant_protein.png",
+      "website": "https://www.pureplant_protein.example.com",
+      "tier": "gold"
+    },
+    {
+      "id": "partner_4",
+      "name": "Chai Tapri Co.",
+      "logoUrl": "https://cdn.example.com/logos/chai_tapri_co.png",
+      "website": "https://www.chai_tapri_co.example.com",
+      "tier": "gold"
+    },
+    {
+      "id": "partner_5",
+      "name": "EcoRide EV",
+      "logoUrl": "https://cdn.example.com/logos/ecoride_ev.png",
+      "website": "https://www.ecoride_ev.example.com",
+      "tier": "gold"
+    },
+    {
+      "id": "partner_6",
+      "name": "SpiceTrail Foods",
+      "logoUrl": "https://cdn.example.com/logos/spicetrail_foods.png",
+      "website": "https://www.spicetrail_foods.example.com",
+      "tier": "gold"
+    },
+    {
+      "id": "partner_7",
+      "name": "ZenSpace Interiors",
+      "logoUrl": "https://cdn.example.com/logos/zenspace_interiors.png",
+      "website": "https://www.zenspace_interiors.example.com",
+      "tier": "gold"
+    },
+    {
+      "id": "partner_8",
+      "name": "DesiNest Home",
+      "logoUrl": "https://cdn.example.com/logos/desinest_home.png",
+      "website": "https://www.desinest_home.example.com",
+      "tier": "silver"
+    },
+    {
+      "id": "partner_9",
+      "name": "GangaGhats Wellness",
+      "logoUrl": "https://cdn.example.com/logos/gangaghats_wellness.png",
+      "website": "https://www.gangaghats_wellness.example.com",
+      "tier": "silver"
+    },
+    {
+      "id": "partner_10",
+      "name": "Backwater Homestays",
+      "logoUrl": "https://cdn.example.com/logos/backwater_homestays.png",
+      "website": "https://www.backwater_homestays.example.com",
+      "tier": "silver"
+    },
+    {
+      "id": "partner_11",
+      "name": "Desert Fox Adventures",
+      "logoUrl": "https://cdn.example.com/logos/desert_fox_adventures.png",
+      "website": "https://www.desert_fox_adventures.example.com",
+      "tier": "silver"
+    },
+    {
+      "id": "partner_12",
+      "name": "KisaanMart",
+      "logoUrl": "https://cdn.example.com/logos/kisaanmart.png",
+      "website": "https://www.kisaanmart.example.com",
+      "tier": "silver"
+    }
+  ],
+  "featuredProjects": [
+    {
+      "id": "feat_1",
+      "title": "Nair - Shukla Works New Year Resolution Reels",
+      "brandName": "Nair - Shukla Works",
+      "creatorHandle": "jegan_vannan_shoots",
+      "niche": "fitness",
+      "budgetInr": 297445,
+      "status": "in_progress"
+    },
+    {
+      "id": "feat_2",
+      "title": "Embranthiri, Adiga and Kocchar Co. IPL Season App Install Push",
+      "brandName": "Embranthiri, Adiga and Kocchar Co.",
+      "creatorHandle": "aparna_chacko_shoots",
+      "niche": "travel",
+      "budgetInr": 75000,
+      "status": "in_progress"
+    },
+    {
+      "id": "feat_3",
+      "title": "Jain Ltd Co. IPL Season App Install Push",
+      "brandName": "Jain Ltd Co.",
+      "creatorHandle": "karambir_singh_reels",
+      "niche": "gaming",
+      "budgetInr": 59891,
+      "status": "completed"
+    },
+    {
+      "id": "feat_4",
+      "title": "Ahuja, Sethi and Talwar India Navratri Dandiya Special",
+      "brandName": "Ahuja, Sethi and Talwar India",
+      "creatorHandle": "jordan_creates",
+      "niche": "UI/UX",
+      "budgetInr": 59873,
+      "status": "in_progress"
+    },
+    {
+      "id": "feat_5",
+      "title": "Product Unboxing: Johar, Rana and Bandopadhyay Co. ready-to-eat meals",
+      "brandName": "Johar, Rana and Bandopadhyay Co.",
+      "creatorHandle": "shubham_welingkar_reels",
+      "niche": "UI/UX",
+      "budgetInr": 50623,
+      "status": "open"
+    },
+    {
+      "id": "feat_6",
+      "title": "Embranthiri - Pandey India Monsoon Ready Campaign",
+      "brandName": "Embranthiri - Pandey India",
+      "creatorHandle": "shubham_welingkar_reels",
+      "niche": "UI/UX",
+      "budgetInr": 21769,
+      "status": "open"
+    },
+    {
+      "id": "feat_7",
+      "title": "DesiWeave Threads Back-to-College Essentials",
+      "brandName": "DesiWeave Threads",
+      "creatorHandle": "jordan_creates",
+      "niche": "UI/UX",
+      "budgetInr": 30293,
+      "status": "draft"
+    },
+    {
+      "id": "feat_8",
+      "title": "Jain Ltd Co. Christmas Gifting Campaign",
+      "brandName": "Jain Ltd Co.",
+      "creatorHandle": "kiran_jadeja_creates",
+      "niche": "travel",
+      "budgetInr": 295644,
+      "status": "completed"
+    }
+  ],
+  "spotlightCreators": [
+    {
+      "id": "spotlight_1",
+      "handle": "jegan_vannan_shoots",
+      "displayName": "Jegan Vannan",
+      "niches": [
+        "fitness"
+      ],
+      "ratingAvg": 4.7,
+      "completedProjects": 199,
+      "portfolio": [
+        {
+          "title": "Brand Identity Refresh",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-280/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-28-0/800/600"
+        },
+        {
+          "title": "Education Workshop",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-281/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-28-1/800/600"
+        },
+        {
+          "title": "Fitness Transformation",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-282/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-28-2/800/600"
+        },
+        {
+          "title": "Street Food Vlog",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-283/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-28-3/800/600"
+        },
+        {
+          "title": "Minimal UI Kit",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-284/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-28-4/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-285/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-28-5/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_2",
+      "handle": "ria_tripathi_reels",
+      "displayName": "Ria Tripathi",
+      "niches": [
+        "reels"
+      ],
+      "ratingAvg": 3.8,
+      "completedProjects": 197,
+      "portfolio": [
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-130/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-13-0/800/600"
+        },
+        {
+          "title": "Fitness Transformation",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-131/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-13-1/800/600"
+        },
+        {
+          "title": "Motion Graphics Showreel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-132/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-13-2/800/600"
+        },
+        {
+          "title": "Street Food Vlog",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-133/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-13-3/800/600"
+        },
+        {
+          "title": "Minimal UI Kit",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-134/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-13-4/800/600"
+        },
+        {
+          "title": "Education Workshop",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-135/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-13-5/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_3",
+      "handle": "harshad_gadgil_creates",
+      "displayName": "Harshad Gadgil",
+      "niches": [
+        "fitness"
+      ],
+      "ratingAvg": 3.9,
+      "completedProjects": 187,
+      "portfolio": [
+        {
+          "title": "Festive Campaign",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-20/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-2-0/800/600"
+        },
+        {
+          "title": "Tech Review Series",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-21/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-2-1/800/600"
+        },
+        {
+          "title": "Street Food Vlog",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-22/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-2-2/800/600"
+        },
+        {
+          "title": "Gaming Highlights",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-23/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-2-3/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_4",
+      "handle": "karambir_singh_reels",
+      "displayName": "Karambir Singh",
+      "niches": [
+        "gaming"
+      ],
+      "ratingAvg": 4.3,
+      "completedProjects": 172,
+      "portfolio": [
+        {
+          "title": "Brand Identity Refresh",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-270/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-27-0/800/600"
+        },
+        {
+          "title": "Festive Campaign",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-271/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-27-1/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-272/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-27-2/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_5",
+      "handle": "rekha_khan_reels",
+      "displayName": "Rekha Khan",
+      "niches": [
+        "UI/UX"
+      ],
+      "ratingAvg": 4.5,
+      "completedProjects": 170,
+      "portfolio": [
+        {
+          "title": "Travel Diaries",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-140/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-14-0/800/600"
+        },
+        {
+          "title": "Motion Graphics Showreel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-141/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-14-1/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-142/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-14-2/800/600"
+        },
+        {
+          "title": "Street Food Vlog",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-143/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-14-3/800/600"
+        },
+        {
+          "title": "Minimal UI Kit",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-144/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-14-4/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_6",
+      "handle": "nayana_koraga_creates",
+      "displayName": "Nayana Koraga",
+      "niches": [
+        "travel"
+      ],
+      "ratingAvg": 4.4,
+      "completedProjects": 162,
+      "portfolio": [
+        {
+          "title": "Finance Explainer",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-90/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-9-0/800/600"
+        },
+        {
+          "title": "Minimal UI Kit",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-91/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-9-1/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-92/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-9-2/800/600"
+        },
+        {
+          "title": "Street Food Vlog",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-93/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-9-3/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_7",
+      "handle": "jordan_creates",
+      "displayName": "Jordan Mehta",
+      "niches": [
+        "UI/UX"
+      ],
+      "ratingAvg": 4.8,
+      "completedProjects": 156,
+      "portfolio": [
+        {
+          "title": "Motion Graphics Showreel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-0/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-0-0/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-1/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-0-1/800/600"
+        },
+        {
+          "title": "Education Workshop",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-2/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-0-2/800/600"
+        },
+        {
+          "title": "Gaming Highlights",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-3/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-0-3/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_8",
+      "handle": "vishnu_koraga_edits",
+      "displayName": "Vishnu Koraga",
+      "niches": [
+        "reels"
+      ],
+      "ratingAvg": 4.8,
+      "completedProjects": 155,
+      "portfolio": [
+        {
+          "title": "Finance Explainer",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-80/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-8-0/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-81/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-8-1/800/600"
+        },
+        {
+          "title": "Minimal UI Kit",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-82/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-8-2/800/600"
+        }
+      ]
+    },
+    {
+      "id": "spotlight_9",
+      "handle": "uday_bhatt_shoots",
+      "displayName": "Uday Bhatt",
+      "niches": [
+        "travel"
+      ],
+      "ratingAvg": 4.3,
+      "completedProjects": 155,
+      "portfolio": [
+        {
+          "title": "Minimal UI Kit",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-170/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-17-0/800/600"
+        },
+        {
+          "title": "Product Launch Reel",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-171/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-17-1/800/600"
+        },
+        {
+          "title": "Brand Identity Refresh",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-172/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-17-2/800/600"
+        },
+        {
+          "title": "Finance Explainer",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-173/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-17-3/800/600"
+        },
+        {
+          "title": "Tech Review Series",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-174/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-17-4/800/600"
+        },
+        {
+          "title": "Festive Campaign",
+          "thumbnailUrl": "https://picsum.photos/seed/demo-175/400/300",
+          "link": "https://picsum.photos/seed/demo-portfolio-17-5/800/600"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "rev_00000001",
+    "assignmentId": "asg_00000005",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000196",
+    "videoSecond": 4,
+    "comment": "hook thoda slow hai, pehle 2 sec mein product dikhao",
+    "state": "resolved",
+    "createdAt": "2026-12-06T13:35:00.000Z"
+  },
+  {
+    "id": "rev_00000002",
+    "assignmentId": "asg_00000005",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000196",
+    "videoSecond": 12,
+    "comment": "logo 0:12 pe bahut chhota hai, badhao",
+    "state": "open",
+    "createdAt": "2026-12-05T08:47:00.000Z"
+  },
+  {
+    "id": "rev_00000003",
+    "assignmentId": "asg_00000005",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000004",
+    "videoSecond": 14,
+    "comment": "festive vibe aur strong chahiye, thoda energy kam hai",
+    "state": "resolved",
+    "createdAt": "2026-12-04T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000004",
+    "assignmentId": "asg_00000006",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000006",
+    "videoSecond": 5,
+    "comment": "audio thoda unclear hai, voice-over re-record karo",
+    "state": "open",
+    "createdAt": "2027-01-13T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000005",
+    "assignmentId": "asg_00000006",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000197",
+    "videoSecond": 60,
+    "comment": "color grading thoda flat hai, vibrancy badhao",
+    "state": "open",
+    "createdAt": "2027-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000006",
+    "assignmentId": "asg_00000006",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000006",
+    "videoSecond": 45,
+    "comment": "transition 0:45 pe smooth nahi hai, fix karo",
+    "state": "resolved",
+    "createdAt": "2027-01-11T14:51:00.000Z"
+  },
+  {
+    "id": "rev_00000007",
+    "assignmentId": "asg_00000007",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000198",
+    "videoSecond": 7,
+    "comment": "brand name pehle 3 sec mein aana chahiye",
+    "state": "resolved",
+    "createdAt": "2027-01-08T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000008",
+    "assignmentId": "asg_00000007",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000007",
+    "videoSecond": 24,
+    "comment": "text overlay padhne mein mushkil hai, font size badhao",
+    "state": "open",
+    "createdAt": "2027-01-04T17:22:00.000Z"
+  },
+  {
+    "id": "rev_00000009",
+    "assignmentId": "asg_00000007",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000007",
+    "videoSecond": 10,
+    "comment": "end screen par call-to-action thoda late aata hai",
+    "state": "open",
+    "createdAt": "2027-01-05T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000010",
+    "assignmentId": "asg_00000007",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000008",
+    "videoSecond": 5,
+    "comment": "lighting thoda dark hai, brighten karo",
+    "state": "open",
+    "createdAt": "2027-01-08T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000011",
+    "assignmentId": "asg_00000008",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000012",
+    "videoSecond": 59,
+    "comment": "background music thoda loud hai, voice pe baith raha hai",
+    "state": "resolved",
+    "createdAt": "2027-01-04T15:32:00.000Z"
+  },
+  {
+    "id": "rev_00000012",
+    "assignmentId": "asg_00000008",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000199",
+    "videoSecond": 39,
+    "comment": "product shot clear nahi hai, close-up chahiye",
+    "state": "open",
+    "createdAt": "2027-01-01T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000013",
+    "assignmentId": "asg_00000008",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000199",
+    "videoSecond": 12,
+    "comment": "overall accha hai, sirf thoda editing chahiye",
+    "state": "resolved",
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000014",
+    "assignmentId": "asg_00000008",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000199",
+    "videoSecond": 22,
+    "comment": "caption thoda formal hai, desi tone mein likho",
+    "state": "resolved",
+    "createdAt": "2027-01-05T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000015",
+    "assignmentId": "asg_00000009",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000015",
+    "videoSecond": 9,
+    "comment": "video thoda lamba hai, 30 sec tak trim karo",
+    "state": "open",
+    "createdAt": "2027-01-09T13:36:00.000Z"
+  },
+  {
+    "id": "rev_00000016",
+    "assignmentId": "asg_00000009",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000015",
+    "videoSecond": 3,
+    "comment": "hook thoda slow hai, pehle 2 sec mein product dikhao",
+    "state": "open",
+    "createdAt": "2027-01-13T12:11:00.000Z"
+  },
+  {
+    "id": "rev_00000017",
+    "assignmentId": "asg_00000009",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000014",
+    "videoSecond": 12,
+    "comment": "logo 0:12 pe bahut chhota hai, badhao",
+    "state": "resolved",
+    "createdAt": "2027-01-11T12:06:00.000Z"
+  },
+  {
+    "id": "rev_00000018",
+    "assignmentId": "asg_00000009",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000014",
+    "videoSecond": 55,
+    "comment": "festive vibe aur strong chahiye, thoda energy kam hai",
+    "state": "open",
+    "createdAt": "2027-01-06T10:22:00.000Z"
+  },
+  {
+    "id": "rev_00000019",
+    "assignmentId": "asg_00000009",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000200",
+    "videoSecond": 13,
+    "comment": "audio thoda unclear hai, voice-over re-record karo",
+    "state": "open",
+    "createdAt": "2027-01-09T05:53:00.000Z"
+  },
+  {
+    "id": "rev_00000020",
+    "assignmentId": "asg_00000010",
+    "authorId": "usr_00000010",
+    "mediaAssetId": "med_00000017",
+    "videoSecond": 50,
+    "comment": "color grading thoda flat hai, vibrancy badhao",
+    "state": "resolved",
+    "createdAt": "2026-12-06T12:53:00.000Z"
+  },
+  {
+    "id": "rev_00000021",
+    "assignmentId": "asg_00000010",
+    "authorId": "usr_00000010",
+    "mediaAssetId": "med_00000017",
+    "videoSecond": 45,
+    "comment": "transition 0:45 pe smooth nahi hai, fix karo",
+    "state": "open",
+    "createdAt": "2026-12-09T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000022",
+    "assignmentId": "asg_00000010",
+    "authorId": "usr_00000010",
+    "mediaAssetId": "med_00000018",
+    "videoSecond": 15,
+    "comment": "brand name pehle 3 sec mein aana chahiye",
+    "state": "open",
+    "createdAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000023",
+    "assignmentId": "asg_00000010",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000019",
+    "videoSecond": 31,
+    "comment": "text overlay padhne mein mushkil hai, font size badhao",
+    "state": "resolved",
+    "createdAt": "2026-12-10T05:01:00.000Z"
+  },
+  {
+    "id": "rev_00000024",
+    "assignmentId": "asg_00000010",
+    "authorId": "usr_00000010",
+    "mediaAssetId": "med_00000019",
+    "videoSecond": 13,
+    "comment": "end screen par call-to-action thoda late aata hai",
+    "state": "open",
+    "createdAt": "2026-12-09T11:57:00.000Z"
+  },
+  {
+    "id": "rev_00000025",
+    "assignmentId": "asg_00000010",
+    "authorId": "usr_00000010",
+    "mediaAssetId": "med_00000017",
+    "videoSecond": 34,
+    "comment": "lighting thoda dark hai, brighten karo",
+    "state": "open",
+    "createdAt": "2026-12-12T17:02:00.000Z"
+  },
+  {
+    "id": "rev_00000026",
+    "assignmentId": "asg_00000011",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000021",
+    "videoSecond": 55,
+    "comment": "background music thoda loud hai, voice pe baith raha hai",
+    "state": "open",
+    "createdAt": "2026-11-19T15:13:00.000Z"
+  },
+  {
+    "id": "rev_00000027",
+    "assignmentId": "asg_00000011",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000022",
+    "videoSecond": 1,
+    "comment": "product shot clear nahi hai, close-up chahiye",
+    "state": "resolved",
+    "createdAt": "2026-11-18T04:47:00.000Z"
+  },
+  {
+    "id": "rev_00000028",
+    "assignmentId": "asg_00000011",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000022",
+    "videoSecond": 25,
+    "comment": "overall accha hai, sirf thoda editing chahiye",
+    "state": "resolved",
+    "createdAt": "2026-11-16T13:17:00.000Z"
+  },
+  {
+    "id": "rev_00000029",
+    "assignmentId": "asg_00000012",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000024",
+    "videoSecond": 14,
+    "comment": "caption thoda formal hai, desi tone mein likho",
+    "state": "resolved",
+    "createdAt": "2026-12-12T07:55:00.000Z"
+  },
+  {
+    "id": "rev_00000030",
+    "assignmentId": "asg_00000012",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000203",
+    "videoSecond": 60,
+    "comment": "video thoda lamba hai, 30 sec tak trim karo",
+    "state": "open",
+    "createdAt": "2026-12-09T10:26:00.000Z"
+  },
+  {
+    "id": "rev_00000031",
+    "assignmentId": "asg_00000012",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000203",
+    "videoSecond": 3,
+    "comment": "Revision needed: hook thoda slow hai, pehle 2 sec mein product dikhao",
+    "state": "resolved",
+    "createdAt": "2026-12-11T05:07:00.000Z"
+  },
+  {
+    "id": "rev_00000032",
+    "assignmentId": "asg_00000012",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000024",
+    "videoSecond": 12,
+    "comment": "Revision needed: logo 0:12 pe bahut chhota hai, badhao",
+    "state": "open",
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000033",
+    "assignmentId": "asg_00000013",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000027",
+    "videoSecond": 61,
+    "comment": "Revision needed: festive vibe aur strong chahiye, thoda energy kam hai",
+    "state": "resolved",
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000034",
+    "assignmentId": "asg_00000013",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000027",
+    "videoSecond": 54,
+    "comment": "Quick note: audio thoda unclear hai, voice-over re-record karo",
+    "state": "resolved",
+    "createdAt": "2027-01-04T09:25:00.000Z"
+  },
+  {
+    "id": "rev_00000035",
+    "assignmentId": "asg_00000013",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000026",
+    "videoSecond": 63,
+    "comment": "Revision needed: color grading thoda flat hai, vibrancy badhao",
+    "state": "open",
+    "createdAt": "2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000036",
+    "assignmentId": "asg_00000013",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000027",
+    "videoSecond": 45,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo",
+    "state": "resolved",
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000037",
+    "assignmentId": "asg_00000013",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000028",
+    "videoSecond": 25,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye",
+    "state": "open",
+    "createdAt": "2027-01-07T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000038",
+    "assignmentId": "asg_00000014",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000032",
+    "videoSecond": 41,
+    "comment": "Revision needed: text overlay padhne mein mushkil hai, font size badhao",
+    "state": "resolved",
+    "createdAt": "2026-10-05T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000039",
+    "assignmentId": "asg_00000014",
+    "authorId": "usr_00000015",
+    "mediaAssetId": "med_00000031",
+    "videoSecond": 51,
+    "comment": "Revision needed: end screen par call-to-action thoda late aata hai",
+    "state": "resolved",
+    "createdAt": "2026-09-28T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000040",
+    "assignmentId": "asg_00000014",
+    "authorId": "usr_00000015",
+    "mediaAssetId": "med_00000205",
+    "videoSecond": 34,
+    "comment": "Quick note: lighting thoda dark hai, brighten karo",
+    "state": "open",
+    "createdAt": "2026-10-04T10:47:00.000Z"
+  },
+  {
+    "id": "rev_00000041",
+    "assignmentId": "asg_00000014",
+    "authorId": "usr_00000015",
+    "mediaAssetId": "med_00000032",
+    "videoSecond": 24,
+    "comment": "Revision needed: background music thoda loud hai, voice pe baith raha hai",
+    "state": "open",
+    "createdAt": "2026-10-04T17:54:00.000Z"
+  },
+  {
+    "id": "rev_00000042",
+    "assignmentId": "asg_00000014",
+    "authorId": "usr_00000015",
+    "mediaAssetId": "med_00000205",
+    "videoSecond": 51,
+    "comment": "Revision needed: product shot clear nahi hai, close-up chahiye",
+    "state": "resolved",
+    "createdAt": "2026-10-02T04:54:00.000Z"
+  },
+  {
+    "id": "rev_00000043",
+    "assignmentId": "asg_00000014",
+    "authorId": "usr_00000015",
+    "mediaAssetId": "med_00000205",
+    "videoSecond": 20,
+    "comment": "Brand feedback: overall accha hai, sirf thoda editing chahiye",
+    "state": "open",
+    "createdAt": "2026-10-06T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000044",
+    "assignmentId": "asg_00000016",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000036",
+    "videoSecond": 3,
+    "comment": "Revision needed: caption thoda formal hai, desi tone mein likho",
+    "state": "open",
+    "createdAt": "2026-12-26T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000045",
+    "assignmentId": "asg_00000016",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000036",
+    "videoSecond": 0,
+    "comment": "Quick note: video thoda lamba hai, 30 sec tak trim karo",
+    "state": "open",
+    "createdAt": "2026-12-26T08:54:00.000Z"
+  },
+  {
+    "id": "rev_00000046",
+    "assignmentId": "asg_00000016",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000035",
+    "videoSecond": 2,
+    "comment": "Editor note: hook thoda slow hai, pehle 2 sec mein product dikhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-24T13:35:00.000Z"
+  },
+  {
+    "id": "rev_00000047",
+    "assignmentId": "asg_00000017",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000037",
+    "videoSecond": 12,
+    "comment": "Editor note: logo 0:12 pe bahut chhota hai, badhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-11-21T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000048",
+    "assignmentId": "asg_00000017",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000038",
+    "videoSecond": 65,
+    "comment": "Revision needed: festive vibe aur strong chahiye, thoda energy kam hai otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-22T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000049",
+    "assignmentId": "asg_00000017",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000039",
+    "videoSecond": 45,
+    "comment": "Revision needed: audio thoda unclear hai, voice-over re-record karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-28T12:47:00.000Z"
+  },
+  {
+    "id": "rev_00000050",
+    "assignmentId": "asg_00000017",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000038",
+    "videoSecond": 77,
+    "comment": "Editor note: color grading thoda flat hai, vibrancy badhao send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-27T17:57:00.000Z"
+  },
+  {
+    "id": "rev_00000051",
+    "assignmentId": "asg_00000018",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000040",
+    "videoSecond": 22,
+    "comment": "Editor note: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-23T10:09:00.000Z"
+  },
+  {
+    "id": "rev_00000052",
+    "assignmentId": "asg_00000018",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000042",
+    "videoSecond": 3,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-31T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000053",
+    "assignmentId": "asg_00000018",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000041",
+    "videoSecond": 66,
+    "comment": "Brand feedback: text overlay padhne mein mushkil hai, font size badhao needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2027-01-01T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000054",
+    "assignmentId": "asg_00000018",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000042",
+    "videoSecond": 0,
+    "comment": "Quick note: end screen par call-to-action thoda late aata hai pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2027-01-03T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000055",
+    "assignmentId": "asg_00000018",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000042",
+    "videoSecond": 16,
+    "comment": "Brand feedback: lighting thoda dark hai, brighten karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000056",
+    "assignmentId": "asg_00000019",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000045",
+    "videoSecond": 11,
+    "comment": "Revision needed: background music thoda loud hai, voice pe baith raha hai pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000057",
+    "assignmentId": "asg_00000019",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000045",
+    "videoSecond": 53,
+    "comment": "Editor note: product shot clear nahi hai, close-up chahiye pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2027-01-09T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000058",
+    "assignmentId": "asg_00000019",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000044",
+    "videoSecond": 39,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2027-01-06T14:01:00.000Z"
+  },
+  {
+    "id": "rev_00000059",
+    "assignmentId": "asg_00000019",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000044",
+    "videoSecond": 20,
+    "comment": "Quick note: caption thoda formal hai, desi tone mein likho pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2027-01-11T05:39:00.000Z"
+  },
+  {
+    "id": "rev_00000060",
+    "assignmentId": "asg_00000019",
+    "authorId": "usr_00000003",
+    "mediaAssetId": "med_00000044",
+    "videoSecond": 7,
+    "comment": "Brand feedback: video thoda lamba hai, 30 sec tak trim karo needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2027-01-09T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000061",
+    "assignmentId": "asg_00000019",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000044",
+    "videoSecond": 2,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2027-01-08T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000062",
+    "assignmentId": "asg_00000040",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000059",
+    "videoSecond": 12,
+    "comment": "Quick note: logo 0:12 pe bahut chhota hai, badhao pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-11-23T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000063",
+    "assignmentId": "asg_00000040",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000059",
+    "videoSecond": 14,
+    "comment": "Quick note: festive vibe aur strong chahiye, thoda energy kam hai otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-28T06:16:00.000Z"
+  },
+  {
+    "id": "rev_00000064",
+    "assignmentId": "asg_00000040",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000058",
+    "videoSecond": 24,
+    "comment": "Quick note: audio thoda unclear hai, voice-over re-record karo pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-11-21T16:54:00.000Z"
+  },
+  {
+    "id": "rev_00000065",
+    "assignmentId": "asg_00000040",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000060",
+    "videoSecond": 51,
+    "comment": "Revision needed: color grading thoda flat hai, vibrancy badhao otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-23T14:07:00.000Z"
+  },
+  {
+    "id": "rev_00000066",
+    "assignmentId": "asg_00000040",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000059",
+    "videoSecond": 45,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-24T07:48:00.000Z"
+  },
+  {
+    "id": "rev_00000067",
+    "assignmentId": "asg_00000040",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000059",
+    "videoSecond": 11,
+    "comment": "Quick note: brand name pehle 3 sec mein aana chahiye otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-22T12:38:00.000Z"
+  },
+  {
+    "id": "rev_00000068",
+    "assignmentId": "asg_00000041",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000064",
+    "videoSecond": 3,
+    "comment": "Quick note: text overlay padhne mein mushkil hai, font size badhao pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-04T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000069",
+    "assignmentId": "asg_00000041",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000063",
+    "videoSecond": 11,
+    "comment": "Revision needed: end screen par call-to-action thoda late aata hai pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-11-22T09:35:00.000Z"
+  },
+  {
+    "id": "rev_00000070",
+    "assignmentId": "asg_00000041",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000062",
+    "videoSecond": 0,
+    "comment": "Quick note: lighting thoda dark hai, brighten karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-22T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000071",
+    "assignmentId": "asg_00000041",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000063",
+    "videoSecond": 15,
+    "comment": "Brand feedback: background music thoda loud hai, voice pe baith raha hai needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-23T13:45:00.000Z"
+  },
+  {
+    "id": "rev_00000072",
+    "assignmentId": "asg_00000041",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000062",
+    "videoSecond": 7,
+    "comment": "Quick note: product shot clear nahi hai, close-up chahiye pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000073",
+    "assignmentId": "asg_00000041",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000062",
+    "videoSecond": 15,
+    "comment": "Brand feedback: overall accha hai, sirf thoda editing chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000074",
+    "assignmentId": "asg_00000042",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000068",
+    "videoSecond": 37,
+    "comment": "Editor note: caption thoda formal hai, desi tone mein likho needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-24T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000075",
+    "assignmentId": "asg_00000042",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000066",
+    "videoSecond": 6,
+    "comment": "Brand feedback: video thoda lamba hai, 30 sec tak trim karo send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-11-13T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000076",
+    "assignmentId": "asg_00000042",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000066",
+    "videoSecond": 5,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-11-13T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000077",
+    "assignmentId": "asg_00000042",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000067",
+    "videoSecond": 12,
+    "comment": "Quick note: logo 0:12 pe bahut chhota hai, badhao pls share the revised cut by EOD (6)",
+    "state": "open",
+    "createdAt": "2026-11-18T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000078",
+    "assignmentId": "asg_00000042",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000066",
+    "videoSecond": 35,
+    "comment": "Quick note: festive vibe aur strong chahiye, thoda energy kam hai otherwise looks good, ship it (6)",
+    "state": "open",
+    "createdAt": "2026-11-24T13:27:00.000Z"
+  },
+  {
+    "id": "rev_00000079",
+    "assignmentId": "asg_00000042",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000066",
+    "videoSecond": 13,
+    "comment": "Editor note: audio thoda unclear hai, voice-over re-record karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-25T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000080",
+    "assignmentId": "asg_00000043",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000072",
+    "videoSecond": 15,
+    "comment": "Quick note: color grading thoda flat hai, vibrancy badhao needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-11-10T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000081",
+    "assignmentId": "asg_00000043",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000070",
+    "videoSecond": 45,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-08T05:13:00.000Z"
+  },
+  {
+    "id": "rev_00000082",
+    "assignmentId": "asg_00000043",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000071",
+    "videoSecond": 7,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-11T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000083",
+    "assignmentId": "asg_00000043",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000070",
+    "videoSecond": 12,
+    "comment": "Editor note: text overlay padhne mein mushkil hai, font size badhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-14T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000084",
+    "assignmentId": "asg_00000043",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000071",
+    "videoSecond": 4,
+    "comment": "Editor note: end screen par call-to-action thoda late aata hai needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-15T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000085",
+    "assignmentId": "asg_00000043",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000070",
+    "videoSecond": 47,
+    "comment": "Brand feedback: lighting thoda dark hai, brighten karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-06T05:03:00.000Z"
+  },
+  {
+    "id": "rev_00000086",
+    "assignmentId": "asg_00000044",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000074",
+    "videoSecond": 16,
+    "comment": "Quick note: background music thoda loud hai, voice pe baith raha hai needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-10-24T15:58:00.000Z"
+  },
+  {
+    "id": "rev_00000087",
+    "assignmentId": "asg_00000044",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000075",
+    "videoSecond": 29,
+    "comment": "Editor note: product shot clear nahi hai, close-up chahiye pls share the revised cut by EOD (6)",
+    "state": "open",
+    "createdAt": "2026-10-27T15:13:00.000Z"
+  },
+  {
+    "id": "rev_00000088",
+    "assignmentId": "asg_00000044",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000074",
+    "videoSecond": 13,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-10-23T07:19:00.000Z"
+  },
+  {
+    "id": "rev_00000089",
+    "assignmentId": "asg_00000044",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000075",
+    "videoSecond": 29,
+    "comment": "Brand feedback: caption thoda formal hai, desi tone mein likho otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-10-25T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000090",
+    "assignmentId": "asg_00000044",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000075",
+    "videoSecond": 28,
+    "comment": "Editor note: video thoda lamba hai, 30 sec tak trim karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-02T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000091",
+    "assignmentId": "asg_00000044",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000075",
+    "videoSecond": 0,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao send the updated file by tomorrow 10 AM IST (7)",
+    "state": "open",
+    "createdAt": "2026-11-02T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000092",
+    "assignmentId": "asg_00000045",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000080",
+    "videoSecond": 12,
+    "comment": "Quick note: logo 0:12 pe bahut chhota hai, badhao pls share the revised cut by EOD (7)",
+    "state": "open",
+    "createdAt": "2026-11-07T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000093",
+    "assignmentId": "asg_00000045",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000080",
+    "videoSecond": 33,
+    "comment": "Editor note: festive vibe aur strong chahiye, thoda energy kam hai pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-11-07T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000094",
+    "assignmentId": "asg_00000045",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000078",
+    "videoSecond": 8,
+    "comment": "Revision needed: audio thoda unclear hai, voice-over re-record karo otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-05T11:12:00.000Z"
+  },
+  {
+    "id": "rev_00000095",
+    "assignmentId": "asg_00000045",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000078",
+    "videoSecond": 24,
+    "comment": "Revision needed: color grading thoda flat hai, vibrancy badhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-11-04T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000096",
+    "assignmentId": "asg_00000045",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000080",
+    "videoSecond": 45,
+    "comment": "Editor note: transition 0:45 pe smooth nahi hai, fix karo needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-11-05T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000097",
+    "assignmentId": "asg_00000045",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000078",
+    "videoSecond": 31,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-04T06:30:00.000Z"
+  },
+  {
+    "id": "rev_00000098",
+    "assignmentId": "asg_00000046",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000082",
+    "videoSecond": 48,
+    "comment": "Quick note: text overlay padhne mein mushkil hai, font size badhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-07T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000099",
+    "assignmentId": "asg_00000046",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000083",
+    "videoSecond": 6,
+    "comment": "Quick note: end screen par call-to-action thoda late aata hai needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-11-07T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000100",
+    "assignmentId": "asg_00000046",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000083",
+    "videoSecond": 16,
+    "comment": "Revision needed: lighting thoda dark hai, brighten karo send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-11-06T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000101",
+    "assignmentId": "asg_00000046",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000082",
+    "videoSecond": 59,
+    "comment": "Brand feedback: background music thoda loud hai, voice pe baith raha hai needs a v2 before we go live (7)",
+    "state": "open",
+    "createdAt": "2026-11-11T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000102",
+    "assignmentId": "asg_00000046",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000083",
+    "videoSecond": 12,
+    "comment": "Brand feedback: product shot clear nahi hai, close-up chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-11-05T16:21:00.000Z"
+  },
+  {
+    "id": "rev_00000103",
+    "assignmentId": "asg_00000046",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000084",
+    "videoSecond": 5,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-11-09T05:22:00.000Z"
+  },
+  {
+    "id": "rev_00000104",
+    "assignmentId": "asg_00000047",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000086",
+    "videoSecond": 39,
+    "comment": "Revision needed: caption thoda formal hai, desi tone mein likho otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-19T10:00:00.000Z"
+  },
+  {
+    "id": "rev_00000105",
+    "assignmentId": "asg_00000047",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000088",
+    "videoSecond": 14,
+    "comment": "Editor note: video thoda lamba hai, 30 sec tak trim karo send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-11-14T11:06:00.000Z"
+  },
+  {
+    "id": "rev_00000106",
+    "assignmentId": "asg_00000047",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000086",
+    "videoSecond": 1,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-18T07:30:00.000Z"
+  },
+  {
+    "id": "rev_00000107",
+    "assignmentId": "asg_00000047",
+    "authorId": "usr_00000007",
+    "mediaAssetId": "med_00000088",
+    "videoSecond": 12,
+    "comment": "Revision needed: logo 0:12 pe bahut chhota hai, badhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-14T13:19:00.000Z"
+  },
+  {
+    "id": "rev_00000108",
+    "assignmentId": "asg_00000047",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000086",
+    "videoSecond": 23,
+    "comment": "Editor note: festive vibe aur strong chahiye, thoda energy kam hai send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-14T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000109",
+    "assignmentId": "asg_00000047",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000087",
+    "videoSecond": 73,
+    "comment": "Brand feedback: audio thoda unclear hai, voice-over re-record karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-16T17:09:00.000Z"
+  },
+  {
+    "id": "rev_00000110",
+    "assignmentId": "asg_00000048",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000092",
+    "videoSecond": 10,
+    "comment": "Editor note: color grading thoda flat hai, vibrancy badhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-10-08T05:39:00.000Z"
+  },
+  {
+    "id": "rev_00000111",
+    "assignmentId": "asg_00000048",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000092",
+    "videoSecond": 15,
+    "comment": "Editor note: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST (8)",
+    "state": "open",
+    "createdAt": "2026-10-06T09:21:00.000Z"
+  },
+  {
+    "id": "rev_00000112",
+    "assignmentId": "asg_00000048",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000091",
+    "videoSecond": 3,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-10-11T18:29:00.000Z"
+  },
+  {
+    "id": "rev_00000113",
+    "assignmentId": "asg_00000048",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000092",
+    "videoSecond": 12,
+    "comment": "Revision needed: text overlay padhne mein mushkil hai, font size badhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-10-09T05:35:00.000Z"
+  },
+  {
+    "id": "rev_00000114",
+    "assignmentId": "asg_00000048",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000090",
+    "videoSecond": 11,
+    "comment": "Quick note: end screen par call-to-action thoda late aata hai pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-10-05T17:23:00.000Z"
+  },
+  {
+    "id": "rev_00000115",
+    "assignmentId": "asg_00000048",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000090",
+    "videoSecond": 16,
+    "comment": "Revision needed: lighting thoda dark hai, brighten karo send the updated file by tomorrow 10 AM IST (8)",
+    "state": "resolved",
+    "createdAt": "2026-10-02T10:09:00.000Z"
+  },
+  {
+    "id": "rev_00000116",
+    "assignmentId": "asg_00000049",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000094",
+    "videoSecond": 45,
+    "comment": "Revision needed: background music thoda loud hai, voice pe baith raha hai send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-01T09:40:00.000Z"
+  },
+  {
+    "id": "rev_00000117",
+    "assignmentId": "asg_00000049",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000094",
+    "videoSecond": 59,
+    "comment": "Quick note: product shot clear nahi hai, close-up chahiye pehle fix kar do, deadline khoob qareeb hai (8)",
+    "state": "open",
+    "createdAt": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "id": "rev_00000118",
+    "assignmentId": "asg_00000049",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000094",
+    "videoSecond": 75,
+    "comment": "Editor note: overall accha hai, sirf thoda editing chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-09T16:44:00.000Z"
+  },
+  {
+    "id": "rev_00000119",
+    "assignmentId": "asg_00000049",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000096",
+    "videoSecond": 15,
+    "comment": "Editor note: caption thoda formal hai, desi tone mein likho pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000120",
+    "assignmentId": "asg_00000049",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000094",
+    "videoSecond": 15,
+    "comment": "Brand feedback: video thoda lamba hai, 30 sec tak trim karo needs a v2 before we go live (8)",
+    "state": "open",
+    "createdAt": "2026-12-09T17:19:00.000Z"
+  },
+  {
+    "id": "rev_00000121",
+    "assignmentId": "asg_00000049",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000096",
+    "videoSecond": 5,
+    "comment": "Editor note: hook thoda slow hai, pehle 2 sec mein product dikhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-11-30T07:07:00.000Z"
+  },
+  {
+    "id": "rev_00000122",
+    "assignmentId": "asg_00000050",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000099",
+    "videoSecond": 12,
+    "comment": "Quick note: logo 0:12 pe bahut chhota hai, badhao otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-10-20T14:16:00.000Z"
+  },
+  {
+    "id": "rev_00000123",
+    "assignmentId": "asg_00000050",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000100",
+    "videoSecond": 74,
+    "comment": "Quick note: festive vibe aur strong chahiye, thoda energy kam hai otherwise looks good, ship it (9)",
+    "state": "open",
+    "createdAt": "2026-10-21T10:45:00.000Z"
+  },
+  {
+    "id": "rev_00000124",
+    "assignmentId": "asg_00000050",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000099",
+    "videoSecond": 37,
+    "comment": "Quick note: audio thoda unclear hai, voice-over re-record karo pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-10-21T12:05:00.000Z"
+  },
+  {
+    "id": "rev_00000125",
+    "assignmentId": "asg_00000050",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000098",
+    "videoSecond": 19,
+    "comment": "Quick note: color grading thoda flat hai, vibrancy badhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-10-20T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000126",
+    "assignmentId": "asg_00000050",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000098",
+    "videoSecond": 45,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo pls share the revised cut by EOD (9)",
+    "state": "resolved",
+    "createdAt": "2026-10-17T12:48:00.000Z"
+  },
+  {
+    "id": "rev_00000127",
+    "assignmentId": "asg_00000050",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000099",
+    "videoSecond": 25,
+    "comment": "Brand feedback: brand name pehle 3 sec mein aana chahiye needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-10-26T15:39:00.000Z"
+  },
+  {
+    "id": "rev_00000128",
+    "assignmentId": "asg_00000051",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000102",
+    "videoSecond": 52,
+    "comment": "Editor note: text overlay padhne mein mushkil hai, font size badhao otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-10-31T09:06:00.000Z"
+  },
+  {
+    "id": "rev_00000129",
+    "assignmentId": "asg_00000051",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000104",
+    "videoSecond": 21,
+    "comment": "Revision needed: end screen par call-to-action thoda late aata hai needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-11-05T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000130",
+    "assignmentId": "asg_00000051",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000102",
+    "videoSecond": 67,
+    "comment": "Brand feedback: lighting thoda dark hai, brighten karo pls share the revised cut by EOD (9)",
+    "state": "resolved",
+    "createdAt": "2026-11-07T12:36:00.000Z"
+  },
+  {
+    "id": "rev_00000131",
+    "assignmentId": "asg_00000051",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000103",
+    "videoSecond": 7,
+    "comment": "Quick note: background music thoda loud hai, voice pe baith raha hai pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-05T10:48:00.000Z"
+  },
+  {
+    "id": "rev_00000132",
+    "assignmentId": "asg_00000051",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000102",
+    "videoSecond": 36,
+    "comment": "Editor note: product shot clear nahi hai, close-up chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-07T08:29:00.000Z"
+  },
+  {
+    "id": "rev_00000133",
+    "assignmentId": "asg_00000051",
+    "authorId": "usr_00000008",
+    "mediaAssetId": "med_00000104",
+    "videoSecond": 17,
+    "comment": "Brand feedback: overall accha hai, sirf thoda editing chahiye otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-11-05T07:07:00.000Z"
+  },
+  {
+    "id": "rev_00000134",
+    "assignmentId": "asg_00000052",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000107",
+    "videoSecond": 4,
+    "comment": "Quick note: caption thoda formal hai, desi tone mein likho send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-25T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000135",
+    "assignmentId": "asg_00000052",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000106",
+    "videoSecond": 13,
+    "comment": "Revision needed: video thoda lamba hai, 30 sec tak trim karo otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-11-24T09:23:00.000Z"
+  },
+  {
+    "id": "rev_00000136",
+    "assignmentId": "asg_00000052",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000106",
+    "videoSecond": 0,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-29T13:14:00.000Z"
+  },
+  {
+    "id": "rev_00000137",
+    "assignmentId": "asg_00000052",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000106",
+    "videoSecond": 12,
+    "comment": "Revision needed: logo 0:12 pe bahut chhota hai, badhao send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-23T10:31:00.000Z"
+  },
+  {
+    "id": "rev_00000138",
+    "assignmentId": "asg_00000053",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000109",
+    "videoSecond": 24,
+    "comment": "Quick note: festive vibe aur strong chahiye, thoda energy kam hai pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-14T09:42:00.000Z"
+  },
+  {
+    "id": "rev_00000139",
+    "assignmentId": "asg_00000053",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000111",
+    "videoSecond": 56,
+    "comment": "Brand feedback: audio thoda unclear hai, voice-over re-record karo needs a v2 before we go live (10)",
+    "state": "open",
+    "createdAt": "2026-11-15T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000140",
+    "assignmentId": "asg_00000053",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000109",
+    "videoSecond": 43,
+    "comment": "Quick note: color grading thoda flat hai, vibrancy badhao pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-15T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000141",
+    "assignmentId": "asg_00000053",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000111",
+    "videoSecond": 45,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-19T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000142",
+    "assignmentId": "asg_00000054",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000113",
+    "videoSecond": 27,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye needs a v2 before we go live (10)",
+    "state": "open",
+    "createdAt": "2026-12-07T07:33:00.000Z"
+  },
+  {
+    "id": "rev_00000143",
+    "assignmentId": "asg_00000054",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000114",
+    "videoSecond": 63,
+    "comment": "Revision needed: text overlay padhne mein mushkil hai, font size badhao send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-05T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000144",
+    "assignmentId": "asg_00000054",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000112",
+    "videoSecond": 14,
+    "comment": "Revision needed: end screen par call-to-action thoda late aata hai pls share the revised cut by EOD (10)",
+    "state": "open",
+    "createdAt": "2026-12-08T09:09:00.000Z"
+  },
+  {
+    "id": "rev_00000145",
+    "assignmentId": "asg_00000054",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000114",
+    "videoSecond": 36,
+    "comment": "Editor note: lighting thoda dark hai, brighten karo otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-12-08T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000146",
+    "assignmentId": "asg_00000055",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000116",
+    "videoSecond": 20,
+    "comment": "Brand feedback: background music thoda loud hai, voice pe baith raha hai pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000147",
+    "assignmentId": "asg_00000055",
+    "authorId": "usr_00000014",
+    "mediaAssetId": "med_00000115",
+    "videoSecond": 7,
+    "comment": "Editor note: product shot clear nahi hai, close-up chahiye pls share the revised cut by EOD (10)",
+    "state": "open",
+    "createdAt": "2026-11-22T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000148",
+    "assignmentId": "asg_00000055",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000117",
+    "videoSecond": 26,
+    "comment": "Brand feedback: overall accha hai, sirf thoda editing chahiye pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-11-26T14:19:00.000Z"
+  },
+  {
+    "id": "rev_00000149",
+    "assignmentId": "asg_00000055",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000116",
+    "videoSecond": 23,
+    "comment": "Brand feedback: caption thoda formal hai, desi tone mein likho otherwise looks good, ship it (10)",
+    "state": "resolved",
+    "createdAt": "2026-11-25T05:01:00.000Z"
+  },
+  {
+    "id": "rev_00000150",
+    "assignmentId": "asg_00000056",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000118",
+    "videoSecond": 0,
+    "comment": "Editor note: video thoda lamba hai, 30 sec tak trim karo send the updated file by tomorrow 10 AM IST (10)",
+    "state": "open",
+    "createdAt": "2026-12-05T15:49:00.000Z"
+  },
+  {
+    "id": "rev_00000151",
+    "assignmentId": "asg_00000056",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000119",
+    "videoSecond": 1,
+    "comment": "Editor note: hook thoda slow hai, pehle 2 sec mein product dikhao needs a v2 before we go live (11)",
+    "state": "open",
+    "createdAt": "2026-12-04T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000152",
+    "assignmentId": "asg_00000056",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000120",
+    "videoSecond": 12,
+    "comment": "Brand feedback: logo 0:12 pe bahut chhota hai, badhao pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-12-07T13:37:00.000Z"
+  },
+  {
+    "id": "rev_00000153",
+    "assignmentId": "asg_00000056",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000118",
+    "videoSecond": 19,
+    "comment": "Revision needed: festive vibe aur strong chahiye, thoda energy kam hai otherwise looks good, ship it (11)",
+    "state": "open",
+    "createdAt": "2026-12-03T08:14:00.000Z"
+  },
+  {
+    "id": "rev_00000154",
+    "assignmentId": "asg_00000057",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000122",
+    "videoSecond": 36,
+    "comment": "Revision needed: audio thoda unclear hai, voice-over re-record karo needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-12-19T06:38:00.000Z"
+  },
+  {
+    "id": "rev_00000155",
+    "assignmentId": "asg_00000057",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000121",
+    "videoSecond": 11,
+    "comment": "Brand feedback: color grading thoda flat hai, vibrancy badhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-17T17:45:00.000Z"
+  },
+  {
+    "id": "rev_00000156",
+    "assignmentId": "asg_00000057",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000121",
+    "videoSecond": 32,
+    "comment": "Editor note: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST (11)",
+    "state": "open",
+    "createdAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000157",
+    "assignmentId": "asg_00000057",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000121",
+    "videoSecond": 12,
+    "comment": "Brand feedback: brand name pehle 3 sec mein aana chahiye needs a v2 before we go live (11)",
+    "state": "resolved",
+    "createdAt": "2026-12-18T06:15:00.000Z"
+  },
+  {
+    "id": "rev_00000158",
+    "assignmentId": "asg_00000058",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000124",
+    "videoSecond": 56,
+    "comment": "Brand feedback: text overlay padhne mein mushkil hai, font size badhao otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-11-24T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000159",
+    "assignmentId": "asg_00000058",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000124",
+    "videoSecond": 39,
+    "comment": "Editor note: end screen par call-to-action thoda late aata hai needs a v2 before we go live (11)",
+    "state": "open",
+    "createdAt": "2026-11-24T18:14:00.000Z"
+  },
+  {
+    "id": "rev_00000160",
+    "assignmentId": "asg_00000058",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000126",
+    "videoSecond": 34,
+    "comment": "Editor note: lighting thoda dark hai, brighten karo otherwise looks good, ship it (11)",
+    "state": "resolved",
+    "createdAt": "2026-12-01T06:54:00.000Z"
+  },
+  {
+    "id": "rev_00000161",
+    "assignmentId": "asg_00000058",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000126",
+    "videoSecond": 2,
+    "comment": "Revision needed: background music thoda loud hai, voice pe baith raha hai send the updated file by tomorrow 10 AM IST (11)",
+    "state": "resolved",
+    "createdAt": "2026-11-30T14:51:00.000Z"
+  },
+  {
+    "id": "rev_00000162",
+    "assignmentId": "asg_00000059",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000129",
+    "videoSecond": 9,
+    "comment": "Brand feedback: product shot clear nahi hai, close-up chahiye otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-11-28T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000163",
+    "assignmentId": "asg_00000059",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000128",
+    "videoSecond": 8,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye pehle fix kar do, deadline khoob qareeb hai (11)",
+    "state": "open",
+    "createdAt": "2026-11-26T15:56:00.000Z"
+  },
+  {
+    "id": "rev_00000164",
+    "assignmentId": "asg_00000059",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000127",
+    "videoSecond": 41,
+    "comment": "Revision needed: caption thoda formal hai, desi tone mein likho pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-11-28T06:09:00.000Z"
+  },
+  {
+    "id": "rev_00000165",
+    "assignmentId": "asg_00000059",
+    "authorId": "usr_00000012",
+    "mediaAssetId": "med_00000127",
+    "videoSecond": 34,
+    "comment": "Revision needed: video thoda lamba hai, 30 sec tak trim karo otherwise looks good, ship it (11)",
+    "state": "open",
+    "createdAt": "2026-11-24T14:10:00.000Z"
+  },
+  {
+    "id": "rev_00000166",
+    "assignmentId": "asg_00000060",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000131",
+    "videoSecond": 4,
+    "comment": "Revision needed: hook thoda slow hai, pehle 2 sec mein product dikhao pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000167",
+    "assignmentId": "asg_00000060",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000131",
+    "videoSecond": 12,
+    "comment": "Quick note: logo 0:12 pe bahut chhota hai, badhao otherwise looks good, ship it (12)",
+    "state": "open",
+    "createdAt": "2026-12-26T09:45:00.000Z"
+  },
+  {
+    "id": "rev_00000168",
+    "assignmentId": "asg_00000060",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000130",
+    "videoSecond": 10,
+    "comment": "Revision needed: festive vibe aur strong chahiye, thoda energy kam hai pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-12-26T07:29:00.000Z"
+  },
+  {
+    "id": "rev_00000169",
+    "assignmentId": "asg_00000061",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000133",
+    "videoSecond": 47,
+    "comment": "Quick note: audio thoda unclear hai, voice-over re-record karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-10T14:44:00.000Z"
+  },
+  {
+    "id": "rev_00000170",
+    "assignmentId": "asg_00000061",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000133",
+    "videoSecond": 67,
+    "comment": "Brand feedback: color grading thoda flat hai, vibrancy badhao send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-10T07:34:00.000Z"
+  },
+  {
+    "id": "rev_00000171",
+    "assignmentId": "asg_00000061",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000133",
+    "videoSecond": 45,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-10T09:41:00.000Z"
+  },
+  {
+    "id": "rev_00000172",
+    "assignmentId": "asg_00000062",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000135",
+    "videoSecond": 28,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye send the updated file by tomorrow 10 AM IST (12)",
+    "state": "resolved",
+    "createdAt": "2026-12-29T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000173",
+    "assignmentId": "asg_00000062",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000134",
+    "videoSecond": 65,
+    "comment": "Revision needed: text overlay padhne mein mushkil hai, font size badhao otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-12-28T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000174",
+    "assignmentId": "asg_00000062",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000135",
+    "videoSecond": 58,
+    "comment": "Brand feedback: end screen par call-to-action thoda late aata hai pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-29T05:10:00.000Z"
+  },
+  {
+    "id": "rev_00000175",
+    "assignmentId": "asg_00000063",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000137",
+    "videoSecond": 21,
+    "comment": "Quick note: lighting thoda dark hai, brighten karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-07T09:32:00.000Z"
+  },
+  {
+    "id": "rev_00000176",
+    "assignmentId": "asg_00000063",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000136",
+    "videoSecond": 23,
+    "comment": "Editor note: background music thoda loud hai, voice pe baith raha hai pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-05T14:44:00.000Z"
+  },
+  {
+    "id": "rev_00000177",
+    "assignmentId": "asg_00000063",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000137",
+    "videoSecond": 10,
+    "comment": "Brand feedback: product shot clear nahi hai, close-up chahiye pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-12-11T16:35:00.000Z"
+  },
+  {
+    "id": "rev_00000178",
+    "assignmentId": "asg_00000064",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000138",
+    "videoSecond": 1,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-07T17:51:00.000Z"
+  },
+  {
+    "id": "rev_00000179",
+    "assignmentId": "asg_00000064",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000138",
+    "videoSecond": 58,
+    "comment": "Revision needed: caption thoda formal hai, desi tone mein likho send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-08T11:48:00.000Z"
+  },
+  {
+    "id": "rev_00000180",
+    "assignmentId": "asg_00000064",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000139",
+    "videoSecond": 47,
+    "comment": "Quick note: video thoda lamba hai, 30 sec tak trim karo pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-12-08T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000181",
+    "assignmentId": "asg_00000065",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000140",
+    "videoSecond": 3,
+    "comment": "Brand feedback: hook thoda slow hai, pehle 2 sec mein product dikhao pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-11-25T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000182",
+    "assignmentId": "asg_00000065",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000141",
+    "videoSecond": 12,
+    "comment": "Editor note: logo 0:12 pe bahut chhota hai, badhao pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-11-25T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000183",
+    "assignmentId": "asg_00000065",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000140",
+    "videoSecond": 28,
+    "comment": "Quick note: festive vibe aur strong chahiye, thoda energy kam hai send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-25T12:48:00.000Z"
+  },
+  {
+    "id": "rev_00000184",
+    "assignmentId": "asg_00000066",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000143",
+    "videoSecond": 25,
+    "comment": "Brand feedback: audio thoda unclear hai, voice-over re-record karo otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-12-29T16:21:00.000Z"
+  },
+  {
+    "id": "rev_00000185",
+    "assignmentId": "asg_00000066",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000143",
+    "videoSecond": 3,
+    "comment": "Brand feedback: color grading thoda flat hai, vibrancy badhao needs a v2 before we go live (13)",
+    "state": "open",
+    "createdAt": "2026-12-31T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000186",
+    "assignmentId": "asg_00000066",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000143",
+    "videoSecond": 27,
+    "comment": "Revision needed: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2027-01-01T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000187",
+    "assignmentId": "asg_00000067",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000144",
+    "videoSecond": 54,
+    "comment": "Revision needed: brand name pehle 3 sec mein aana chahiye otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-12-02T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000188",
+    "assignmentId": "asg_00000067",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000144",
+    "videoSecond": 25,
+    "comment": "Brand feedback: text overlay padhne mein mushkil hai, font size badhao otherwise looks good, ship it (13)",
+    "state": "resolved",
+    "createdAt": "2026-12-03T06:39:00.000Z"
+  },
+  {
+    "id": "rev_00000189",
+    "assignmentId": "asg_00000067",
+    "authorId": "usr_00000006",
+    "mediaAssetId": "med_00000144",
+    "videoSecond": 43,
+    "comment": "Editor note: end screen par call-to-action thoda late aata hai otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-12-02T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000190",
+    "assignmentId": "asg_00000068",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000146",
+    "videoSecond": 22,
+    "comment": "Revision needed: lighting thoda dark hai, brighten karo send the updated file by tomorrow 10 AM IST (13)",
+    "state": "open",
+    "createdAt": "2026-11-22T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000191",
+    "assignmentId": "asg_00000068",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000147",
+    "videoSecond": 51,
+    "comment": "Revision needed: background music thoda loud hai, voice pe baith raha hai pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-11-23T17:15:00.000Z"
+  },
+  {
+    "id": "rev_00000192",
+    "assignmentId": "asg_00000068",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000146",
+    "videoSecond": 71,
+    "comment": "Revision needed: product shot clear nahi hai, close-up chahiye pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-11-24T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000193",
+    "assignmentId": "asg_00000069",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000149",
+    "videoSecond": 29,
+    "comment": "Revision needed: overall accha hai, sirf thoda editing chahiye needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-14T13:32:00.000Z"
+  },
+  {
+    "id": "rev_00000194",
+    "assignmentId": "asg_00000069",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000150",
+    "videoSecond": 3,
+    "comment": "Quick note: caption thoda formal hai, desi tone mein likho pls share the revised cut by EOD (13)",
+    "state": "resolved",
+    "createdAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000195",
+    "assignmentId": "asg_00000069",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000148",
+    "videoSecond": 44,
+    "comment": "Revision needed: video thoda lamba hai, 30 sec tak trim karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-17T05:09:00.000Z"
+  },
+  {
+    "id": "rev_00000196",
+    "assignmentId": "asg_00000069",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000150",
+    "videoSecond": 4,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao send the updated file by tomorrow 10 AM IST (14)",
+    "state": "resolved",
+    "createdAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000197",
+    "assignmentId": "asg_00000069",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000150",
+    "videoSecond": 12,
+    "comment": "Quick note: logo 0:12 pe bahut chhota hai, badhao pls share the revised cut by EOD (14)",
+    "state": "open",
+    "createdAt": "2026-12-21T13:12:00.000Z"
+  },
+  {
+    "id": "rev_00000198",
+    "assignmentId": "asg_00000070",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000152",
+    "videoSecond": 67,
+    "comment": "Revision needed: festive vibe aur strong chahiye, thoda energy kam hai pls share the revised cut by EOD (14)",
+    "state": "resolved",
+    "createdAt": "2026-12-14T07:01:00.000Z"
+  },
+  {
+    "id": "rev_00000199",
+    "assignmentId": "asg_00000070",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000154",
+    "videoSecond": 20,
+    "comment": "Editor note: audio thoda unclear hai, voice-over re-record karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-16T17:51:00.000Z"
+  },
+  {
+    "id": "rev_00000200",
+    "assignmentId": "asg_00000070",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000154",
+    "videoSecond": 45,
+    "comment": "Brand feedback: color grading thoda flat hai, vibrancy badhao pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-12-16T17:51:00.000Z"
+  },
+  {
+    "id": "rev_00000201",
+    "assignmentId": "asg_00000070",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000152",
+    "videoSecond": 45,
+    "comment": "Brand feedback: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-12T12:12:00.000Z"
+  },
+  {
+    "id": "rev_00000202",
+    "assignmentId": "asg_00000070",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000152",
+    "videoSecond": 82,
+    "comment": "Brand feedback: brand name pehle 3 sec mein aana chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000203",
+    "assignmentId": "asg_00000071",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000157",
+    "videoSecond": 64,
+    "comment": "Revision needed: text overlay padhne mein mushkil hai, font size badhao pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-25T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000204",
+    "assignmentId": "asg_00000071",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000157",
+    "videoSecond": 78,
+    "comment": "Editor note: end screen par call-to-action thoda late aata hai needs a v2 before we go live (14)",
+    "state": "open",
+    "createdAt": "2026-12-20T16:35:00.000Z"
+  },
+  {
+    "id": "rev_00000205",
+    "assignmentId": "asg_00000071",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000157",
+    "videoSecond": 53,
+    "comment": "Brand feedback: lighting thoda dark hai, brighten karo send the updated file by tomorrow 10 AM IST (14)",
+    "state": "open",
+    "createdAt": "2026-12-20T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000206",
+    "assignmentId": "asg_00000071",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000156",
+    "videoSecond": 11,
+    "comment": "Brand feedback: background music thoda loud hai, voice pe baith raha hai otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-12-22T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000207",
+    "assignmentId": "asg_00000071",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000158",
+    "videoSecond": 33,
+    "comment": "Quick note: product shot clear nahi hai, close-up chahiye send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-24T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000208",
+    "assignmentId": "asg_00000072",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000161",
+    "videoSecond": 48,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye needs a v2 before we go live (14)",
+    "state": "open",
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000209",
+    "assignmentId": "asg_00000072",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000161",
+    "videoSecond": 44,
+    "comment": "Revision needed: caption thoda formal hai, desi tone mein likho send the updated file by tomorrow 10 AM IST (14)",
+    "state": "open",
+    "createdAt": "2027-01-02T06:53:00.000Z"
+  },
+  {
+    "id": "rev_00000210",
+    "assignmentId": "asg_00000072",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000162",
+    "videoSecond": 50,
+    "comment": "Brand feedback: video thoda lamba hai, 30 sec tak trim karo otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2027-01-03T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000211",
+    "assignmentId": "asg_00000072",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000161",
+    "videoSecond": 5,
+    "comment": "Revision needed: hook thoda slow hai, pehle 2 sec mein product dikhao otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2027-01-02T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000212",
+    "assignmentId": "asg_00000072",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000160",
+    "videoSecond": 12,
+    "comment": "Editor note: logo 0:12 pe bahut chhota hai, badhao needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-30T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000213",
+    "assignmentId": "asg_00000073",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000165",
+    "videoSecond": 60,
+    "comment": "Revision needed: festive vibe aur strong chahiye, thoda energy kam hai pls share the revised cut by EOD (15)",
+    "state": "open",
+    "createdAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000214",
+    "assignmentId": "asg_00000073",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000166",
+    "videoSecond": 25,
+    "comment": "Quick note: audio thoda unclear hai, voice-over re-record karo needs a v2 before we go live (15)",
+    "state": "open",
+    "createdAt": "2026-12-16T18:05:00.000Z"
+  },
+  {
+    "id": "rev_00000215",
+    "assignmentId": "asg_00000073",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000164",
+    "videoSecond": 44,
+    "comment": "Quick note: color grading thoda flat hai, vibrancy badhao send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000216",
+    "assignmentId": "asg_00000073",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000165",
+    "videoSecond": 45,
+    "comment": "Brand feedback: transition 0:45 pe smooth nahi hai, fix karo send the updated file by tomorrow 10 AM IST (15)",
+    "state": "resolved",
+    "createdAt": "2026-12-13T04:35:00.000Z"
+  },
+  {
+    "id": "rev_00000217",
+    "assignmentId": "asg_00000073",
+    "authorId": "usr_00000011",
+    "mediaAssetId": "med_00000166",
+    "videoSecond": 60,
+    "comment": "Editor note: brand name pehle 3 sec mein aana chahiye pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-12-15T16:25:00.000Z"
+  },
+  {
+    "id": "rev_00000218",
+    "assignmentId": "asg_00000074",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000170",
+    "videoSecond": 31,
+    "comment": "Brand feedback: text overlay padhne mein mushkil hai, font size badhao pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-12-05T05:25:00.000Z"
+  },
+  {
+    "id": "rev_00000219",
+    "assignmentId": "asg_00000074",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000168",
+    "videoSecond": 51,
+    "comment": "Editor note: end screen par call-to-action thoda late aata hai needs a v2 before we go live (15)",
+    "state": "open",
+    "createdAt": "2026-12-02T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000220",
+    "assignmentId": "asg_00000074",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000170",
+    "videoSecond": 11,
+    "comment": "Quick note: lighting thoda dark hai, brighten karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000221",
+    "assignmentId": "asg_00000074",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000170",
+    "videoSecond": 40,
+    "comment": "Editor note: background music thoda loud hai, voice pe baith raha hai needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-12-07T17:03:00.000Z"
+  },
+  {
+    "id": "rev_00000222",
+    "assignmentId": "asg_00000074",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000168",
+    "videoSecond": 12,
+    "comment": "Quick note: product shot clear nahi hai, close-up chahiye needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-05T12:28:00.000Z"
+  },
+  {
+    "id": "rev_00000223",
+    "assignmentId": "asg_00000075",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000172",
+    "videoSecond": 58,
+    "comment": "Editor note: overall accha hai, sirf thoda editing chahiye otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-11-30T14:02:00.000Z"
+  },
+  {
+    "id": "rev_00000224",
+    "assignmentId": "asg_00000075",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000173",
+    "videoSecond": 20,
+    "comment": "Editor note: caption thoda formal hai, desi tone mein likho pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-12-12T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000225",
+    "assignmentId": "asg_00000075",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000174",
+    "videoSecond": 23,
+    "comment": "Revision needed: video thoda lamba hai, 30 sec tak trim karo needs a v2 before we go live",
+    "state": "open",
+    "createdAt": "2026-12-10T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000226",
+    "assignmentId": "asg_00000075",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000174",
+    "videoSecond": 1,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao otherwise looks good, ship it (16)",
+    "state": "resolved",
+    "createdAt": "2026-12-04T13:43:00.000Z"
+  },
+  {
+    "id": "rev_00000227",
+    "assignmentId": "asg_00000075",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000173",
+    "videoSecond": 12,
+    "comment": "Editor note: logo 0:12 pe bahut chhota hai, badhao send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-05T13:37:00.000Z"
+  },
+  {
+    "id": "rev_00000228",
+    "assignmentId": "asg_00000076",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000176",
+    "videoSecond": 5,
+    "comment": "Editor note: festive vibe aur strong chahiye, thoda energy kam hai send the updated file by tomorrow 10 AM IST (16)",
+    "state": "open",
+    "createdAt": "2026-11-29T12:49:00.000Z"
+  },
+  {
+    "id": "rev_00000229",
+    "assignmentId": "asg_00000076",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000178",
+    "videoSecond": 45,
+    "comment": "Brand feedback: audio thoda unclear hai, voice-over re-record karo send the updated file by tomorrow 10 AM IST",
+    "state": "open",
+    "createdAt": "2026-11-28T09:37:00.000Z"
+  },
+  {
+    "id": "rev_00000230",
+    "assignmentId": "asg_00000076",
+    "authorId": "usr_00000001",
+    "mediaAssetId": "med_00000177",
+    "videoSecond": 0,
+    "comment": "Quick note: color grading thoda flat hai, vibrancy badhao pehle fix kar do, deadline khoob qareeb hai (16)",
+    "state": "open",
+    "createdAt": "2026-12-01T05:06:00.000Z"
+  },
+  {
+    "id": "rev_00000231",
+    "assignmentId": "asg_00000076",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000176",
+    "videoSecond": 23,
+    "comment": "Quick note: transition 0:45 pe smooth nahi hai, fix karo pls share the revised cut by EOD (16)",
+    "state": "open",
+    "createdAt": "2026-11-28T11:24:00.000Z"
+  },
+  {
+    "id": "rev_00000232",
+    "assignmentId": "asg_00000076",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000176",
+    "videoSecond": 19,
+    "comment": "Brand feedback: brand name pehle 3 sec mein aana chahiye pls share the revised cut by EOD",
+    "state": "resolved",
+    "createdAt": "2026-11-30T08:37:00.000Z"
+  },
+  {
+    "id": "rev_00000233",
+    "assignmentId": "asg_00000077",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000182",
+    "videoSecond": 9,
+    "comment": "Editor note: text overlay padhne mein mushkil hai, font size badhao pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-20T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000234",
+    "assignmentId": "asg_00000077",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000181",
+    "videoSecond": 40,
+    "comment": "Editor note: end screen par call-to-action thoda late aata hai send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000235",
+    "assignmentId": "asg_00000077",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000182",
+    "videoSecond": 27,
+    "comment": "Quick note: lighting thoda dark hai, brighten karo needs a v2 before we go live (16)",
+    "state": "open",
+    "createdAt": "2026-12-22T15:01:00.000Z"
+  },
+  {
+    "id": "rev_00000236",
+    "assignmentId": "asg_00000077",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000180",
+    "videoSecond": 30,
+    "comment": "Revision needed: background music thoda loud hai, voice pe baith raha hai otherwise looks good, ship it",
+    "state": "open",
+    "createdAt": "2026-12-17T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000237",
+    "assignmentId": "asg_00000077",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000182",
+    "videoSecond": 23,
+    "comment": "Brand feedback: product shot clear nahi hai, close-up chahiye send the updated file by tomorrow 10 AM IST (16)",
+    "state": "resolved",
+    "createdAt": "2026-12-24T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000238",
+    "assignmentId": "asg_00000078",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000186",
+    "videoSecond": 31,
+    "comment": "Quick note: overall accha hai, sirf thoda editing chahiye send the updated file by tomorrow 10 AM IST (16)",
+    "state": "open",
+    "createdAt": "2026-12-01T16:37:00.000Z"
+  },
+  {
+    "id": "rev_00000239",
+    "assignmentId": "asg_00000078",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000186",
+    "videoSecond": 4,
+    "comment": "Revision needed: caption thoda formal hai, desi tone mein likho send the updated file by tomorrow 10 AM IST (16)",
+    "state": "resolved",
+    "createdAt": "2026-12-09T05:38:00.000Z"
+  },
+  {
+    "id": "rev_00000240",
+    "assignmentId": "asg_00000078",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000186",
+    "videoSecond": 61,
+    "comment": "Brand feedback: video thoda lamba hai, 30 sec tak trim karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-01T10:56:00.000Z"
+  },
+  {
+    "id": "rev_00000241",
+    "assignmentId": "asg_00000078",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000186",
+    "videoSecond": 1,
+    "comment": "Quick note: hook thoda slow hai, pehle 2 sec mein product dikhao send the updated file by tomorrow 10 AM IST (17)",
+    "state": "open",
+    "createdAt": "2026-12-09T14:19:00.000Z"
+  },
+  {
+    "id": "rev_00000242",
+    "assignmentId": "asg_00000078",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000186",
+    "videoSecond": 12,
+    "comment": "Brand feedback: logo 0:12 pe bahut chhota hai, badhao needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-12-06T07:28:00.000Z"
+  },
+  {
+    "id": "rev_00000243",
+    "assignmentId": "asg_00000079",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000190",
+    "videoSecond": 0,
+    "comment": "Editor note: festive vibe aur strong chahiye, thoda energy kam hai needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000244",
+    "assignmentId": "asg_00000079",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000190",
+    "videoSecond": 45,
+    "comment": "Revision needed: audio thoda unclear hai, voice-over re-record karo pehle fix kar do, deadline khoob qareeb hai",
+    "state": "open",
+    "createdAt": "2026-12-27T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000245",
+    "assignmentId": "asg_00000079",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000190",
+    "videoSecond": 5,
+    "comment": "Editor note: color grading thoda flat hai, vibrancy badhao otherwise looks good, ship it",
+    "state": "resolved",
+    "createdAt": "2026-12-30T10:17:00.000Z"
+  },
+  {
+    "id": "rev_00000246",
+    "assignmentId": "asg_00000079",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000189",
+    "videoSecond": 32,
+    "comment": "Brand feedback: transition 0:45 pe smooth nahi hai, fix karo pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-12-29T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000247",
+    "assignmentId": "asg_00000079",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000190",
+    "videoSecond": 11,
+    "comment": "Brand feedback: brand name pehle 3 sec mein aana chahiye pehle fix kar do, deadline khoob qareeb hai",
+    "state": "resolved",
+    "createdAt": "2026-12-31T10:15:00.000Z"
+  },
+  {
+    "id": "rev_00000248",
+    "assignmentId": "asg_00000080",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000194",
+    "videoSecond": 12,
+    "comment": "Revision needed: text overlay padhne mein mushkil hai, font size badhao needs a v2 before we go live",
+    "state": "resolved",
+    "createdAt": "2026-11-28T12:05:00.000Z"
+  },
+  {
+    "id": "rev_00000249",
+    "assignmentId": "asg_00000080",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000194",
+    "videoSecond": 24,
+    "comment": "Revision needed: end screen par call-to-action thoda late aata hai send the updated file by tomorrow 10 AM IST",
+    "state": "resolved",
+    "createdAt": "2026-12-03T12:13:00.000Z"
+  },
+  {
+    "id": "rev_00000250",
+    "assignmentId": "asg_00000080",
+    "authorId": "usr_00000004",
+    "mediaAssetId": "med_00000194",
+    "videoSecond": 24,
+    "comment": "Editor note: lighting thoda dark hai, brighten karo pls share the revised cut by EOD",
+    "state": "open",
+    "createdAt": "2026-12-06T04:30:00.000Z"
+  },
+  {
+    "id": "rev_00000251",
+    "assignmentId": "asg_00000080",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000193",
+    "videoSecond": 14,
+    "comment": "Editor note: background music thoda loud hai, voice pe baith raha hai needs a v2 before we go live (17)",
+    "state": "resolved",
+    "createdAt": "2026-12-05T12:48:00.000Z"
+  },
+  {
+    "id": "rev_00000252",
+    "assignmentId": "asg_00000080",
+    "authorId": "usr_00000017",
+    "mediaAssetId": "med_00000194",
+    "videoSecond": 32,
+    "comment": "Brand feedback: product shot clear nahi hai, close-up chahiye send the updated file by tomorrow 10 AM IST (17)",
+    "state": "resolved",
+    "createdAt": "2026-12-03T04:30:00.000Z"
+  }
+]

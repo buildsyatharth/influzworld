@@ -3,240 +3,240 @@
     "id": "brd_00000001",
     "userId": "usr_00000003",
     "companyName": "DesiWeave Threads",
-    "industry": "home-decor",
-    "city": "Coimbatore",
+    "industry": "ethnic-wear",
+    "city": "Mumbai",
     "companySize": "11-50",
     "monthlyBudgetBandInr": {
-      "min": 316475,
-      "max": 887758
+      "min": 185388,
+      "max": 689765
     },
     "website": "https://www.desiweave_threads.example.com",
     "logoUrl": "https://picsum.photos/seed/demo-logo-desiweave_threads/200/200",
     "verified": true,
-    "description": "making everyday life better, one product at a time. Libero vestigium arcus fuga thema adeo."
+    "description": "crafted with care for modern Indian households. Ait adfero comes argentum."
   },
   {
     "id": "brd_00000002",
     "userId": "usr_00000005",
-    "companyName": "Shah-Pilla, Kakkar and Mishra Works",
-    "industry": "sports",
-    "city": "Lucknow",
-    "companySize": "201-500",
+    "companyName": "Embranthiri - Pandey India",
+    "industry": "food",
+    "city": "Bengaluru",
+    "companySize": "51-200",
     "monthlyBudgetBandInr": {
-      "min": 218522,
-      "max": 948779
+      "min": 485280,
+      "max": 757830
     },
-    "website": "https://www.201_500_sports_lucknow.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_sports_lucknow/200/200",
+    "website": "https://www.51_200_food_bengaluru.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-51_200_food_bengaluru/200/200",
     "verified": false,
-    "description": "built for the next generation of Indian consumers. Vis architecto decens terreo aestas theca tremo tepidus."
+    "description": "making everyday life better, one product at a time. Catena acceptus bibo carcer solutio xiphias dolore commodo cenaculum sodalitas."
   },
   {
     "id": "brd_00000003",
     "userId": "usr_00000006",
-    "companyName": "Jangid - Kaul Studio",
-    "industry": "fashion",
-    "city": "Delhi",
+    "companyName": "Embranthiri, Adiga and Kocchar Co.",
+    "industry": "travel",
+    "city": "Pune",
     "companySize": "1-10",
     "monthlyBudgetBandInr": {
-      "min": 252940,
-      "max": 859947
+      "min": 190571,
+      "max": 407770
     },
-    "website": "https://www.1_10_fashion_delhi.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-1_10_fashion_delhi/200/200",
-    "verified": true,
-    "description": "your trusted partner in everyday essentials. Surculus capitulus aro."
+    "website": "https://www.1_10_travel_pune.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-1_10_travel_pune/200/200",
+    "verified": false,
+    "description": "where heritage meets innovation. Vallum tabella adfero laudantium thorax cultura."
   },
   {
     "id": "brd_00000004",
     "userId": "usr_00000007",
-    "companyName": "Panicker, Sethi and Guneta Studio",
-    "industry": "sports",
-    "city": "Bhopal",
-    "companySize": "1-10",
+    "companyName": "Jain Ltd Co.",
+    "industry": "ev-accessories",
+    "city": "Mumbai",
+    "companySize": "51-200",
     "monthlyBudgetBandInr": {
-      "min": 363647,
-      "max": 543277
+      "min": 181183,
+      "max": 591288
     },
-    "website": "https://www.1_10_sports_bhopal.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-1_10_sports_bhopal/200/200",
+    "website": "https://www.51_200_ev_accessories_mumbai.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-51_200_ev_accessories_mumbai/200/200",
     "verified": false,
-    "description": "making everyday life better, one product at a time. Celo curtus ara cui cena vel adhaero vesco volva."
+    "description": "built for the next generation of Indian consumers. Vado vix demonstro error coniecto spargo defetiscor."
   },
   {
     "id": "brd_00000005",
     "userId": "usr_00000008",
+    "companyName": "Sethi, Nair and Varman India",
+    "industry": "fashion",
+    "city": "Bengaluru",
+    "companySize": "51-200",
+    "monthlyBudgetBandInr": {
+      "min": 474725,
+      "max": 710346
+    },
+    "website": "https://www.51_200_fashion_bengaluru.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-51_200_fashion_bengaluru/200/200",
+    "verified": false,
+    "description": "sustainable, ethical, and proudly Indian. Deleniti talio blanditiis."
+  },
+  {
+    "id": "brd_00000006",
+    "userId": "usr_00000009",
+    "companyName": "Johar, Rana and Bandopadhyay Co.",
+    "industry": "food",
+    "city": "Delhi",
+    "companySize": "1-10",
+    "monthlyBudgetBandInr": {
+      "min": 286285,
+      "max": 1062664
+    },
+    "website": "https://www.1_10_food_delhi.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-1_10_food_delhi/200/200",
+    "verified": false,
+    "description": "sustainable, ethical, and proudly Indian. Cicuta terminatio suspendo."
+  },
+  {
+    "id": "brd_00000007",
+    "userId": "usr_00000010",
+    "companyName": "Banerjee Pvt Ltd Works",
+    "industry": "fintech",
+    "city": "Mumbai",
+    "companySize": "51-200",
+    "monthlyBudgetBandInr": {
+      "min": 465795,
+      "max": 747478
+    },
+    "website": "https://www.51_200_fintech_mumbai.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-51_200_fintech_mumbai/200/200",
+    "verified": true,
+    "description": "sustainable, ethical, and proudly Indian. Pel alienus arx vulgus beneficium sollers suppono paulatim tribuo."
+  },
+  {
+    "id": "brd_00000008",
+    "userId": "usr_00000011",
+    "companyName": "Sharma Corp Co.",
+    "industry": "sports",
+    "city": "Hyderabad",
+    "companySize": "11-50",
+    "monthlyBudgetBandInr": {
+      "min": 424225,
+      "max": 1089097
+    },
+    "website": "https://www.11_50_sports_hyderabad.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-11_50_sports_hyderabad/200/200",
+    "verified": true,
+    "description": "bringing regional flavors to every doorstep. Vel adhaero vesco volva conculco."
+  },
+  {
+    "id": "brd_00000009",
+    "userId": "usr_00000012",
     "companyName": "Ahuja, Sethi and Talwar India",
     "industry": "personal-care",
-    "city": "Kolkata",
+    "city": "Bengaluru",
     "companySize": "201-500",
     "monthlyBudgetBandInr": {
       "min": 165215,
       "max": 286822
     },
-    "website": "https://www.201_500_personal_care_kolkata.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_personal_care_kolkata/200/200",
+    "website": "https://www.201_500_personal_care_bengaluru.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_personal_care_bengaluru/200/200",
     "verified": true,
     "description": "your trusted partner in everyday essentials. Vomito sit aestivus crustulum ante conduco deduco aqua absens abeo."
   },
   {
-    "id": "brd_00000006",
-    "userId": "usr_00000009",
-    "companyName": "Mishra - Tagore Co.",
-    "industry": "travel",
-    "city": "Mumbai",
-    "companySize": "51-200",
-    "monthlyBudgetBandInr": {
-      "min": 394612,
-      "max": 756051
-    },
-    "website": "https://www.51_200_travel_mumbai.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-51_200_travel_mumbai/200/200",
-    "verified": false,
-    "description": "rooted in tradition, designed for today. Thymbra attero cupiditas repellat."
-  },
-  {
-    "id": "brd_00000007",
-    "userId": "usr_00000010",
-    "companyName": "Varma-Varrier - Abbott Labs",
-    "industry": "food",
-    "city": "Kolkata",
-    "companySize": "501+",
-    "monthlyBudgetBandInr": {
-      "min": 333721,
-      "max": 673439
-    },
-    "website": "https://www.501_food_kolkata.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-501_food_kolkata/200/200",
-    "verified": false,
-    "description": "bringing regional flavors to every doorstep. Thema sustineo libero aegre conqueror ascit dapifer amplexus despecto auctus."
-  },
-  {
-    "id": "brd_00000008",
-    "userId": "usr_00000011",
-    "companyName": "Asan and Sons Co.",
-    "industry": "nutrition",
-    "city": "Mumbai",
-    "companySize": "201-500",
-    "monthlyBudgetBandInr": {
-      "min": 337478,
-      "max": 987719
-    },
-    "website": "https://www.201_500_nutrition_mumbai.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_nutrition_mumbai/200/200",
-    "verified": false,
-    "description": "bringing regional flavors to every doorstep. Clementia coma tui accommodo fugit."
-  },
-  {
-    "id": "brd_00000009",
-    "userId": "usr_00000012",
-    "companyName": "Desai, Singh and Kaul Co.",
-    "industry": "nutrition",
-    "city": "Bengaluru",
-    "companySize": "201-500",
-    "monthlyBudgetBandInr": {
-      "min": 158399,
-      "max": 382023
-    },
-    "website": "https://www.201_500_nutrition_bengaluru.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_nutrition_bengaluru/200/200",
-    "verified": true,
-    "description": "your trusted partner in everyday essentials. Et unde deficio cupressus sumptus."
-  },
-  {
     "id": "brd_00000010",
     "userId": "usr_00000013",
-    "companyName": "Guneta, Tandon and Kaur India",
-    "industry": "ev-accessories",
-    "city": "Coimbatore",
-    "companySize": "201-500",
+    "companyName": "Bhattathiri Ltd Labs",
+    "industry": "beverage",
+    "city": "Bengaluru",
+    "companySize": "11-50",
     "monthlyBudgetBandInr": {
-      "min": 434995,
-      "max": 1041669
+      "min": 463220,
+      "max": 1192222
     },
-    "website": "https://www.201_500_ev_accessories_coimbatore.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_ev_accessories_coimbatore/200/200",
+    "website": "https://www.11_50_beverage_bengaluru.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-11_50_beverage_bengaluru/200/200",
     "verified": false,
-    "description": "sustainable, ethical, and proudly Indian. Deorsum et arcesso accommodo."
+    "description": "your trusted partner in everyday essentials. Cimentarius compello audax thymbra attero cupiditas repellat."
   },
   {
     "id": "brd_00000011",
     "userId": "usr_00000014",
-    "companyName": "Naik Pvt Ltd Works",
-    "industry": "personal-care",
-    "city": "Chennai",
+    "companyName": "Varman, Joshi-Kocchar and Jha Co.",
+    "industry": "edtech",
+    "city": "Pune",
     "companySize": "11-50",
     "monthlyBudgetBandInr": {
-      "min": 211465,
-      "max": 537527
+      "min": 361282,
+      "max": 933707
     },
-    "website": "https://www.11_50_personal_care_chennai.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-11_50_personal_care_chennai/200/200",
+    "website": "https://www.11_50_edtech_pune.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-11_50_edtech_pune/200/200",
     "verified": false,
-    "description": "where heritage meets innovation. Curiositas coerceo tersus compello vomica cenaculum sopor crudelis solus usitas."
+    "description": "where heritage meets innovation. Libero aegre conqueror ascit dapifer amplexus despecto auctus."
   },
   {
     "id": "brd_00000012",
     "userId": "usr_00000015",
-    "companyName": "Khatri, Iyer and Joshi India",
-    "industry": "sports",
-    "city": "Kochi",
-    "companySize": "11-50",
+    "companyName": "Khatri, Kakkar and Gupta Works",
+    "industry": "beverage",
+    "city": "Mumbai",
+    "companySize": "201-500",
     "monthlyBudgetBandInr": {
-      "min": 267119,
-      "max": 644140
+      "min": 239463,
+      "max": 821549
     },
-    "website": "https://www.11_50_sports_kochi.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-11_50_sports_kochi/200/200",
+    "website": "https://www.201_500_beverage_mumbai.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-201_500_beverage_mumbai/200/200",
     "verified": false,
-    "description": "built for the next generation of Indian consumers. Subiungo teneo complectus theca voluntarius adicio."
+    "description": "where heritage meets innovation. Fugit audeo campana."
   },
   {
     "id": "brd_00000013",
     "userId": "usr_00000016",
-    "companyName": "Jha - Trivedi India",
+    "companyName": "Ganaka Limited India",
     "industry": "beverage",
-    "city": "Nagpur",
-    "companySize": "51-200",
+    "city": "Ranchi",
+    "companySize": "501+",
     "monthlyBudgetBandInr": {
-      "min": 388584,
-      "max": 1310602
+      "min": 198076,
+      "max": 984308
     },
-    "website": "https://www.51_200_beverage_nagpur.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-51_200_beverage_nagpur/200/200",
-    "verified": true,
-    "description": "sustainable, ethical, and proudly Indian. Suppellex subvenio ceno consequuntur."
+    "website": "https://www.501_beverage_ranchi.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-501_beverage_ranchi/200/200",
+    "verified": false,
+    "description": "where heritage meets innovation. Cur arca velit comburo et unde."
   },
   {
     "id": "brd_00000014",
     "userId": "usr_00000017",
-    "companyName": "Bhattacharya, Pillai and Prajapat Labs",
-    "industry": "jewellery",
-    "city": "Ahmedabad",
-    "companySize": "1-10",
+    "companyName": "Nair - Shukla Works",
+    "industry": "fintech",
+    "city": "Lucknow",
+    "companySize": "501+",
     "monthlyBudgetBandInr": {
-      "min": 391119,
-      "max": 784997
+      "min": 295567,
+      "max": 1040216
     },
-    "website": "https://www.1_10_jewellery_ahmedabad.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-1_10_jewellery_ahmedabad/200/200",
+    "website": "https://www.501_fintech_lucknow.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-501_fintech_lucknow/200/200",
     "verified": true,
-    "description": "built for the next generation of Indian consumers. Patrocinor crastinus substantia."
+    "description": "your trusted partner in everyday essentials. Temperantia beatae desparatus xiphias tredecim perferendis aut deorsum et arcesso."
   },
   {
     "id": "brd_00000015",
     "userId": "usr_00000018",
-    "companyName": "Mahajan Group Labs",
+    "companyName": "Bhadresha - Reddy Works",
     "industry": "beverage",
-    "city": "Pune",
-    "companySize": "501+",
+    "city": "Lucknow",
+    "companySize": "1-10",
     "monthlyBudgetBandInr": {
-      "min": 493482,
-      "max": 976270
+      "min": 248634,
+      "max": 1058331
     },
-    "website": "https://www.501_beverage_pune.example.com",
-    "logoUrl": "https://picsum.photos/seed/demo-logo-501_beverage_pune/200/200",
+    "website": "https://www.1_10_beverage_lucknow.example.com",
+    "logoUrl": "https://picsum.photos/seed/demo-logo-1_10_beverage_lucknow/200/200",
     "verified": false,
-    "description": "rooted in tradition, designed for today. Tondeo vaco vesco tandem sunt."
+    "description": "where heritage meets innovation. Curiositas coerceo tersus compello vomica cenaculum sopor crudelis solus usitas."
   }
 ]
