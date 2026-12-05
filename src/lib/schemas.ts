@@ -680,3 +680,69 @@ export const GenZPromptSchema = z.object({
   exampleOutput: z.string().min(1).max(1000),
 })
 export type GenZPrompt = z.infer<typeof GenZPromptSchema>
+// --- Assignment Lifecycle, 48-Hr SLA & Escrow Schemas ---
+export const AssignmentStageSchema = z.enum([
+'FUNDED_IN_ESCROW',
+'RAW_UPLOADED',
+'EDITING_IN_PROGRESS',
+'IN_REVIEW',
+'REVISION_REQUESTED',
+'APPROVED_RELEASED',
+])
+export type AssignmentStage = z.infer<typeof AssignmentStageSchema>
+
+export const VideoVersionSchema = z.enum(['V1', 'V2', 'final'])
+export type VideoVersion = z.infer<typeof VideoVersionSchema>
+
+export const ReviewNoteSchema = z.object({
+id: z.string(),
+timestampSec: z.number().nonnegative(),
+authorRole: z.enum(['BRAND', 'CREATOR', 'EDITOR']),
+comment: z.string().min(1).max(500),
+createdAtIst: z.string(),
+})
+export type ReviewNote = z.infer<typeof ReviewNoteSchema>
+
+export const EscrowSplitSchema = z.object({
+status: z.enum(['LOCKED', 'RELEASED']),
+totalBudgetInr: z.number().positive(),
+creatorPayoutInr: z.number().nonnegative(),
+editorPayoutInr: z.number().nonnegative(),
+platformFeeInr: z.number().nonnegative(),
+formattedTotal: z.string(),
+formattedCreator: z.string(),
+formattedEditor: z.string(),
+formattedPlatform: z.string(),
+})
+export type EscrowSplit = z.infer<typeof EscrowSplitSchema>
+
+export const AssignmentDetailSchema = z.object({
+id: z.string(),
+campaignTitle: z.string(),
+brandName: z.string(),
+creatorHandle: z.string(),
+editorHandle: z.string(),
+city: z.string(),
+language: z.string(),
+budgetInr: z.number().positive(),
+stage: AssignmentStageSchema,
+videoVersion: VideoVersionSchema,
+slaDeadlineIst: z.string().nullable(),
+reviews: z.array(ReviewNoteSchema),
+updatedAtIst: z.string(),
+escrow: EscrowSplitSchema,
+})
+export type AssignmentDetail = z.infer<typeof AssignmentDetailSchema>
+
+export const TransitionAssignmentInputSchema = z.object({
+nextStage: AssignmentStageSchema.optional(),
+videoVersion: VideoVersionSchema.optional(),
+timestampNote: z
+.object({
+  timestampSec: z.number().nonnegative(),
+  authorRole: z.enum(['BRAND', 'CREATOR', 'EDITOR']),
+  comment: z.string().min(1).max(500),
+})
+.optional(),
+})
+export type TransitionAssignmentInput = z.infer<typeof TransitionAssignmentInputSchema>
