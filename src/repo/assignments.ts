@@ -144,3 +144,45 @@ status: 200,
 data: hydrateAssignment(updated),
 }
 }
+
+export interface ListAssignmentsFilters {
+  stage?: AssignmentStage
+  creatorHandle?: string
+  editorHandle?: string
+  page?: number
+  pageSize?: number
+}
+
+export async function listAssignments(filters: ListAssignmentsFilters = {}): Promise<{
+  items: AssignmentDetail[]
+  meta: { page: number; pageSize: number; total: number }
+}> {
+  const page = Math.max(1, filters.page ?? 1)
+  const pageSize = Math.min(50, Math.max(1, filters.pageSize ?? 20))
+
+  const filtered = assignmentsStore.filter((item) => {
+    if (filters.stage && item.stage !== filters.stage) return false
+    if (
+      filters.creatorHandle &&
+      item.creatorHandle.toLowerCase() !== filters.creatorHandle.toLowerCase()
+    ) {
+      return false
+    }
+    if (
+      filters.editorHandle &&
+      item.editorHandle.toLowerCase() !== filters.editorHandle.toLowerCase()
+    ) {
+      return false
+    }
+    return true
+  })
+
+  const total = filtered.length
+  const start = (page - 1) * pageSize
+  const items = filtered.slice(start, start + pageSize).map(hydrateAssignment)
+
+  return {
+    items,
+    meta: { page, pageSize, total },
+  }
+}
